@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="lindz — cndoin">
+  <title>lindz / cndoin</title>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c18">
+        <animate attributeName="stop-color" values="#080c18;#0d1430;#080c18" dur="16s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#160e2e">
+        <animate attributeName="stop-color" values="#160e2e;#2a0d33;#160e2e" dur="16s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"  stop-color="#ffffff">
+        <animate attributeName="stop-color" values="#ffffff;#a78bfa;#67e8f9;#ffffff" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#8b93b8"/>
+    </linearGradient>
+
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#7c5cff" stop-opacity="0"/>
+      <stop offset="42%"  stop-color="#7c5cff" stop-opacity="1"/>
+      <stop offset="58%"  stop-color="#22d3ee" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orbA"><stop offset="0" stop-color="#7c5cff" stop-opacity=".55"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#22d3ee" stop-opacity=".45"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbC"><stop offset="0" stop-color="#f472b6" stop-opacity=".32"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+    </pattern>
+
+    <!-- typing reveal.
+         A clipPath whose width starts at 0 renders nothing whenever the clock is
+         frozen at t=0, which is what a static screenshot and some embed contexts
+         do. So the reveal is a gradient stop offset instead: at t=0 the hard edge
+         sits left of the first glyph, the line still reads, and it fills in.
+         The tail characters are revealed by opacity ramp with a safe default. -->
+    <linearGradient id="reveal" gradientUnits="userSpaceOnUse" x1="56" y1="0" x2="500" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0" stop-color="#ffffff">
+        <animate attributeName="offset"
+                 values="0;0.98;0.98;0;0" keyTimes="0;.42;.86;.88;1"
+                 dur="11s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0">
+        <animate attributeName="offset"
+                 values="0;1;1;0;0" keyTimes="0;.42;.86;.88;1"
+                 dur="11s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="900" height="300" rx="20" fill="url(#grid)"/>
+  <rect x=".5" y=".5" width="899" height="299" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+
+  <!-- drifting orbs -->
+  <circle cx="150" cy="50" r="150" fill="url(#orbA)">
+    <animate attributeName="cx" values="150;340;150" dur="19s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="50;140;50"  dur="19s" repeatCount="indefinite"/>
+    <animate attributeName="r"  values="150;210;150" dur="19s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="770" cy="240" r="170" fill="url(#orbB)">
+    <animate attributeName="cx" values="770;590;770" dur="24s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;150;240" dur="24s" repeatCount="indefinite"/>
+    <animate attributeName="r"  values="170;215;170" dur="24s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="470" cy="300" r="120" fill="url(#orbC)">
+    <animate attributeName="cx" values="470;620;470" dur="21s" repeatCount="indefinite"/>
+    <animate attributeName="r"  values="120;170;120" dur="21s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="58" y="72" font-size="15" fill="#6f7899">~/github/cndoin</text>
+
+    <!-- name -->
+    <text x="56" y="146" font-size="62" font-weight="700" letter-spacing="-1.5" fill="url(#name)">lindz</text>
+    <rect x="238" y="96" width="3.5" height="56" fill="#67e8f9">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- tagline: always legible, the gradient edge sweeps across it as if typed -->
+    <text x="58" y="190" font-size="17" fill="#9aa3c7">I need a token, I need an NVIDIA graphics card</text>
+    <text x="58" y="190" font-size="17" fill="url(#reveal)">I need a token, I need an NVIDIA graphics card</text>
+    <rect x="58" y="174" width="2.5" height="20" fill="#a78bfa">
+      <animate attributeName="x"
+               values="58;58;492;492;58;58" keyTimes="0;.10;.42;.86;.88;1"
+               dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;1;1;0;0;1" keyTimes="0;.40;.42;.86;.88;.98;1"
+               dur="11s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- travelling light -->
+  <rect x="0" y="216" width="900" height="2" fill="url(#sweep)">
+    <animateTransform attributeName="transform" type="translate" values="-900 0;900 0" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- pulsing bar chart -->
+  <g fill="#7c5cff">
+    <rect x="58"  y="252" width="12" height="18" rx="3">
+      <animate attributeName="height" values="18;34;18" dur="2.4s" begin="0s"    repeatCount="indefinite"/>
+      <animate attributeName="y"      values="252;236;252" dur="2.4s" begin="0s"  repeatCount="indefinite"/>
+    </rect>
+    <rect x="78"  y="240" width="12" height="30" rx="3">
+      <animate attributeName="height" values="30;16;30" dur="2.4s" begin=".2s"   repeatCount="indefinite"/>
+      <animate attributeName="y"      values="240;254;240" dur="2.4s" begin=".2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="98"  y="246" width="12" height="24" rx="3">
+      <animate attributeName="height" values="24;42;24" dur="2.4s" begin=".4s"   repeatCount="indefinite"/>
+      <animate attributeName="y"      values="246;228;246" dur="2.4s" begin=".4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="118" y="234" width="12" height="36" rx="3">
+      <animate attributeName="height" values="36;20;36" dur="2.4s" begin=".6s"   repeatCount="indefinite"/>
+      <animate attributeName="y"      values="234;250;234" dur="2.4s" begin=".6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="138" y="248" width="12" height="22" rx="3">
+      <animate attributeName="height" values="22;38;22" dur="2.4s" begin=".8s"   repeatCount="indefinite"/>
+      <animate attributeName="y"      values="248;232;248" dur="2.4s" begin=".8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="158" y="242" width="12" height="28" rx="3">
+      <animate attributeName="height" values="28;14;28" dur="2.4s" begin="1s"    repeatCount="indefinite"/>
+      <animate attributeName="y"      values="242;256;242" dur="2.4s" begin="1s"  repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- stats -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="250" y="250" font-size="12" fill="#6f7899">repos</text>
+    <text x="250" y="270" font-size="18" font-weight="600" fill="#ffffff">24</text>
+
+    <text x="340" y="250" font-size="12" fill="#6f7899">followers</text>
+    <text x="340" y="270" font-size="18" font-weight="600" fill="#ffffff">2</text>
+
+    <text x="450" y="250" font-size="12" fill="#6f7899">merged PRs</text>
+    <text x="450" y="270" font-size="18" font-weight="600" fill="#ffffff">57</text>
+
+    <text x="580" y="250" font-size="12" fill="#6f7899">since</text>
+    <text x="580" y="270" font-size="18" font-weight="600" fill="#ffffff">2023</text>
+  </g>
+
+  <!-- orbiting dot -->
+  <circle cx="838" cy="74" r="24" fill="none" stroke="#7c5cff" stroke-opacity=".3"/>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 838 74" to="360 838 74" dur="11s" repeatCount="indefinite"/>
+    <circle cx="838" cy="50" r="4.5" fill="#a78bfa"/>
+  </g>
+
+  <!-- github mark -->
+  <g transform="translate(820 236) scale(1.15)" fill="#ffffff" fill-opacity=".45">
+    <path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.97 3.22 9.18 7.69 10.67.56.1.77-.24.77-.54 0-.27-.01-1.16-.02-2.11-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.98.72.79 1.16 1.8 1.16 3.03 0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08 0 1.5-.01 2.71-.01 3.08 0 .3.2.65.78.54a11.26 11.26 0 0 0 7.68-10.67C23.25 5.48 18.27.5 12 .5z"/>
+  </g>
+</svg>

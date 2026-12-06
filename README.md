@@ -1,29 +1,29 @@
 <div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
-<img src="./assets/hero.svg" alt="CNDOIN — Starlight Archive" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/hero.svg?v=550255dd" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <!-- RESPONSIVE DASHBOARD (2-COL DESKTOP / 1-COL MOBILE) -->
 <p align="center">
-  <img src="./assets/telemetry.svg" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
-  <img src="./assets/loadout.svg" alt="CNDOIN — Core Engineering Domains" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/telemetry.svg?v=90d457cc" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/loadout.svg?v=a32313d2" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
 <!-- FEATURED COMMISSIONS HEADER -->
-<img src="./assets/commissions_header.svg" alt="Featured Commissions" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/commissions_header.svg?v=f6efbb8e" alt="Featured Commissions" width="100%" />
 
 <!-- RESPONSIVE CLICKABLE COMMISSIONS (2-COL DESKTOP / 1-COL MOBILE) -->
 <p align="center">
-  <a href="https://github.com/cndoin/re-perception"><img src="./assets/comm_1.svg" alt="re-perception" width="404" /></a>
-  <a href="https://github.com/cndoin/mr-agent-skills"><img src="./assets/comm_2.svg" alt="mr-agent-skills" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-douyin-cli"><img src="./assets/comm_3.svg" alt="dsh-douyin-cli" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-custom-theme"><img src="./assets/comm_4.svg" alt="dsh-custom-theme" width="404" /></a>
-  <a href="https://github.com/cndoin/loupe"><img src="./assets/comm_5.svg" alt="loupe" width="404" /></a>
-  <a href="https://github.com/cndoin/CortexDB"><img src="./assets/comm_6.svg" alt="CortexDB" width="404" /></a>
+  <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/comm_1.svg?v=6fff7b07" alt="re-perception" width="404" /></a>
+  <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/comm_2.svg?v=808b6e24" alt="mr-agent-skills" width="404" /></a>
+  <a href="https://github.com/cndoin/dsh-douyin-cli"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/comm_3.svg?v=b4d6efeb" alt="dsh-douyin-cli" width="404" /></a>
+  <a href="https://github.com/cndoin/dsh-custom-theme"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/comm_4.svg?v=a81fa713" alt="dsh-custom-theme" width="404" /></a>
+  <a href="https://github.com/cndoin/loupe"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/comm_5.svg?v=c8b5a72c" alt="loupe" width="404" /></a>
+  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/comm_6.svg?v=5b52979a" alt="CortexDB" width="404" /></a>
 </p>
 
 <!-- ANIMATED STARLIGHT FOOTER -->
-<img src="./assets/footer.svg" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/footer.svg?v=69c47640" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
 
 </div>
 

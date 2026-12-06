@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import base64
 import datetime as dt
+import hashlib
 import html
 import json
 import os
@@ -821,17 +822,23 @@ def build_footer_svg() -> str:
 '''
 
 
-def build_readme(stats: dict[str, Any]) -> str:
+def asset_url(login: str, filename: str) -> str:
+    """Use explicit raw URL + content hash so GitHub Camo & browsers bust cache immediately."""
+    digest = hashlib.sha256((ASSETS_DIR / filename).read_bytes()).hexdigest()[:8]
+    return f"https://raw.githubusercontent.com/{login}/{login}/main/assets/{filename}?v={digest}"
+
+
+def build_readme(stats: dict[str, Any], login: str) -> str:
     """
     Responsive GitHub Markdown layout:
     - Full-width hero, header & footer scale smoothly to 100%.
-    - Telemetry + Loadout and 6 Commission cards use width="408" with NO forced <br/>:
+    - Telemetry + Loadout and 6 Commission cards use width="404" with NO forced <br/>:
       -> Desktop (~896px): renders cleanly as 2 columns side-by-side!
       -> Mobile (~375px): GitHub's max-width:100% automatically stacks them into 1 big full-width card per row!
     """
     comms = stats["commissions"]
     comm_links = "\n".join(
-        f'  <a href="{c["url"]}"><img src="./assets/{c["file"]}" alt="{c["repo"]}" width="404" /></a>'
+        f'  <a href="{c["url"]}"><img src="{asset_url(login, c["file"])}" alt="{c["repo"]}" width="404" /></a>'
         for c in comms
     )
 
@@ -852,16 +859,16 @@ def build_readme(stats: dict[str, Any]) -> str:
     return f'''<div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
-<img src="./assets/hero.svg" alt="CNDOIN — Starlight Archive" width="100%" />
+<img src="{asset_url(login, 'hero.svg')}" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <!-- RESPONSIVE DASHBOARD (2-COL DESKTOP / 1-COL MOBILE) -->
 <p align="center">
-  <img src="./assets/telemetry.svg" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
-  <img src="./assets/loadout.svg" alt="CNDOIN — Core Engineering Domains" width="404" />
+  <img src="{asset_url(login, 'telemetry.svg')}" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="{asset_url(login, 'loadout.svg')}" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
 <!-- FEATURED COMMISSIONS HEADER -->
-<img src="./assets/commissions_header.svg" alt="Featured Commissions" width="100%" />
+<img src="{asset_url(login, 'commissions_header.svg')}" alt="Featured Commissions" width="100%" />
 
 <!-- RESPONSIVE CLICKABLE COMMISSIONS (2-COL DESKTOP / 1-COL MOBILE) -->
 <p align="center">
@@ -869,7 +876,7 @@ def build_readme(stats: dict[str, Any]) -> str:
 </p>
 
 <!-- ANIMATED STARLIGHT FOOTER -->
-<img src="./assets/footer.svg" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+<img src="{asset_url(login, 'footer.svg')}" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
 
 </div>
 
@@ -917,7 +924,7 @@ def main() -> int:
     for item in stats["commissions"]:
         (ASSETS_DIR / item["file"]).write_text(build_commission_svg(item), encoding="utf-8")
     (ASSETS_DIR / "footer.svg").write_text(build_footer_svg(), encoding="utf-8")
-    README_PATH.write_text(build_readme(stats), encoding="utf-8")
+    README_PATH.write_text(build_readme(stats, args.login), encoding="utf-8")
 
     # Clean up old dossier.svg if present
     old_dossier = ASSETS_DIR / "dossier.svg"

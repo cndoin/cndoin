@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="108" viewBox="0 0 960 108" role="img" aria-label="Cndoin Inter-Knot Footer">
+  <title>CNDOIN // INTER-KNOT RADIO &amp; GRIMOIRE</title>
+  <defs>
+    <clipPath id="footerClip">
+      <path d="M 14 0 L 946 0 L 960 14 L 960 94 L 946 108 L 14 108 L 0 94 L 0 14 Z"/>
+    </clipPath>
+    <linearGradient id="footerLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D8FA00"/>
+      <stop offset="50%" stop-color="#39C5BB"/>
+      <stop offset="100%" stop-color="#FF7EB6"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="960" height="108" fill="#0B0E15"/>
+
+    <!-- Cute Custom Bangboo-Inspired Cyber-Rabbit Pixel Mascot -->
+    <g transform="translate(26, 20)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="2.2s" repeatCount="indefinite"/>
+        <!-- Ears -->
+        <rect x="10" y="0" width="9" height="22" rx="4.5" fill="#1C2436" stroke="#39C5BB" stroke-width="1.5"/>
+        <rect x="33" y="0" width="9" height="22" rx="4.5" fill="#1C2436" stroke="#D8FA00" stroke-width="1.5"/>
+        <rect x="13" y="5" width="3" height="12" rx="1.5" fill="#39C5BB"/>
+        <rect x="36" y="5" width="3" height="12" rx="1.5" fill="#D8FA00"/>
+        <!-- Head / Visor -->
+        <rect x="4" y="18" width="44" height="38" rx="14" fill="#151B29" stroke="#334155" stroke-width="1.5"/>
+        <rect x="10" y="26" width="32" height="18" rx="6" fill="#070A10"/>
+        <!-- Blinking Neon Eyes -->
+        <rect x="16" y="31" width="6" height="8" rx="2" fill="#D8FA00">
+          <animate attributeName="height" values="8;8;1;8;8" keyTimes="0;0.45;0.5;0.55;1" dur="4.2s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="31;31;35;31;31" keyTimes="0;0.45;0.5;0.55;1" dur="4.2s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="30" y="31" width="6" height="8" rx="2" fill="#39C5BB">
+          <animate attributeName="height" values="8;8;1;8;8" keyTimes="0;0.45;0.5;0.55;1" dur="4.2s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="31;31;35;31;31" keyTimes="0;0.45;0.5;0.55;1" dur="4.2s" repeatCount="indefinite"/>
+        </rect>
+        <!-- Tiny Scarf Accent -->
+        <rect x="14" y="54" width="24" height="6" rx="3" fill="#FF6B2B"/>
+      </g>
+    </g>
+
+    <!-- Animated Spectrum Bars -->
+    <rect x="96" y="64" width="6" height="14" rx="2" fill="#D8FA00" opacity="0.9"><animate attributeName="height" values="14;35;45;14" dur="1.05s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="y" values="64;43;33;64" dur="1.05s" begin="-0.00s" repeatCount="indefinite"/></rect><rect x="106" y="50" width="6" height="28" rx="2" fill="#39C5BB" opacity="0.9"><animate attributeName="height" values="28;45;31;28" dur="1.26s" begin="-0.17s" repeatCount="indefinite"/><animate attributeName="y" values="50;33;47;50" dur="1.26s" begin="-0.17s" repeatCount="indefinite"/></rect><rect x="116" y="58" width="6" height="20" rx="2" fill="#38BDF8" opacity="0.9"><animate attributeName="height" values="20;33;33;20" dur="1.47s" begin="-0.34s" repeatCount="indefinite"/><animate attributeName="y" values="58;45;45;58" dur="1.47s" begin="-0.34s" repeatCount="indefinite"/></rect><rect x="126" y="40" width="6" height="38" rx="2" fill="#D8FA00" opacity="0.9"><animate attributeName="height" values="38;27;39;38" dur="1.68s" begin="-0.51s" repeatCount="indefinite"/><animate attributeName="y" values="40;51;39;40" dur="1.68s" begin="-0.51s" repeatCount="indefinite"/></rect><rect x="136" y="54" width="6" height="24" rx="2" fill="#39C5BB" opacity="0.9"><animate attributeName="height" values="24;17;11;24" dur="1.89s" begin="-0.68s" repeatCount="indefinite"/><animate attributeName="y" values="54;61;67;54" dur="1.89s" begin="-0.68s" repeatCount="indefinite"/></rect><rect x="146" y="34" width="6" height="44" rx="2" fill="#38BDF8" opacity="0.9"><animate attributeName="height" values="44;25;27;44" dur="1.05s" begin="-0.85s" repeatCount="indefinite"/><animate attributeName="y" values="34;53;51;34" dur="1.05s" begin="-0.85s" repeatCount="indefinite"/></rect><rect x="156" y="48" width="6" height="30" rx="2" fill="#D8FA00" opacity="0.9"><animate attributeName="height" values="30;15;41;30" dur="1.26s" begin="-1.02s" repeatCount="indefinite"/><animate attributeName="y" values="48;63;37;48" dur="1.26s" begin="-1.02s" repeatCount="indefinite"/></rect><rect x="166" y="60" width="6" height="18" rx="2" fill="#39C5BB" opacity="0.9"><animate attributeName="height" values="18;19;23;18" dur="1.47s" begin="-1.19s" repeatCount="indefinite"/><animate attributeName="y" values="60;59;55;60" dur="1.47s" begin="-1.19s" repeatCount="indefinite"/></rect><rect x="176" y="36" width="6" height="42" rx="2" fill="#38BDF8" opacity="0.9"><animate attributeName="height" values="42;11;17;42" dur="1.68s" begin="-1.36s" repeatCount="indefinite"/><animate attributeName="y" values="36;67;61;36" dur="1.68s" begin="-1.36s" repeatCount="indefinite"/></rect><rect x="186" y="44" width="6" height="34" rx="2" fill="#D8FA00" opacity="0.9"><animate attributeName="height" values="34;43;19;34" dur="1.89s" begin="-0.13s" repeatCount="indefinite"/><animate attributeName="y" values="44;35;59;44" dur="1.89s" begin="-0.13s" repeatCount="indefinite"/></rect><rect x="196" y="56" width="6" height="22" rx="2" fill="#39C5BB" opacity="0.9"><animate attributeName="height" values="22;47;43;22" dur="1.05s" begin="-0.30s" repeatCount="indefinite"/><animate attributeName="y" values="56;31;35;56" dur="1.05s" begin="-0.30s" repeatCount="indefinite"/></rect><rect x="206" y="42" width="6" height="36" rx="2" fill="#38BDF8" opacity="0.9"><animate attributeName="height" values="36;13;29;36" dur="1.26s" begin="-0.47s" repeatCount="indefinite"/><animate attributeName="y" values="42;65;49;42" dur="1.26s" begin="-0.47s" repeatCount="indefinite"/></rect><rect x="216" y="52" width="6" height="26" rx="2" fill="#D8FA00" opacity="0.9"><animate attributeName="height" values="26;31;21;26" dur="1.47s" begin="-0.64s" repeatCount="indefinite"/><animate attributeName="y" values="52;47;57;52" dur="1.47s" begin="-0.64s" repeatCount="indefinite"/></rect><rect x="226" y="38" width="6" height="40" rx="2" fill="#39C5BB" opacity="0.9"><animate attributeName="height" values="40;41;8;40" dur="1.68s" begin="-0.81s" repeatCount="indefinite"/><animate attributeName="y" values="38;37;70;38" dur="1.68s" begin="-0.81s" repeatCount="indefinite"/></rect><rect x="236" y="62" width="6" height="16" rx="2" fill="#38BDF8" opacity="0.9"><animate attributeName="height" values="16;49;13;16" dur="1.89s" begin="-0.98s" repeatCount="indefinite"/><animate attributeName="y" values="62;29;65;62" dur="1.89s" begin="-0.98s" repeatCount="indefinite"/></rect><rect x="246" y="50" width="6" height="28" rx="2" fill="#D8FA00" opacity="0.9"><animate attributeName="height" values="28;45;31;28" dur="1.05s" begin="-1.15s" repeatCount="indefinite"/><animate attributeName="y" values="50;33;47;50" dur="1.05s" begin="-1.15s" repeatCount="indefinite"/></rect>
+    <line x1="94" y1="82" x2="256" y2="82" stroke="#26324A" stroke-width="1.5"/>
+
+    <!-- Center ACG Homage Quote (AOT x Star Rail x Frieren x ZZZ) -->
+    <text x="530" y="42" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" fill="#F1F5F9" letter-spacing="0.8">
+      「壁の向こうへ、星海の果てへ、蒼月草の咲く場所へ。」
+    </text>
+    <text x="530" y="64" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#39C5BB" letter-spacing="1.4">
+      NEW ERIDU  ·  RHODES ISLAND  ·  ASTRAL EXPRESS  ·  BEYOND JOURNEY'S END
+    </text>
+    <text x="530" y="84" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">
+      Press ★ on any commission that sparks joy — auto-synced via GitHub Actions
+    </text>
+
+    <!-- Right Sync Status -->
+    <g transform="translate(806, 26)">
+      <rect x="0" y="0" width="132" height="56" rx="8" fill="#121722" stroke="#26324A"/>
+      <circle cx="16" cy="20" r="3.5" fill="#D8FA00">
+        <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="23.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="800" fill="#D8FA00" letter-spacing="0.8">NODE SYNC</text>
+      <text x="14" y="43" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#CBD5E1">2026.12.06 UTC</text>
+    </g>
+
+    <rect x="0" y="105.5" width="960" height="2.5" fill="url(#footerLine)"/>
+    <path d="M 14 0.75 L 946 0.75 L 959.25 14 L 959.25 94 L 946 107.25 L 14 107.25 L 0.75 94 L 0.75 14 Z"
+          fill="none" stroke="#253047" stroke-width="1.2"/>
+  </g>
+</svg>

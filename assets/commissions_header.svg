@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="44" viewBox="0 0 960 44" role="img" aria-label="Inter-Knot Commissions Header">
-  <title>INTER-KNOT COMMISSIONS</title>
-  <rect x="0" y="6" width="960" height="32" rx="6" fill="#0D1119" stroke="#222C40" stroke-width="1"/>
-  <polygon points="10,6 226,6 216,38 0,38" fill="#D8FA00"/>
-  <text x="112" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="900" fill="#0B0D12" letter-spacing="1.2">INTER-KNOT // 绳网核心委托</text>
-  <text x="242" y="26" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="700" fill="#94A3B8" letter-spacing="1">AUTO-SYNCED FROM PINS &amp; LATEST REPOS — CLICK ANY CARD</text>
-  <circle cx="914" cy="22" r="3.5" fill="#39C5BB">
-    <animate attributeName="opacity" values="1;0.2;1" dur="1.8s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="48" viewBox="0 0 800 48" role="img" aria-label="Featured Commissions Header">
+  <title>FEATURED COMMISSIONS</title>
+  <rect x="0" y="6" width="800" height="36" rx="12" fill="#0B101D" stroke="#22304A" stroke-width="1.2"/>
+  <rect x="10" y="12" width="198" height="24" rx="12" fill="#39C5BB" fill-opacity="0.18" stroke="#39C5BB" stroke-opacity="0.55"/>
+  <text x="109" y="28" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#67E8F9" letter-spacing="0.8">✦ 精选委托 · COMMISSIONS</text>
+  <text x="224" y="28" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#94A3B8" letter-spacing="0.8">AUTO-SYNCED LIVE REPOS · CLICK TO OPEN</text>
+  <circle cx="754" cy="24" r="4" fill="#FF8EC4">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <text x="944" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="800" fill="#39C5BB">06</text>
+  <text x="782" y="28.5" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="800" fill="#FF9ED2">06</text>
 </svg>

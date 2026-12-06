@@ -9,16 +9,16 @@
 <!-- INTER-KNOT COMMISSIONS HEADER -->
 <img src="./assets/commissions_header.svg" alt="Inter-Knot Signature Commissions" width="100%" />
 
-<!-- CLICKABLE 2x3 INTER-KNOT COMMISSION BOARD -->
+<!-- CLICKABLE 2x3 INTER-KNOT COMMISSION BOARD (AUTO-SYNCED) -->
 <p align="center">
-  <a href="https://github.com/cndoin/CortexDB"><img src="./assets/comm_1.svg" alt="CortexDB — Deterministic AI Memory Engine" width="49.2%" /></a>
-  <a href="https://github.com/cndoin/re-perception"><img src="./assets/comm_2.svg" alt="re-perception — AI Reverse Engineering Toolkit" width="49.2%" /></a>
+  <a href="https://github.com/cndoin/re-perception"><img src="./assets/comm_1.svg" alt="re-perception" width="49.2%" /></a>
+  <a href="https://github.com/cndoin/mr-agent-skills"><img src="./assets/comm_2.svg" alt="mr-agent-skills" width="49.2%" /></a>
   <br />
-  <a href="https://github.com/cndoin/photon-ring"><img src="./assets/comm_3.svg" alt="photon-ring — Black Hole Lensing in Python & WebGL" width="49.2%" /></a>
-  <a href="https://github.com/cndoin/loupe"><img src="./assets/comm_4.svg" alt="loupe — AI Agent Design Audit Magnifier" width="49.2%" /></a>
+  <a href="https://github.com/cndoin/dsh-douyin-cli"><img src="./assets/comm_3.svg" alt="dsh-douyin-cli" width="49.2%" /></a>
+  <a href="https://github.com/cndoin/dsh-custom-theme"><img src="./assets/comm_4.svg" alt="dsh-custom-theme" width="49.2%" /></a>
   <br />
-  <a href="https://github.com/cndoin/dsh-lean4"><img src="./assets/comm_5.svg" alt="dsh-lean4 — Lean 4 Formal Verification for DSH" width="49.2%" /></a>
-  <a href="https://github.com/cndoin/routerdock"><img src="./assets/comm_6.svg" alt="routerdock — Touch-First ESP32 OpenWrt Companion" width="49.2%" /></a>
+  <a href="https://github.com/cndoin/loupe"><img src="./assets/comm_5.svg" alt="loupe" width="49.2%" /></a>
+  <a href="https://github.com/cndoin/CortexDB"><img src="./assets/comm_6.svg" alt="CortexDB" width="49.2%" /></a>
 </p>
 
 <!-- INTER-KNOT RADIO // ANIMATED FOOTER -->
@@ -29,19 +29,19 @@
 <br />
 
 <details>
-<summary><code>[+] SIDE COMMISSIONS // 更多分支委托档案 (DeepSeek Harness · Bioinfo · OpenWrt · Self-Hosted)</code></summary>
+<summary><code>[+] SIDE COMMISSIONS // 最近活跃分支委托 (Auto-Synced from Latest Repos)</code></summary>
 
 <br />
 
-| Code | Repository | Domain | Summary |
-| :--- | :--- | :--- | :--- |
-| `SD-01` | [**seekfleet**](https://github.com/cndoin/seekfleet) | `TypeScript` | Cross-platform AI agent fleet control plane with MCP, LAN dashboard & policies |
-| `SD-02` | [**touchstone**](https://github.com/cndoin/touchstone) | `Python` | 反幻觉工程套件：可执行核查、证据追踪与稳定性闸门 |
-| `SD-03` | [**OpenForge-30**](https://github.com/cndoin/OpenForge-30) | `TypeScript` | 30 self-hosted open-source SaaS alternatives — real SQLite, real API, Playwright tests |
-| `SD-04` | [**med-biostat-skill**](https://github.com/cndoin/med-biostat-skill) | `Python` | Evidence-first bioinformatics & medical research skill — 41 analysis methods |
-| `SD-05` | [**luci-app-fluxora**](https://github.com/cndoin/luci-app-fluxora) | `JavaScript` | Fluxora 流光 — lightweight persistent WAN traffic observatory for OpenWrt LuCI |
-| `SD-06` | [**dsh-douyin-cli**](https://github.com/cndoin/dsh-douyin-cli) | `JavaScript` | DeepSeek Harness plugin for Douyin Open CLI with 7 Agent tools & QR login UI |
-| `SD-07` | [**vacuity**](https://github.com/cndoin/vacuity) | `Python` | Find tests that pass no matter what your code does — tautology & mutation testing |
-| `SD-08` | [**minimax-studio-android**](https://github.com/cndoin/minimax-studio-android) | `Kotlin` | Open-source Android multimodal AI client (Jetpack Compose) |
+| Code | Repository | Lang | Summary | Updated |
+| :--- | :--- | :--- | :--- | :--- |
+| `SD-01` | [**vacuity**](https://github.com/cndoin/vacuity) | `Python` | Find tests that pass no matter what your code does. Static tautology detection plus scoped muta… | `2026-12-04` |
+| `SD-02` | [**seekfleet**](https://github.com/cndoin/seekfleet) | `TypeScript` | Cross-platform AI agent fleet control plane with MCP, LAN dashboard, metrics, policies, and ses… | `2026-12-04` |
+| `SD-03` | [**med-biostat-skill**](https://github.com/cndoin/med-biostat-skill) | `Python` | Evidence-first bioinformatics & medical research skill for AI agents. 41 analysis methods — Men… | `2026-12-04` |
+| `SD-04` | [**cytoscape-agent-skill**](https://github.com/cndoin/cytoscape-agent-skill) | `Python` | Drive the original Cytoscape Desktop engine from AI agents via CyREST, Commands API, and MCP. | `2026-12-04` |
+| `SD-05` | [**gitpilot**](https://github.com/cndoin/gitpilot) | `Python` | AI-driven GitHub release commander with verifiable commits, pushes, releases, and open-source r… | `2026-12-04` |
+| `SD-06` | [**packwrt**](https://github.com/cndoin/packwrt) | `Python` | AI skill and zero-dependency toolkit for scaffolding, validating, building, and testing OpenWrt… | `2026-12-04` |
+| `SD-07` | [**dsh-token-insight**](https://github.com/cndoin/dsh-token-insight) | `JavaScript` | Token usage panel for DeepSeek Harness (DSH): today by time of day, last 7/30 days, per model.… | `2026-12-04` |
+| `SD-08` | [**luci-app-fluxora**](https://github.com/cndoin/luci-app-fluxora) | `JavaScript` | Fluxora 流光 — a lightweight, persistent WAN traffic observatory for OpenWrt LuCI. ARM + x86; Eng… | `2026-12-03` |
 
 </details>

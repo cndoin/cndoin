@@ -23,7 +23,8 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-ASSETS_DIR = ROOT / "assets"
+ASSETS_DIR = ROOT / "assets" / "starlight"
+HERO_ART_PATH = ROOT / "assets" / "hero_art.jpg"
 README_PATH = ROOT / "README.md"
 
 FONT_SANS = (
@@ -356,10 +357,9 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
 
 
 def load_hero_art_b64() -> str:
-    jpg_path = ASSETS_DIR / "hero_art.jpg"
-    if not jpg_path.exists():
-        raise FileNotFoundError(f"Missing {jpg_path}")
-    return base64.b64encode(jpg_path.read_bytes()).decode("ascii")
+    if not HERO_ART_PATH.exists():
+        raise FileNotFoundError(f"Missing {HERO_ART_PATH}")
+    return base64.b64encode(HERO_ART_PATH.read_bytes()).decode("ascii")
 
 
 def build_hero_svg(stats: dict[str, Any], hero_b64: str) -> str:
@@ -825,7 +825,7 @@ def build_footer_svg() -> str:
 def asset_url(login: str, filename: str) -> str:
     """Use explicit raw URL + content hash so GitHub Camo & browsers bust cache immediately."""
     digest = hashlib.sha256((ASSETS_DIR / filename).read_bytes()).hexdigest()[:8]
-    return f"https://raw.githubusercontent.com/{login}/{login}/main/assets/{filename}?v={digest}"
+    return f"https://raw.githubusercontent.com/{login}/{login}/main/assets/starlight/{filename}?v={digest}"
 
 
 def build_readme(stats: dict[str, Any], login: str) -> str:

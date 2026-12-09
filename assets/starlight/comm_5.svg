@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="156" viewBox="0 0 420 156" role="img" aria-label="dsh-custom-theme">
-  <title>05 // dsh-custom-theme</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="156" viewBox="0 0 420 156" role="img" aria-label="dsh-douyin-cli">
+  <title>05 // dsh-douyin-cli</title>
   <defs>
     <clipPath id="cardClip"><rect width="420" height="156" rx="14"/></clipPath>
     <linearGradient id="accentGlow" x1="0" y1="0" x2="1" y2="1">
@@ -24,14 +24,14 @@
     <text x="332" y="29" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="700" fill="#E2E8F0">JavaScript</text>
 
     <!-- Repo Name -->
-    <text x="20" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="800" fill="#F8FAFC">dsh-custom-theme</text>
+    <text x="20" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="800" fill="#F8FAFC">dsh-douyin-cli</text>
 
     <!-- Clean 2-Line Description -->
-    <text x="20" y="90" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#CBD5E1">Bring tweakcn CSS themes to DeepSeek</text>
-    <text x="20" y="107" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#8B9BB8">Harness: light/dark palettes, wallpapers, …</text>
+    <text x="20" y="90" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#CBD5E1">DeepSeek Harness (DSH) plugin for</text>
+    <text x="20" y="107" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#8B9BB8">Douyin official douyin-open-cli with 7 Age…</text>
 
     <!-- Tags + CTA -->
-    <rect x="20" y="116" width="56" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="48.0" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">CSS</text><rect x="84" y="116" width="107" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="137.4" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">CUSTOM THEME</text><rect x="199" y="116" width="85" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="241.1" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">DARK MODE</text>
+    <rect x="20" y="116" width="62" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="51.2" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">CORDIS</text><rect x="90" y="116" width="62" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="121.6" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">DOUYIN</text><rect x="161" y="116" width="56" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="188.8" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">DSH</text>
     <text x="402" y="131" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#FDE68A">OPEN ↗</text>
 
     <!-- Gentle Animated Bottom Shimmer -->

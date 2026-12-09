@@ -109,7 +109,7 @@
     <g transform="translate(34, 282)">
       <rect x="0" y="0" width="132" height="58" rx="10" fill="#0F172A" fill-opacity="0.84" stroke="#39C5BB" stroke-opacity="0.45"/>
       <text x="14" y="21" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">COMMITS</text>
-      <text x="14" y="47" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="24" font-weight="800" fill="#67E8F9">700</text>
+      <text x="14" y="47" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="24" font-weight="800" fill="#67E8F9">711</text>
 
       <rect x="144" y="0" width="132" height="58" rx="10" fill="#0F172A" fill-opacity="0.84" stroke="#FF8EC4" stroke-opacity="0.45"/>
       <text x="158" y="21" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">REPOS</text>

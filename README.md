@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=c7ce623a" alt="CNDOIN — Starlight Archive" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=77059e76" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <!-- RESPONSIVE DASHBOARD (2-COL DESKTOP / 1-COL MOBILE) -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=d27b5b77" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=5ab3b785" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -16,14 +16,14 @@
 <p align="center">
   <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=f8944455" alt="re-perception" width="404" /></a>
   <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=db144669" alt="mr-agent-skills" width="404" /></a>
-  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=20d31450" alt="erdos-1108-certs" width="404" /></a>
+  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=a1a01341" alt="erdos-1108-certs" width="404" /></a>
   <a href="https://github.com/cndoin/dsh-douyin-cli"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=de36a266" alt="dsh-douyin-cli" width="404" /></a>
   <a href="https://github.com/cndoin/dsh-custom-theme"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=e49de8af" alt="dsh-custom-theme" width="404" /></a>
   <a href="https://github.com/cndoin/loupe"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=e29fd25d" alt="loupe" width="404" /></a>
 </p>
 
 <!-- ANIMATED STARLIGHT FOOTER -->
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=4f67c67a" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=e1b14ccf" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
 
 </div>
 

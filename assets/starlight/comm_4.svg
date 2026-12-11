@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="156" viewBox="0 0 420 156" role="img" aria-label="CortexDB">
-  <title>04 // CortexDB</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="156" viewBox="0 0 420 156" role="img" aria-label="erdos-1108-certs">
+  <title>04 // erdos-1108-certs</title>
   <defs>
     <clipPath id="cardClip"><rect width="420" height="156" rx="14"/></clipPath>
     <linearGradient id="accentGlow" x1="0" y1="0" x2="1" y2="1">
@@ -17,21 +17,21 @@
     <!-- Top Row: Rank Badge + Category + Language -->
     <rect x="20" y="14" width="40" height="22" rx="6" fill="#C4B5FD"/>
     <text x="40" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="900" fill="#120C21">S+</text>
-    <text x="70" y="29" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#C4B5FD" letter-spacing="0.8">04 · AI MEMORY</text>
+    <text x="70" y="29" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#C4B5FD" letter-spacing="0.8">04 · FORMAL VERIFY</text>
 
     <rect x="308" y="14" width="94" height="22" rx="11" fill="#131B2E" stroke="#273654"/>
-    <circle cx="322" cy="25" r="4" fill="#67E8F9"/>
-    <text x="332" y="29" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="700" fill="#E2E8F0">TypeScript</text>
+    <circle cx="322" cy="25" r="4" fill="#39C5BB"/>
+    <text x="332" y="29" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="700" fill="#E2E8F0">Lean</text>
 
     <!-- Repo Name -->
-    <text x="20" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="800" fill="#F8FAFC">CortexDB</text>
+    <text x="20" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="22.5" font-weight="800" fill="#F8FAFC">erdos-1108-certs</text>
 
     <!-- Clean 2-Line Description -->
-    <text x="20" y="90" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#CBD5E1">确定性 AI 记忆引擎 · 双时态因果图扩散</text>
-    <text x="20" y="107" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#8B9BB8">0.74ms CSR solver · local ONNX · MCP native</text>
+    <text x="20" y="90" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.2" font-weight="600" fill="#CBD5E1">Partial results for Erdos Problem</text>
+    <text x="20" y="107" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" fill="#8B9BB8">#1108: Lean 4 formalizations and determini…</text>
 
     <!-- Tags + CTA -->
-    <rect x="20" y="116" width="56" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="48.0" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">MCP</text><rect x="84" y="116" width="92" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="130.0" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">0.74ms CSR</text><rect x="184" y="116" width="107" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="237.4" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">CAUSAL GRAPH</text>
+    <rect x="20" y="116" width="56" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="48.0" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">LEAN</text><rect x="84" y="116" width="62" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="115.2" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">ACTIVE</text><rect x="154" y="116" width="92" height="22" rx="6" fill="#141D30" stroke="#263552" stroke-width="1"/><text x="200.4" y="131" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#CBD5E1">2026-12-09</text>
     <text x="402" y="131" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#C4B5FD">OPEN ↗</text>
 
     <!-- Gentle Animated Bottom Shimmer -->

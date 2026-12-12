@@ -5,7 +5,7 @@
 
 <!-- RESPONSIVE DASHBOARD (2-COL DESKTOP / 1-COL MOBILE) -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=1936b857" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=ce533c47" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -23,7 +23,7 @@
 </p>
 
 <!-- ANIMATED STARLIGHT FOOTER -->
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=51184b53" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=080a2898" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
 
 </div>
 

@@ -889,89 +889,132 @@ def asset_url(login: str, filename: str) -> str:
     return f"https://raw.githubusercontent.com/{login}/{login}/main/assets/starlight/{filename}?v={digest}"
 
 
+def activity_text(value: str, limit: float) -> str:
+    """Keep dynamic titles within card bounds; escape only after truncation."""
+    clean = " ".join(str(value or "").split())
+    width = 0.0
+    out = []
+    for ch in clean:
+        w = char_visual_width(ch)
+        if width + w > limit - 2:
+            return "".join(out).rstrip() + "…"
+        out.append(ch)
+        width += w
+    return "".join(out)
+
+
+def build_activity_svg(stats: dict[str, Any], kind: str) -> str:
+    commits = kind == "commits"
+    accent = "#FF8EC4" if commits else "#39C5BB"
+    title = "最新代码提交" if commits else "最近活跃仓库"
+    subtitle = "COMMIT SIGNAL" if commits else "REPOSITORY SIGNAL"
+    items = stats["recent_commits"] if commits else stats["side_repos"]
+    rows = []
+    for i, item in enumerate(items[:8]):
+        y = 77 + i * 43
+        if commits:
+            name = item["repo"]
+            date = item["committedDate"][5:10]
+            detail = f'{item["oid"][:7]} · {item["messageHeadline"]}'
+        else:
+            name = item["name"]
+            date = (item.get("pushedAt") or "")[5:10] or "—"
+            lang = (item.get("primaryLanguage") or {}).get("name") or "Code"
+            detail = f'{lang} · {item.get("description") or "Open source"}'
+        rows.append(f'''
+    <g transform="translate(20,{y})">
+      <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
+      <circle cx="13" cy="13" r="2.5" fill="{accent}" opacity=".9"/>
+      <text x="23" y="16" font-family="{FONT_MONO}" font-size="12.5" font-weight="700" fill="#E2E8F0">{esc(activity_text(name, 35))}</text>
+      <text x="367" y="16" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" fill="{accent}">{esc(date)}</text>
+      <text x="23" y="30" font-family="{FONT_MONO}" font-size="10" fill="#94A3B8">{esc(activity_text(detail, 52))}</text>
+    </g>''')
+    if not rows:
+        rows.append(f'<text x="210" y="200" text-anchor="middle" font-family="{FONT_SANS}" font-size="13" fill="#94A3B8">暂无可见公开活动</text>')
+    note = "默认分支 · 本人提交" if commits else "公开仓库 · 最近推送"
+    count = f"{min(8, len(items)):02d} / {len(items):02d}"
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="420" height="456" viewBox="0 0 420 456" role="img" aria-label="{title}">
+  <title>{title} · {subtitle}</title>
+  <defs>
+    <linearGradient id="activityTop"><stop stop-color="{accent}"/><stop offset="1" stop-color="#C4B5FD" stop-opacity=".2"/></linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="418.5" height="454.5" rx="16" fill="#0B101D" stroke="#22304A" stroke-width="1.5"/>
+  <path d="M16 2 H404" stroke="url(#activityTop)" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="22" y="27" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{accent}" letter-spacing="1.2">{subtitle}</text>
+  <text x="22" y="53" font-family="{FONT_SANS}" font-size="22" font-weight="700" fill="#F8FAFC">{title}</text>
+  <text x="398" y="52" text-anchor="end" font-family="{FONT_MONO}" font-size="11" fill="#94A3B8">{count}</text>
+  <path d="M22 65 H398" stroke="#263756"/>
+  {''.join(rows)}
+  <text x="23" y="439" font-family="{FONT_SANS}" font-size="10" fill="#94A3B8">{note}</text>
+  <text x="398" y="439" text-anchor="end" font-family="{FONT_MONO}" font-size="10" fill="#64748B">UTC · AUTO SYNC</text>
+</svg>
+'''
+
+
 def build_readme(stats: dict[str, Any], login: str) -> str:
-    """
-    Responsive GitHub Markdown layout:
-    - Full-width hero, header & footer scale smoothly to 100%.
-    - Telemetry + Loadout and 6 Commission cards use width="404" with NO forced <br/>:
-      -> Desktop (~896px): renders cleanly as 2 columns side-by-side!
-      -> Mobile (~375px): GitHub's max-width:100% automatically stacks them into 1 big full-width card per row!
-    """
-    comms = stats["commissions"]
     comm_links = "\n".join(
-        f'  <a href="{c["url"]}"><img src="{asset_url(login, c["file"])}" alt="{c["repo"]}" width="404" /></a>'
-        for c in comms
+        f'  <a href="{esc(c["url"])}"><img src="{asset_url(login, c["file"])}" alt="{esc(c["repo"])}" width="404" /></a>'
+        for c in stats["commissions"]
     )
 
-    side_rows = []
-    for idx, r in enumerate(stats["side_repos"], start=1):
-        name = r["name"]
-        url = r.get("url") or f"https://github.com/cndoin/{name}"
-        lang = (r.get("primaryLanguage") or {}).get("name") or "Code"
-        desc = " ".join((r.get("description") or "Open-source project").split()).replace("|", "\\|")
-        if len(desc) > 90:
-            desc = desc[:89].rstrip() + "…"
-        updated = (r.get("pushedAt") or "")[:10]
-        side_rows.append(
-            f"| `0{idx}` | [**{name}**]({url}) | `{lang}` | {desc} | `{updated}` |"
-        )
-    side_table = "\n".join(side_rows)
+    def md_text(value: str) -> str:
+        return (esc(value).replace("|", "&#124;").replace("`", "&#96;")
+                .replace("[", "&#91;").replace("]", "&#93;")
+                .replace("*", "&#42;").replace("_", "&#95;"))
 
-    commit_rows = []
-    for c in stats["recent_commits"]:
-        headline = " ".join(c["messageHeadline"].split())[:100]
-        headline = esc(headline).replace("|", "&#124;").replace("`", "&#96;").replace("[", "&#91;").replace("]", "&#93;")
-        branch = esc(c["branch"]).replace("|", "&#124;").replace("`", "&#96;")
-        commit_rows.append(f"| `{c['committedDate'][:10]}` | {c['repo']} | `{branch}` | [{c['oid'][:7]}]({c['url']}) | {headline} |")
-    commit_table = "\n".join(commit_rows) or "| — | — | — | — | No visible matching commits |"
+    push_links = "\n".join(
+        f'- [{md_text(r["name"])}]({r["url"]}) · `{(r.get("pushedAt") or "")[:10]}`'
+        for r in stats["side_repos"]
+    ) or "- 暂无公开仓库活动"
+    commit_links = "\n".join(
+        f'- **{md_text(c["repo"])}** · [{c["oid"][:7]}]({c["url"]}) · `{c["committedDate"][:10]}` — {md_text(activity_text(c["messageHeadline"], 100))}'
+        for c in stats["recent_commits"]
+    ) or "- 暂无可见提交"
 
     return f'''<div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
 <img src="{asset_url(login, 'hero.svg')}" alt="CNDOIN — Starlight Archive" width="100%" />
 
-<!-- RESPONSIVE DASHBOARD (2-COL DESKTOP / 1-COL MOBILE) -->
 <p align="center">
   <img src="{asset_url(login, 'telemetry.svg')}" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="{asset_url(login, 'loadout.svg')}" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
-<!-- FEATURED COMMISSIONS HEADER -->
 <img src="{asset_url(login, 'commissions_header.svg')}" alt="Featured Commissions" width="100%" />
 
-<!-- RESPONSIVE CLICKABLE COMMISSIONS (2-COL DESKTOP / 1-COL MOBILE) -->
 <p align="center">
 {comm_links}
 </p>
 
-<!-- ANIMATED STARLIGHT FOOTER -->
-<img src="{asset_url(login, 'footer.svg')}" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+<!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
+<p align="center">
+  <a href="https://github.com/{login}?tab=repositories"><img src="{asset_url(login, 'activity_repos.svg')}" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/{login}"><img src="{asset_url(login, 'activity_commits.svg')}" alt="最新代码提交 · Commit Signal" width="404" /></a>
+</p>
 
 </div>
 
-<br />
-
 <details>
-<summary><code>[+] SIDE COMMISSIONS // 最近推送的公开仓库 (Recent Repository Pushes)</code></summary>
+<summary>查看活动详情与提交链接</summary>
 
-<br />
+**最新提交**
 
-| # | Repository | Lang | Summary | Last push (UTC) |
-| :--- | :--- | :--- | :--- | :--- |
-{side_table}
+{commit_links}
 
-</details>
+**最近推送**
 
-<details open>
-<summary><code>[+] COMMIT LOG // 最近代码提交 (Latest Authored Default-Branch Commits)</code></summary>
+{push_links}
 
-| Date (UTC) | Repository | Default branch | Commit | Message |
-| :--- | :--- | :--- | :--- | :--- |
-{commit_table}
+<sub>热力图为最近 16 周贡献；头部提交数为过去一年 GitHub 归属的提交。提交列表仅含活跃公开非 Fork 仓库的默认分支，每仓库最新本人提交一条，最多 12 条；推送时间可包括其他分支。私有贡献受可见性限制，不公开私有仓库名称或消息。日期为 UTC。<a href="https://github.com/{login}/{login}/actions/workflows/update-profile.yml">自动同步状态</a></sub>
 
 </details>
 
-<sub>Activity: GitHub contribution calendar (last 16 weeks); hero commits: GitHub attributed commit contributions (last year). Latest commit log: one latest commit authored by this account per active public non-fork repository on its default branch, up to 12 repositories. Repository push dates include other branches and are not commit counts. Private contributions depend on GitHub visibility and token access; no private repository names or commit messages are rendered. Auto-sync: [workflow status](https://github.com/{login}/{login}/actions/workflows/update-profile.yml).</sub>
+<div align="center">
+
+<img src="{asset_url(login, 'footer.svg')}" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+
+</div>
 '''
 
 
@@ -1003,6 +1046,8 @@ def main() -> int:
     )
     for item in stats["commissions"]:
         (ASSETS_DIR / item["file"]).write_text(build_commission_svg(item), encoding="utf-8")
+    (ASSETS_DIR / "activity_repos.svg").write_text(build_activity_svg(stats, "repos"), encoding="utf-8")
+    (ASSETS_DIR / "activity_commits.svg").write_text(build_activity_svg(stats, "commits"), encoding="utf-8")
     (ASSETS_DIR / "footer.svg").write_text(build_footer_svg(), encoding="utf-8")
     README_PATH.write_text(build_readme(stats, args.login), encoding="utf-8")
 

@@ -66,6 +66,26 @@ class ProfileTests(unittest.TestCase):
         self.assertIn("abcdef0", readme)
         self.assertIn("fix &#124; newest", readme)
         self.assertNotIn("/private/", readme)
+        self.assertIn("activity_repos.svg", readme)
+        self.assertIn("activity_commits.svg", readme)
+        self.assertIn("查看活动详情与提交链接", readme)
+        self.assertNotIn("<details open>", readme)
+        self.assertNotIn("SIDE COMMISSIONS", readme)
+        self.assertLess(readme.index("activity_commits.svg"), readme.index("footer.svg"))
+
+    def test_activity_cards(self):
+        stats = g.parse_stats(fixture(), "cndoin")
+        for kind in ("repos", "commits"):
+            svg = g.build_activity_svg(stats, kind)
+            root = ET.fromstring(svg)
+            self.assertEqual(root.attrib["viewBox"], "0 0 420 456")
+            self.assertIn("new", svg)
+            self.assertNotIn("private", svg)
+            self.assertNotIn("archived", svg)
+        self.assertIn("abcdef0", g.build_activity_svg(stats, "commits"))
+        self.assertIn("暂无可见公开活动", g.build_activity_svg({"recent_commits": []}, "commits"))
+        self.assertTrue(g.activity_text("很长的文本" * 30, 12).endswith("…"))
+
 
     def test_paginate_all_public_repositories(self):
         raw = fixture()

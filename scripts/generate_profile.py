@@ -18,6 +18,8 @@ import html
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -103,53 +105,50 @@ CURATED_COPY = {
 GRAPHQL_QUERY = """
 query($login: String!) {
   user(login: $login) {
-    createdAt
-    followers { totalCount }
-    following { totalCount }
+    id
     pinnedItems(first: 6, types: REPOSITORY) {
       nodes {
         ... on Repository {
-          name
-          description
-          url
-          stargazerCount
-          forkCount
-          pushedAt
+          name description url stargazerCount forkCount pushedAt
+          isArchived isPrivate
           primaryLanguage { name color }
-          repositoryTopics(first: 6) {
-            nodes { topic { name } }
-          }
+          repositoryTopics(first: 6) { nodes { topic { name } } }
         }
       }
     }
     contributionsCollection {
+      totalCommitContributions
       contributionCalendar {
         totalContributions
-        weeks {
-          contributionDays {
-            contributionCount
-            date
-          }
-        }
+        weeks { contributionDays { contributionCount date } }
       }
     }
-    repositories(first: 100, privacy: PUBLIC, isFork: false, ownerAffiliations: OWNER, orderBy: {field: PUSHED_AT, direction: DESC}) {
+  }
+}
+"""
+
+REPOS_QUERY = """
+query($login: String!, $author: ID!, $after: String) {
+  user(login: $login) {
+    repositories(first: 25, after: $after, privacy: PUBLIC, isFork: false,
+      ownerAffiliations: OWNER, orderBy: {field: PUSHED_AT, direction: DESC}) {
       totalCount
+      pageInfo { hasNextPage endCursor }
       nodes {
-        name
-        description
-        url
-        stargazerCount
-        forkCount
-        pushedAt
+        name description url stargazerCount forkCount pushedAt isArchived isPrivate
         primaryLanguage { name color }
-        repositoryTopics(first: 6) {
-          nodes { topic { name } }
+        repositoryTopics(first: 6) { nodes { topic { name } } }
+        languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
+          edges { size node { name color } }
         }
-        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
-          edges {
-            size
-            node { name color }
+        defaultBranchRef {
+          name
+          target {
+            ... on Commit {
+              history(first: 1, author: {id: $author}) {
+                nodes { oid committedDate messageHeadline url }
+              }
+            }
           }
         }
       }
@@ -265,8 +264,8 @@ def build_commission_item(repo: dict[str, Any], idx: int) -> dict[str, Any]:
     }
 
 
-def fetch_github_stats(login: str, token: str) -> dict[str, Any]:
-    payload = json.dumps({"query": GRAPHQL_QUERY, "variables": {"login": login}}).encode("utf-8")
+def graphql_request(query: str, variables: dict[str, Any], token: str) -> dict[str, Any]:
+    payload = json.dumps({"query": query, "variables": variables}).encode("utf-8")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=payload,
@@ -277,12 +276,57 @@ def fetch_github_stats(login: str, token: str) -> dict[str, Any]:
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    if "errors" in data:
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=35) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+    if data.get("errors"):
         raise RuntimeError(f"GitHub GraphQL errors: {data['errors']}")
+    if not (data.get("data") or {}).get("user"):
+        raise RuntimeError("GitHub GraphQL returned no user; refusing to replace the profile")
     return data
 
+
+def fetch_github_stats(login: str, token: str) -> dict[str, Any]:
+    raw = graphql_request(GRAPHQL_QUERY, {"login": login}, token)
+    user = raw["data"]["user"]
+    nodes = []
+    seen = set()
+    after = None
+    count = None
+    while True:
+        page = graphql_request(
+            REPOS_QUERY, {"login": login, "author": user["id"], "after": after}, token
+        )["data"]["user"]["repositories"]
+        count = page["totalCount"]
+        for repo in page["nodes"]:
+            if repo is None or repo.get("isPrivate") is not False:
+                raise RuntimeError("Unexpected inaccessible or non-public repository")
+            key = repo["url"]
+            if key in seen:
+                raise RuntimeError("Repository list changed during pagination; retry on next run")
+            seen.add(key)
+            nodes.append(repo)
+        info = page["pageInfo"]
+        if not info["hasNextPage"]:
+            break
+        cursor = info["endCursor"]
+        if not cursor or cursor == after:
+            raise RuntimeError("Invalid GitHub pagination cursor")
+        after = cursor
+    if len(nodes) != count:
+        raise RuntimeError(f"Incomplete repository list: {len(nodes)} of {count}")
+    user["repositories"] = {"totalCount": count, "nodes": nodes}
+    return raw
 
 def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
     user = raw["data"]["user"]
@@ -290,17 +334,22 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
     weeks = cal["weeks"]
     all_days = [d for w in weeks for d in w["contributionDays"]]
     total_contribs = int(cal["totalContributions"])
-    active_days = sum(1 for d in all_days if d["contributionCount"] > 0)
+    total_commits = int(user["contributionsCollection"]["totalCommitContributions"])
     peak_day = max((int(d["contributionCount"]) for d in all_days), default=0)
-    recent_weeks = weeks[-16:] if len(weeks) >= 16 else weeks
+    recent_weeks = weeks[-16:]
+    recent_days = [d for w in recent_weeks for d in w["contributionDays"]]
+    active_days = sum(1 for d in recent_days if d["contributionCount"] > 0)
+    recent_contributions = sum(int(d["contributionCount"]) for d in recent_days)
 
-    repos_nodes = user["repositories"]["nodes"]
+    repos_nodes = [r for r in user["repositories"]["nodes"] if not r.get("isPrivate")]
+    active_repos = [r for r in repos_nodes if not r.get("isArchived") and r["name"].lower() != login.lower()]
+    active_repos.sort(key=lambda r: r.get("pushedAt") or "", reverse=True)
     orig_repos = int(user["repositories"]["totalCount"])
     total_stars = sum(int(r.get("stargazerCount", 0)) for r in repos_nodes)
 
     lang_sizes: dict[str, int] = {}
-    for r in repos_nodes:
-        for edge in r.get("languages", {}).get("edges", []):
+    for r in active_repos:
+        for edge in (r.get("languages") or {}).get("edges", []):
             lname = edge["node"]["name"]
             lang_sizes[lname] = lang_sizes.get(lname, 0) + int(edge["size"])
 
@@ -314,9 +363,9 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
         lang_breakdown.append((lname, pct, LANG_COLORS.get(lname, "#94A3B8")))
     if other_bytes > 0:
         other_pct = max(0.1, round(100.0 - sum(p for _, p, _ in lang_breakdown), 1))
-        lang_breakdown.append(("C++/Other", other_pct, "#38BDF8"))
+        lang_breakdown.append(("Other", other_pct, "#38BDF8"))
 
-    pinned = [r for r in (user.get("pinnedItems", {}).get("nodes") or []) if r and r.get("name")]
+    pinned = [r for r in (user.get("pinnedItems", {}).get("nodes") or []) if r and r.get("name") and not r.get("isArchived") and r.get("isPrivate") is False]
     chosen: list[dict[str, Any]] = []
     seen: set[str] = {login.lower()}
 
@@ -325,7 +374,7 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
             chosen.append(r)
             seen.add(r["name"].lower())
 
-    candidates = [r for r in repos_nodes if r["name"].lower() not in seen]
+    candidates = [r for r in active_repos if r["name"].lower() not in seen]
     candidates.sort(
         key=lambda r: (
             1 if int(r.get("stargazerCount", 0)) > 0 else 0,
@@ -340,10 +389,21 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
         seen.add(r["name"].lower())
 
     commissions = [build_commission_item(r, i) for i, r in enumerate(chosen)]
-    side_repos = [r for r in repos_nodes if r["name"].lower() not in seen][:8]
+    side_repos = active_repos[:8]
+    recent_commits = []
+    for r in active_repos:
+        branch = r.get("defaultBranchRef") or {}
+        history = ((branch.get("target") or {}).get("history") or {}).get("nodes") or []
+        if history and history[0]:
+            recent_commits.append({**history[0], "repo": r["name"], "branch": branch["name"]})
+    recent_commits.sort(key=lambda c: c["committedDate"], reverse=True)
+    recent_commits = recent_commits[:12]
 
     return {
         "total_contributions": total_contribs,
+        "total_commits": total_commits,
+        "recent_contributions": recent_contributions,
+        "recent_commits": recent_commits,
         "active_days": active_days,
         "peak_day": peak_day,
         "original_repos": orig_repos,
@@ -364,7 +424,7 @@ def load_hero_art_b64() -> str:
 
 def build_hero_svg(stats: dict[str, Any], hero_b64: str) -> str:
     """800x370 clean ethereal Miku x Starlight hero — ultra-legible on both desktop and mobile."""
-    contribs = stats["total_contributions"]
+    contribs = stats["total_commits"]
     repos = stats["original_repos"]
     peak = stats["peak_day"]
 
@@ -512,15 +572,15 @@ def build_hero_svg(stats: dict[str, Any], hero_b64: str) -> str:
     <!-- BIG READABLE LIVE TELEMETRY PILLS -->
     <g transform="translate(34, 282)">
       <rect x="0" y="0" width="132" height="58" rx="10" fill="#0F172A" fill-opacity="0.84" stroke="#39C5BB" stroke-opacity="0.45"/>
-      <text x="14" y="21" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">COMMITS</text>
+      <text x="14" y="21" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">COMMITS · 1Y</text>
       <text x="14" y="47" font-family="{FONT_MONO}" font-size="24" font-weight="800" fill="#67E8F9">{contribs}</text>
 
       <rect x="144" y="0" width="132" height="58" rx="10" fill="#0F172A" fill-opacity="0.84" stroke="#FF8EC4" stroke-opacity="0.45"/>
-      <text x="158" y="21" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">REPOS</text>
+      <text x="158" y="21" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">PUBLIC REPOS</text>
       <text x="158" y="47" font-family="{FONT_MONO}" font-size="24" font-weight="800" fill="#FF9ED2">{repos}</text>
 
       <rect x="288" y="0" width="132" height="58" rx="10" fill="#0F172A" fill-opacity="0.84" stroke="#FDE68A" stroke-opacity="0.45"/>
-      <text x="302" y="21" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">PEAK DAY</text>
+      <text x="302" y="21" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">PEAK DAY · 1Y</text>
       <text x="302" y="47" font-family="{FONT_MONO}" font-size="24" font-weight="800" fill="#FDE68A">{peak}</text>
     </g>
 
@@ -542,7 +602,8 @@ def build_telemetry_svg(stats: dict[str, Any]) -> str:
     start_y = 62
     for w_idx, w in enumerate(weeks):
         days = w.get("contributionDays", [])
-        for d_idx, day in enumerate(days[:7]):
+        for day in days[:7]:
+            d_idx = (dt.date.fromisoformat(day["date"]).weekday() + 1) % 7
             cnt = int(day.get("contributionCount", 0))
             if cnt == 0:
                 fill = "#151D30"
@@ -557,7 +618,7 @@ def build_telemetry_svg(stats: dict[str, Any]) -> str:
             cx = start_x + w_idx * (cell_size + cell_gap)
             cy = start_y + d_idx * (cell_size + cell_gap)
             cells.append(
-                f'<rect x="{cx}" y="{cy}" width="{cell_size}" height="{cell_size}" rx="4" fill="{fill}"/>'
+                f'<rect x="{cx}" y="{cy}" width="{cell_size}" height="{cell_size}" rx="4" fill="{fill}"><title>{esc(day["date"])}: {cnt} contributions</title></rect>'
             )
 
     bar_x = 29
@@ -603,7 +664,7 @@ def build_telemetry_svg(stats: dict[str, Any]) -> str:
 
     <rect x="24" y="20" width="156" height="26" rx="13" fill="#39C5BB" fill-opacity="0.16" stroke="#39C5BB" stroke-opacity="0.5"/>
     <text x="102" y="37" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="800" fill="#67E8F9" letter-spacing="1">ACTIVITY // 16W</text>
-    <text x="392" y="37" text-anchor="end" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" fill="#94A3B8">{stats["active_days"]} DAYS · {stats["total_contributions"]} OPS</text>
+    <text x="392" y="37" text-anchor="end" font-family="{FONT_MONO}" font-size="11.5" font-weight="600" fill="#94A3B8">{stats["active_days"]} DAYS · {stats["recent_contributions"]} OPS</text>
 
     {''.join(cells)}
 
@@ -856,6 +917,14 @@ def build_readme(stats: dict[str, Any], login: str) -> str:
         )
     side_table = "\n".join(side_rows)
 
+    commit_rows = []
+    for c in stats["recent_commits"]:
+        headline = " ".join(c["messageHeadline"].split())[:100]
+        headline = esc(headline).replace("|", "&#124;").replace("`", "&#96;").replace("[", "&#91;").replace("]", "&#93;")
+        branch = esc(c["branch"]).replace("|", "&#124;").replace("`", "&#96;")
+        commit_rows.append(f"| `{c['committedDate'][:10]}` | {c['repo']} | `{branch}` | [{c['oid'][:7]}]({c['url']}) | {headline} |")
+    commit_table = "\n".join(commit_rows) or "| — | — | — | — | No visible matching commits |"
+
     return f'''<div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
@@ -883,15 +952,26 @@ def build_readme(stats: dict[str, Any], login: str) -> str:
 <br />
 
 <details>
-<summary><code>[+] SIDE COMMISSIONS // 最近活跃分支委托 (Auto-Synced from Latest Repos)</code></summary>
+<summary><code>[+] SIDE COMMISSIONS // 最近推送的公开仓库 (Recent Repository Pushes)</code></summary>
 
 <br />
 
-| # | Repository | Lang | Summary | Updated |
+| # | Repository | Lang | Summary | Last push (UTC) |
 | :--- | :--- | :--- | :--- | :--- |
 {side_table}
 
 </details>
+
+<details open>
+<summary><code>[+] COMMIT LOG // 最近代码提交 (Latest Authored Default-Branch Commits)</code></summary>
+
+| Date (UTC) | Repository | Default branch | Commit | Message |
+| :--- | :--- | :--- | :--- | :--- |
+{commit_table}
+
+</details>
+
+<sub>Activity: GitHub contribution calendar (last 16 weeks); hero commits: GitHub attributed commit contributions (last year). Latest commit log: one latest commit authored by this account per active public non-fork repository on its default branch, up to 12 repositories. Repository push dates include other branches and are not commit counts. Private contributions depend on GitHub visibility and token access; no private repository names or commit messages are rendered. Auto-sync: [workflow status](https://github.com/{login}/{login}/actions/workflows/update-profile.yml).</sub>
 '''
 
 
@@ -934,6 +1014,7 @@ def main() -> int:
     names = [c["repo"] for c in stats["commissions"]]
     print(
         f"Auto-synced responsive profile: contribs={stats['total_contributions']}, "
+        f"commits={stats['total_commits']}, recent={stats['recent_contributions']}, "
         f"repos={stats['original_repos']}, peak={stats['peak_day']}, "
         f"pinned={stats['pinned_count']}, commissions={names}"
     )

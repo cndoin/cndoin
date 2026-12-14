@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=4e51caa7" alt="CNDOIN — Starlight Archive" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=6b3ea068" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=8820800e" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=e5803a4a" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -13,16 +13,16 @@
 <p align="center">
   <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=f8944455" alt="re-perception" width="404" /></a>
   <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=db144669" alt="mr-agent-skills" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-lean4"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=94291293" alt="dsh-lean4" width="404" /></a>
-  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=a98dba06" alt="CortexDB" width="404" /></a>
+  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=20ee0c54" alt="CortexDB" width="404" /></a>
+  <a href="https://github.com/cndoin/dsh-lean4"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=3fc11e2f" alt="dsh-lean4" width="404" /></a>
   <a href="https://github.com/cndoin/dsh-custom-theme"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=a2b21fc0" alt="dsh-custom-theme" width="404" /></a>
   <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=f868c85c" alt="erdos-1108-certs" width="404" /></a>
 </p>
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=86df42bf" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
-  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=f6956c70" alt="最新代码提交 · Commit Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=c99f2a40" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=7d5ce970" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
 </div>
@@ -32,8 +32,8 @@
 
 **最新提交**
 
+- **CortexDB** · [65447b7](https://github.com/cndoin/CortexDB/commit/65447b7a0a3779c99297ca71d13d5bd07b3f5000) · `2026-12-14` — Record 11h 4x accelerated soak test and full 8-stage beta verificatio…
 - **dsh-lean4** · [c23b64e](https://github.com/cndoin/dsh-lean4/commit/c23b64e43a71e698ec033ea49d59995266961f69) · `2026-12-13` — chore(release): bump dsh-lean4 to v0.2.0
-- **CortexDB** · [c330698](https://github.com/cndoin/CortexDB/commit/c3306988725f9de073147d5f52740ba47c84631a) · `2026-12-13` — Polish Inspector UI styling, restore &gt;=90% branch coverage, and refre…
 - **dsh-custom-theme** · [a291a97](https://github.com/cndoin/dsh-custom-theme/commit/a291a97de5f3b3b89bf643524d655c261af53b40) · `2026-12-13` — feat: release v2.2.0 — flagship Optical Liquid-Glass &amp; Cosmic Prism r…
 - **erdos-1108-certs** · [f86a12d](https://github.com/cndoin/erdos-1108-certs/commit/f86a12d504aca8f85a766b6245bc1c3ac54d57f5) · `2026-12-09` — Merge pull request #13 from cndoin/feat/v6-four-term-frontier
 - **loupe** · [d6ef285](https://github.com/cndoin/loupe/commit/d6ef285c018179c882155764f88978ae66dacf17) · `2026-12-04` — chore(release): v1.1.0 - hardening pass from a real review
@@ -47,8 +47,8 @@
 
 **最近推送**
 
+- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-14`
 - [dsh-lean4](https://github.com/cndoin/dsh-lean4) · `2026-12-13`
-- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-13`
 - [dsh-custom-theme](https://github.com/cndoin/dsh-custom-theme) · `2026-12-13`
 - [erdos-1108-certs](https://github.com/cndoin/erdos-1108-certs) · `2026-12-09`
 - [loupe](https://github.com/cndoin/loupe) · `2026-12-04`
@@ -62,6 +62,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=025e8fb3" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=aa087db3" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
 
 </div>

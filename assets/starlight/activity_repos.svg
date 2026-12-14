@@ -13,16 +13,16 @@
     <g transform="translate(20,77)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
-      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">dsh-lean4</text>
-      <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-13</text>
-      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">JavaScript · Lean 4 formal verification plugin fo…</text>
+      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">CortexDB</text>
+      <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-14</text>
+      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">TypeScript · Deterministic AI memory engine for M…</text>
     </g>
     <g transform="translate(20,120)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
-      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">CortexDB</text>
+      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">dsh-lean4</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-13</text>
-      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">TypeScript · Deterministic AI memory engine for M…</text>
+      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">JavaScript · Lean 4 formal verification plugin fo…</text>
     </g>
     <g transform="translate(20,163)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>

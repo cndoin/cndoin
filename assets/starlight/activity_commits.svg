@@ -13,16 +13,16 @@
     <g transform="translate(20,77)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#FF8EC4" opacity=".9"/>
-      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">dsh-lean4</text>
-      <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#FF8EC4">12-13</text>
-      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">c23b64e · chore(release): bump dsh-lean4 to v0.2.…</text>
+      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">CortexDB</text>
+      <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#FF8EC4">12-14</text>
+      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">65447b7 · Record 11h 4x accelerated soak test and…</text>
     </g>
     <g transform="translate(20,120)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#FF8EC4" opacity=".9"/>
-      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">CortexDB</text>
+      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">dsh-lean4</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#FF8EC4">12-13</text>
-      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">c330698 · Polish Inspector UI styling, restore &gt;=…</text>
+      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">c23b64e · chore(release): bump dsh-lean4 to v0.2.…</text>
     </g>
     <g transform="translate(20,163)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>

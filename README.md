@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=b748355a" alt="CNDOIN — Starlight Archive" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=f3c5ccae" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=4fe9d9a6" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=b86b4ff7" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -22,7 +22,7 @@
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
   <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=b5a64452" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
-  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=f494ba68" alt="最新代码提交 · Commit Signal" width="404" /></a>
+  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=50c91448" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
 </div>
@@ -32,7 +32,7 @@
 
 **最新提交**
 
-- **dsh-custom-theme** · [6bedc93](https://github.com/cndoin/dsh-custom-theme/commit/6bedc93314a182da4ad688fbbfaf5619043d5ebe) · `2026-12-18` — fix: v2.3.1 — keep flagship reasoning slider inline and hide duplicat…
+- **dsh-custom-theme** · [f7962a2](https://github.com/cndoin/dsh-custom-theme/commit/f7962a2654a19c8015d25543c99fcf5025aa4900) · `2026-12-18` — fix: v2.4.1 — fit Atelier studio to DSH&#x27;s 564px settings panel
 - **CortexDB** · [65447b7](https://github.com/cndoin/CortexDB/commit/65447b7a0a3779c99297ca71d13d5bd07b3f5000) · `2026-12-14` — Record 11h 4x accelerated soak test and full 8-stage beta verificatio…
 - **dsh-lean4** · [c23b64e](https://github.com/cndoin/dsh-lean4/commit/c23b64e43a71e698ec033ea49d59995266961f69) · `2026-12-13` — chore(release): bump dsh-lean4 to v0.2.0
 - **erdos-1108-certs** · [f86a12d](https://github.com/cndoin/erdos-1108-certs/commit/f86a12d504aca8f85a766b6245bc1c3ac54d57f5) · `2026-12-09` — Merge pull request #13 from cndoin/feat/v6-four-term-frontier

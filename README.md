@@ -4,7 +4,7 @@
 <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=f3c5ccae" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=0b654d63" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=f5b718af" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -62,6 +62,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=e17376b6" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=9fff2f67" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
 
 </div>

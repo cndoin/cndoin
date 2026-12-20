@@ -13,58 +13,58 @@
     <g transform="translate(20,77)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
+      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">med-biostat-skill</text>
+      <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-20</text>
+      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">Python · Evidence-first bioinformatics &amp; medical…</text>
+    </g>
+    <g transform="translate(20,120)">
+      <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
+      <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
       <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">dsh-custom-theme</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-18</text>
       <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">JavaScript · All-in-one DeepSeek Harness appearan…</text>
     </g>
-    <g transform="translate(20,120)">
+    <g transform="translate(20,163)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
       <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">CortexDB</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-14</text>
       <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">TypeScript · Deterministic AI memory engine for M…</text>
     </g>
-    <g transform="translate(20,163)">
+    <g transform="translate(20,206)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
       <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">dsh-lean4</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-13</text>
       <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">JavaScript · Lean 4 formal verification plugin fo…</text>
     </g>
-    <g transform="translate(20,206)">
+    <g transform="translate(20,249)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
       <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">erdos-1108-certs</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-09</text>
       <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">Lean · Partial results for Erdos Problem #1108: L…</text>
     </g>
-    <g transform="translate(20,249)">
+    <g transform="translate(20,292)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
       <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">loupe</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-04</text>
       <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">JavaScript · Loupe 一面给设计用的放大镜：AI agent…</text>
     </g>
-    <g transform="translate(20,292)">
+    <g transform="translate(20,335)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
       <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">re-perception</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-04</text>
       <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">Python · Agent Skill · AI 驱动的全平台逆向工程工具…</text>
     </g>
-    <g transform="translate(20,335)">
+    <g transform="translate(20,378)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
       <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">vacuity</text>
       <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-04</text>
       <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">Python · Find tests that pass no matter what your…</text>
-    </g>
-    <g transform="translate(20,378)">
-      <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
-      <circle cx="13" cy="13" r="2.5" fill="#39C5BB" opacity=".9"/>
-      <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">seekfleet</text>
-      <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#39C5BB">12-04</text>
-      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">TypeScript · Cross-platform AI agent fleet contro…</text>
     </g>
   <text x="23" y="439" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10" fill="#94A3B8">公开仓库 · 最近推送</text>
   <text x="398" y="439" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">UTC · AUTO SYNC</text>

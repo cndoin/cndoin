@@ -13,15 +13,15 @@
 <p align="center">
   <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=f8944455" alt="re-perception" width="404" /></a>
   <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=db144669" alt="mr-agent-skills" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-custom-theme"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=350fdb6c" alt="dsh-custom-theme" width="404" /></a>
-  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=a98dba06" alt="CortexDB" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-lean4"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=04334b5e" alt="dsh-lean4" width="404" /></a>
-  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=f868c85c" alt="erdos-1108-certs" width="404" /></a>
+  <a href="https://github.com/cndoin/med-biostat-skill"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=f24e8b5d" alt="med-biostat-skill" width="404" /></a>
+  <a href="https://github.com/cndoin/dsh-custom-theme"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=56fdff94" alt="dsh-custom-theme" width="404" /></a>
+  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=d3cd36bb" alt="CortexDB" width="404" /></a>
+  <a href="https://github.com/cndoin/dsh-lean4"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=3fbb8d4a" alt="dsh-lean4" width="404" /></a>
 </p>
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=b5a64452" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=02dcd0ba" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
   <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=50c91448" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
@@ -47,6 +47,7 @@
 
 **最近推送**
 
+- [med-biostat-skill](https://github.com/cndoin/med-biostat-skill) · `2026-12-20`
 - [dsh-custom-theme](https://github.com/cndoin/dsh-custom-theme) · `2026-12-18`
 - [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-14`
 - [dsh-lean4](https://github.com/cndoin/dsh-lean4) · `2026-12-13`
@@ -54,7 +55,6 @@
 - [loupe](https://github.com/cndoin/loupe) · `2026-12-04`
 - [re-perception](https://github.com/cndoin/re-perception) · `2026-12-04`
 - [vacuity](https://github.com/cndoin/vacuity) · `2026-12-04`
-- [seekfleet](https://github.com/cndoin/seekfleet) · `2026-12-04`
 
 <sub>热力图为最近 16 周贡献；头部提交数为过去一年 GitHub 归属的提交。提交列表仅含活跃公开非 Fork 仓库的默认分支，每仓库最新本人提交一条，最多 12 条；推送时间可包括其他分支。私有贡献受可见性限制，不公开私有仓库名称或消息。日期为 UTC。<a href="https://github.com/cndoin/cndoin/actions/workflows/update-profile.yml">自动同步状态</a></sub>
 

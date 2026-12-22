@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=f3c5ccae" alt="CNDOIN — Starlight Archive" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=d89441b9" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=9494462f" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=4a8fe8c4" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -13,16 +13,16 @@
 <p align="center">
   <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=f8944455" alt="re-perception" width="404" /></a>
   <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=db144669" alt="mr-agent-skills" width="404" /></a>
-  <a href="https://github.com/cndoin/med-biostat-skill"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=f24e8b5d" alt="med-biostat-skill" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-custom-theme"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=56fdff94" alt="dsh-custom-theme" width="404" /></a>
-  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=d3cd36bb" alt="CortexDB" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-lean4"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=3fbb8d4a" alt="dsh-lean4" width="404" /></a>
+  <a href="https://github.com/cndoin/dsh-agent-meeting"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=edcfdf74" alt="dsh-agent-meeting" width="404" /></a>
+  <a href="https://github.com/cndoin/med-biostat-skill"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=0fd5372e" alt="med-biostat-skill" width="404" /></a>
+  <a href="https://github.com/cndoin/dsh-custom-theme"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=a2b21fc0" alt="dsh-custom-theme" width="404" /></a>
+  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=187bd23d" alt="CortexDB" width="404" /></a>
 </p>
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=02dcd0ba" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
-  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=50c91448" alt="最新代码提交 · Commit Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=cec78c39" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=617bb7fa" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
 </div>
@@ -32,6 +32,7 @@
 
 **最新提交**
 
+- **dsh-agent-meeting** · [6231da5](https://github.com/cndoin/dsh-agent-meeting/commit/6231da5830f37aef079a940f4455bb06b707f4e6) · `2026-12-22` — Ship v0.5.0 timed deliberation, per-seat models, usage receipts and o…
 - **dsh-custom-theme** · [f7962a2](https://github.com/cndoin/dsh-custom-theme/commit/f7962a2654a19c8015d25543c99fcf5025aa4900) · `2026-12-18` — fix: v2.4.1 — fit Atelier studio to DSH&#x27;s 564px settings panel
 - **CortexDB** · [65447b7](https://github.com/cndoin/CortexDB/commit/65447b7a0a3779c99297ca71d13d5bd07b3f5000) · `2026-12-14` — Record 11h 4x accelerated soak test and full 8-stage beta verificatio…
 - **dsh-lean4** · [c23b64e](https://github.com/cndoin/dsh-lean4/commit/c23b64e43a71e698ec033ea49d59995266961f69) · `2026-12-13` — chore(release): bump dsh-lean4 to v0.2.0
@@ -43,10 +44,10 @@
 - **med-biostat-skill** · [8e8b5a9](https://github.com/cndoin/med-biostat-skill/commit/8e8b5a9cbe351e73ae5a796e0da3188324934b58) · `2026-12-04` — test: drop the neighbor-p-value bound; assert recovery instead
 - **cytoscape-agent-skill** · [420e278](https://github.com/cndoin/cytoscape-agent-skill/commit/420e278a0b7fdb0ac1fafec316811f5cadaee178) · `2026-12-04` — fix: the packaging step also used write&#95;text(newline=), which needs 3.10
 - **mr-agent-skills** · [1e6a3bf](https://github.com/cndoin/mr-agent-skills/commit/1e6a3bf7aa41c7eee028d03894314f62cd46cde4) · `2026-12-03` — fix: pin both sides to one encoding so the suite does not depend on t…
-- **luci-app-fluxora** · [630b20d](https://github.com/cndoin/luci-app-fluxora/commit/630b20d4fcb52740dfc76350de35ba1990aaddf1) · `2026-12-03` — chore: raise the Node floor to 22; Node 20 reached end of life on 202…
 
 **最近推送**
 
+- [dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) · `2026-12-22`
 - [med-biostat-skill](https://github.com/cndoin/med-biostat-skill) · `2026-12-20`
 - [dsh-custom-theme](https://github.com/cndoin/dsh-custom-theme) · `2026-12-18`
 - [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-14`
@@ -54,7 +55,6 @@
 - [erdos-1108-certs](https://github.com/cndoin/erdos-1108-certs) · `2026-12-09`
 - [loupe](https://github.com/cndoin/loupe) · `2026-12-04`
 - [re-perception](https://github.com/cndoin/re-perception) · `2026-12-04`
-- [vacuity](https://github.com/cndoin/vacuity) · `2026-12-04`
 
 <sub>热力图为最近 16 周贡献；头部提交数为过去一年 GitHub 归属的提交。提交列表仅含活跃公开非 Fork 仓库的默认分支，每仓库最新本人提交一条，最多 12 条；推送时间可包括其他分支。私有贡献受可见性限制，不公开私有仓库名称或消息。日期为 UTC。<a href="https://github.com/cndoin/cndoin/actions/workflows/update-profile.yml">自动同步状态</a></sub>
 

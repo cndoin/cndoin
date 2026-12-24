@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=d89441b9" alt="CNDOIN — Starlight Archive" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=db7e05ea" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=28447267" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=cd086f83" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -21,8 +21,8 @@
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=cec78c39" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
-  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=617bb7fa" alt="最新代码提交 · Commit Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=e521b600" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=680b18d3" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
 </div>
@@ -32,7 +32,7 @@
 
 **最新提交**
 
-- **dsh-agent-meeting** · [6231da5](https://github.com/cndoin/dsh-agent-meeting/commit/6231da5830f37aef079a940f4455bb06b707f4e6) · `2026-12-22` — Ship v0.5.0 timed deliberation, per-seat models, usage receipts and o…
+- **dsh-agent-meeting** · [eab702c](https://github.com/cndoin/dsh-agent-meeting/commit/eab702ccdb49aa15d9a1631cc8ce3fd9e38210c4) · `2026-12-24` — Ship v0.6.0 rc5 compatibility and live command center
 - **dsh-custom-theme** · [f7962a2](https://github.com/cndoin/dsh-custom-theme/commit/f7962a2654a19c8015d25543c99fcf5025aa4900) · `2026-12-18` — fix: v2.4.1 — fit Atelier studio to DSH&#x27;s 564px settings panel
 - **CortexDB** · [65447b7](https://github.com/cndoin/CortexDB/commit/65447b7a0a3779c99297ca71d13d5bd07b3f5000) · `2026-12-14` — Record 11h 4x accelerated soak test and full 8-stage beta verificatio…
 - **dsh-lean4** · [c23b64e](https://github.com/cndoin/dsh-lean4/commit/c23b64e43a71e698ec033ea49d59995266961f69) · `2026-12-13` — chore(release): bump dsh-lean4 to v0.2.0
@@ -47,7 +47,7 @@
 
 **最近推送**
 
-- [dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) · `2026-12-22`
+- [dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) · `2026-12-24`
 - [med-biostat-skill](https://github.com/cndoin/med-biostat-skill) · `2026-12-20`
 - [dsh-custom-theme](https://github.com/cndoin/dsh-custom-theme) · `2026-12-18`
 - [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-14`

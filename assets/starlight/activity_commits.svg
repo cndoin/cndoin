@@ -14,8 +14,8 @@
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>
       <circle cx="13" cy="13" r="2.5" fill="#FF8EC4" opacity=".9"/>
       <text x="23" y="16" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" fill="#E2E8F0">dsh-agent-meeting</text>
-      <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#FF8EC4">12-22</text>
-      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">6231da5 · Ship v0.5.0 timed deliberation, per-sea…</text>
+      <text x="367" y="16" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#FF8EC4">12-24</text>
+      <text x="23" y="30" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#94A3B8">eab702c · Ship v0.6.0 rc5 compatibility and live…</text>
     </g>
     <g transform="translate(20,120)">
       <rect width="380" height="39" rx="8" fill="#101A2A" stroke="#1D2C43" stroke-width=".7"/>

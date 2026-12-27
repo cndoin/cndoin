@@ -4,24 +4,24 @@
 <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=084c8ef0" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=a66d7712" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=19eed6cf" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
 <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/commissions_header.svg?v=1504491b" alt="Featured Commissions" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=f8944455" alt="re-perception" width="404" /></a>
-  <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=db144669" alt="mr-agent-skills" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-agent-meeting"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=edcfdf74" alt="dsh-agent-meeting" width="404" /></a>
-  <a href="https://github.com/cndoin/med-biostat-skill"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=0fd5372e" alt="med-biostat-skill" width="404" /></a>
-  <a href="https://github.com/cndoin/dsh-custom-theme"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=a2b21fc0" alt="dsh-custom-theme" width="404" /></a>
-  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=187bd23d" alt="CortexDB" width="404" /></a>
+  <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=b3b973f3" alt="mr-agent-skills" width="404" /></a>
+  <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=2c2508f6" alt="re-perception" width="404" /></a>
+  <a href="https://github.com/cndoin/cytoscape-agent-skill"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=5e42fe9f" alt="cytoscape-agent-skill" width="404" /></a>
+  <a href="https://github.com/cndoin/loupe"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=2ad4be75" alt="loupe" width="404" /></a>
+  <a href="https://github.com/cndoin/seekfleet"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=8f297b8f" alt="seekfleet" width="404" /></a>
+  <a href="https://github.com/cndoin/touchstone"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=a6a6042d" alt="touchstone" width="404" /></a>
 </p>
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=e521b600" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=0f6fbab1" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
   <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=680b18d3" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
@@ -47,14 +47,14 @@
 
 **最近推送**
 
-- [dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) · `2026-12-24`
-- [med-biostat-skill](https://github.com/cndoin/med-biostat-skill) · `2026-12-20`
-- [dsh-custom-theme](https://github.com/cndoin/dsh-custom-theme) · `2026-12-18`
-- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-14`
-- [dsh-lean4](https://github.com/cndoin/dsh-lean4) · `2026-12-13`
-- [erdos-1108-certs](https://github.com/cndoin/erdos-1108-certs) · `2026-12-09`
-- [loupe](https://github.com/cndoin/loupe) · `2026-12-04`
-- [re-perception](https://github.com/cndoin/re-perception) · `2026-12-04`
+- [cytoscape-agent-skill](https://github.com/cndoin/cytoscape-agent-skill) · `2026-12-27`
+- [mr-agent-skills](https://github.com/cndoin/mr-agent-skills) · `2026-12-27`
+- [loupe](https://github.com/cndoin/loupe) · `2026-12-27`
+- [seekfleet](https://github.com/cndoin/seekfleet) · `2026-12-27`
+- [touchstone](https://github.com/cndoin/touchstone) · `2026-12-27`
+- [dsh-custom-theme](https://github.com/cndoin/dsh-custom-theme) · `2026-12-27`
+- [vacuity](https://github.com/cndoin/vacuity) · `2026-12-27`
+- [dsh-agent-meeting](https://github.com/cndoin/dsh-agent-meeting) · `2026-12-27`
 
 <sub>热力图为最近 16 周贡献；头部提交数为过去一年 GitHub 归属的提交。提交列表仅含活跃公开非 Fork 仓库的默认分支，每仓库最新本人提交一条，最多 12 条；推送时间可包括其他分支。私有贡献受可见性限制，不公开私有仓库名称或消息。日期为 UTC。<a href="https://github.com/cndoin/cndoin/actions/workflows/update-profile.yml">自动同步状态</a></sub>
 

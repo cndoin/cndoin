@@ -13,15 +13,15 @@
 <p align="center">
   <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=b3b973f3" alt="mr-agent-skills" width="404" /></a>
   <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=2c2508f6" alt="re-perception" width="404" /></a>
-  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=20ee0c54" alt="CortexDB" width="404" /></a>
-  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=9d7b3b68" alt="erdos-1108-certs" width="404" /></a>
+  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=636238f0" alt="erdos-1108-certs" width="404" /></a>
+  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=a98dba06" alt="CortexDB" width="404" /></a>
   <a href="https://github.com/cndoin/routerdock"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=226fc611" alt="routerdock" width="404" /></a>
   <a href="https://github.com/cndoin/vacuity"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=ac198c43" alt="vacuity" width="404" /></a>
 </p>
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=261f8595" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=7092c21b" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
   <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=680b18d3" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
@@ -47,8 +47,8 @@
 
 **最近推送**
 
-- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-27`
 - [erdos-1108-certs](https://github.com/cndoin/erdos-1108-certs) · `2026-12-27`
+- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-27`
 - [routerdock](https://github.com/cndoin/routerdock) · `2026-12-27`
 - [vacuity](https://github.com/cndoin/vacuity) · `2026-12-27`
 - [touchstone](https://github.com/cndoin/touchstone) · `2026-12-27`

@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- HERO // ETHEREAL STARLIGHT TERMINAL -->
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=084c8ef0" alt="CNDOIN — Starlight Archive" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=323dbeb8" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=020bfdb6" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=94f86864" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -13,16 +13,16 @@
 <p align="center">
   <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=b3b973f3" alt="mr-agent-skills" width="404" /></a>
   <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=2c2508f6" alt="re-perception" width="404" /></a>
-  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=20ee0c54" alt="CortexDB" width="404" /></a>
-  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=25ff3724" alt="erdos-1108-certs" width="404" /></a>
+  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=1753833f" alt="erdos-1108-certs" width="404" /></a>
+  <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=a98dba06" alt="CortexDB" width="404" /></a>
   <a href="https://github.com/cndoin/routerdock"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=226fc611" alt="routerdock" width="404" /></a>
   <a href="https://github.com/cndoin/vacuity"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=ac198c43" alt="vacuity" width="404" /></a>
 </p>
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=27c428fb" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
-  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=680b18d3" alt="最新代码提交 · Commit Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=27ba5bc7" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=c316b2f0" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
 </div>
@@ -32,9 +32,9 @@
 
 **最新提交**
 
+- **CortexDB** · [fd83790](https://github.com/cndoin/CortexDB/commit/fd837905d7c2e23ecc225323bdbff4257546f822) · `2026-12-28` — Prepare beta.3: native Codex, Claude Code and DeepSeek Harness compat…
 - **dsh-agent-meeting** · [eab702c](https://github.com/cndoin/dsh-agent-meeting/commit/eab702ccdb49aa15d9a1631cc8ce3fd9e38210c4) · `2026-12-24` — Ship v0.6.0 rc5 compatibility and live command center
 - **dsh-custom-theme** · [f7962a2](https://github.com/cndoin/dsh-custom-theme/commit/f7962a2654a19c8015d25543c99fcf5025aa4900) · `2026-12-18` — fix: v2.4.1 — fit Atelier studio to DSH&#x27;s 564px settings panel
-- **CortexDB** · [65447b7](https://github.com/cndoin/CortexDB/commit/65447b7a0a3779c99297ca71d13d5bd07b3f5000) · `2026-12-14` — Record 11h 4x accelerated soak test and full 8-stage beta verificatio…
 - **dsh-lean4** · [c23b64e](https://github.com/cndoin/dsh-lean4/commit/c23b64e43a71e698ec033ea49d59995266961f69) · `2026-12-13` — chore(release): bump dsh-lean4 to v0.2.0
 - **erdos-1108-certs** · [f86a12d](https://github.com/cndoin/erdos-1108-certs/commit/f86a12d504aca8f85a766b6245bc1c3ac54d57f5) · `2026-12-09` — Merge pull request #13 from cndoin/feat/v6-four-term-frontier
 - **loupe** · [d6ef285](https://github.com/cndoin/loupe/commit/d6ef285c018179c882155764f88978ae66dacf17) · `2026-12-04` — chore(release): v1.1.0 - hardening pass from a real review
@@ -47,8 +47,8 @@
 
 **最近推送**
 
-- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-28`
 - [erdos-1108-certs](https://github.com/cndoin/erdos-1108-certs) · `2026-12-28`
+- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-28`
 - [routerdock](https://github.com/cndoin/routerdock) · `2026-12-27`
 - [vacuity](https://github.com/cndoin/vacuity) · `2026-12-27`
 - [touchstone](https://github.com/cndoin/touchstone) · `2026-12-27`

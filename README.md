@@ -10,13 +10,13 @@
 
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today_m.svg?v=ed7e8ce6" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today_t.svg?v=7c884fa6" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today.svg?v=98f51b7e" alt="2026-12-30 北京时间 · 今日公开提交 53 次" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today_m.svg?v=31671f6b" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today_t.svg?v=de8a1041" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today.svg?v=a4a2793d" alt="2026-12-30 北京时间 · 今日公开提交 128 次" />
 </picture>
 </p>
 
-<p align="center">近 7 天提交最多　<a href="https://github.com/cndoin/erdos-1108-certs"><b>erdos-1108-certs</b>（211 次）</a>　·　<a href="https://github.com/cndoin/CortexDB"><b>CortexDB</b>（33 次）</a>　·　<a href="https://github.com/cndoin/vacuity"><b>vacuity</b>（8 次）</a></p>
+<p align="center">近 7 天提交最多　<a href="https://github.com/cndoin/erdos-1108-certs"><b>erdos-1108-certs</b>（282 次）</a>　·　<a href="https://github.com/cndoin/CortexDB"><b>CortexDB</b>（37 次）</a>　·　<a href="https://github.com/cndoin/vacuity"><b>vacuity</b>（8 次）</a></p>
 
 <p align="center">
 <picture>
@@ -73,38 +73,38 @@
 
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_m.svg?v=749a133b" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_t.svg?v=68d2701c" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header.svg?v=81a72677" alt="第二章 · 创作手记" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_m.svg?v=581f58b4" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_t.svg?v=a8c8cc5a" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header.svg?v=fc79dbd9" alt="第二章 · 创作手记" />
 </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_m.svg?v=187fbef0" />
-    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_t.svg?v=45ea1b58" />
-    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=2e08aaee" alt="CNDOIN — 近 16 周贡献与常用语言" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_m.svg?v=2a5ee5a8" />
+    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_t.svg?v=dcb701d6" />
+    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=e0f683ac" alt="CNDOIN — 近 16 周贡献与常用语言" />
   </picture>
   <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_m.svg?v=c22eea38" />
-    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_t.svg?v=34c9ac21" />
-    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=0464dd12" alt="CNDOIN — 公开项目方向与活动统计" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_m.svg?v=98c8514c" />
+    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_t.svg?v=54ca8e06" />
+    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=132e2efd" alt="CNDOIN — 公开项目方向与活动统计" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/cndoin?tab=repositories">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_m.svg?v=3058988d" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_t.svg?v=f2078a8b" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=52ec5dcd" alt="最近活跃公开仓库" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_m.svg?v=76310dfa" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_t.svg?v=3548e202" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=7fd2014f" alt="最近活跃公开仓库" />
     </picture>
   </a>
   <a href="https://github.com/cndoin">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_m.svg?v=02a76274" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_t.svg?v=909d1824" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=b3d47609" alt="多分支提交摘录" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_m.svg?v=e1e475af" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_t.svg?v=88846ad9" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=278387ee" alt="多分支提交摘录" />
     </picture>
   </a>
 </p>
@@ -114,32 +114,32 @@
 
 <br />
 
-近一年约 1,083 次提交 · 单日最高 162 次活动 · 122 个公开分支
+近一年约 1,158 次提交 · 单日最高 162 次活动 · 123 个公开分支
 
 | 时间 (CST) | 仓库 · 分支 | SHA | 提交说明 |
 | :--- | :--- | :--- | :--- |
-| `12-30 02:42` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`1812f26`](https://github.com/cndoin/erdos-1108-certs/commit/1812f266018bbda8686574efa9c782fe40df788e) | Extend three moving factorials to a &gt;= N^(39/40) via congruences betw… |
-| `12-30 02:40` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`1196e73`](https://github.com/cndoin/erdos-1108-certs/commit/1196e73dfda16dcdc373e19a4ca310dc7d1bac40) | Check the growing-ratio margins and prime separation identity with 20… |
-| `12-30 02:37` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`44d6288`](https://github.com/cndoin/erdos-1108-certs/commit/44d6288cb34db0e1b1f0090d4816a7535509da92) | Handle three moving tails with slowly diverging ratios by separating … |
-| `12-30 02:36` | [**CortexDB**](https://github.com/cndoin/CortexDB) · `feature/agent-memory-groups-20261229` | [`2e8f88c`](https://github.com/cndoin/CortexDB/commit/2e8f88ce5b71a5e7dd3f32272035da7c655fde3f) | Release CortexDB 2.0.0 with Studio, scoped agent sharing and device m… |
-| `12-30 02:33` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`0dc4ccb`](https://github.com/cndoin/erdos-1108-certs/commit/0dc4ccb889ad8d403af00a12a6f39a9ff39e63bc) | Formalize the arbitrary-dimensional margin and support bound and test… |
-| `12-30 02:28` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`2dc637a`](https://github.com/cndoin/erdos-1108-certs/commit/2dc637a91c38276b07ceb17a0da9476f9462d2a8) | Allow any fixed number of comparable factorials via homogeneous relat… |
-| `12-30 02:25` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`bd09e1f`](https://github.com/cndoin/erdos-1108-certs/commit/bd09e1f6201f96c026cb731aa59ccce3c78815a3) | Check two-variable degree margins, support orders and contact lifting… |
-| `12-30 02:22` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`8ee2467`](https://github.com/cndoin/erdos-1108-certs/commit/8ee246736e7dfa1e4613ff4e228e7d47b4459f89) | Reduce fixed-shift two-factorial tails to squares and fourth powers b… |
-| `12-30 02:19` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`5442d80`](https://github.com/cndoin/erdos-1108-certs/commit/5442d80babaa4a9f0209c6559b80eb0c1b1841ae) | Certify the sharper 648/671 count with weighted simple and double pri… |
-| `12-30 02:17` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`9f67de2`](https://github.com/cndoin/erdos-1108-certs/commit/9f67de267fb0fac85640de026f38332cf619729a) | Average the two orientations of the height bound with separate charge… |
-| `12-30 02:12` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`8d44cea`](https://github.com/cndoin/erdos-1108-certs/commit/8d44ceaf1db8ad6df995c063b57a990451b9f1db) | Certify an exponential saving for 3-full sums over all subset sizes b… |
-| `12-30 02:08` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`d0f951f`](https://github.com/cndoin/erdos-1108-certs/commit/d0f951fae6ec7488b692d8271faf77ea77724c14) | Bound the factorial gcd at each collision and certify the uniform dig… |
-| `12-30 02:02` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`039b576`](https://github.com/cndoin/erdos-1108-certs/commit/039b576e1e8f0f4d0f8ae10b29bc160bd0885f7f) | Separate powerful and 3-full completions sharing lower digits and bou… |
-| `12-30 01:57` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`6118e02`](https://github.com/cndoin/erdos-1108-certs/commit/6118e02bdac1fc91ff6f44aac5e3ce439a50e075) | Formalize prime-product lower bounds for all powerful or 3-full facto… |
-| `12-30 01:54` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`3d38c73`](https://github.com/cndoin/erdos-1108-certs/commit/3d38c738a0ff97bda66cf96516fb549cd50d9f60) | Control every gap by prime orders after removing the largest factoria… |
+| `12-30 07:49` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`b6dbd10`](https://github.com/cndoin/erdos-1108-certs/commit/b6dbd1057d5682a12c6641a227f5f4af98641608) | Use the full common divisor to bound the simple primes at every cut b… |
+| `12-30 07:43` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`257c46d`](https://github.com/cndoin/erdos-1108-certs/commit/257c46df961a45b1e61918ba0e9be2f4d88d3909) | Control both sides of factorial cuts by their normalized simple prime… |
+| `12-30 07:36` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`e5022e5`](https://github.com/cndoin/erdos-1108-certs/commit/e5022e57698dc1580ee1b4857a56be578bbdeecf) | Control local prime-order patterns with errors on translated progress… |
+| `12-30 07:32` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`8abd12c`](https://github.com/cndoin/erdos-1108-certs/commit/8abd12cacfbc99dd86b25d626bb55215ad8acd8a) | Sieve one short word at a time to sharpen the exceptional-minimum bou… |
+| `12-30 07:28` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`3704227`](https://github.com/cndoin/erdos-1108-certs/commit/3704227140b6e90408a0ae5c7f5fd84e2065f7d4) | Count possible minima uniformly in the exponent threshold using the n… |
+| `12-30 07:25` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`5996eec`](https://github.com/cndoin/erdos-1108-certs/commit/5996eecb390a6bdcb8ade3f3854d9f60040d0650) | Save a power in the number of possible minima via interpolation at si… |
+| `12-30 07:20` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`f70ea69`](https://github.com/cndoin/erdos-1108-certs/commit/f70ea69f5af42683e0386786f6ccf4b4d65b5411) | Force dense prefixes for large powers by separating crossings of fact… |
+| `12-30 07:13` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`636d776`](https://github.com/cndoin/erdos-1108-certs/commit/636d776d127bdf165441139011d44e30555eb52e) | Separate signed pivot sums to complete the uniform root count at ever… |
+| `12-30 07:06` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`299b8ff`](https://github.com/cndoin/erdos-1108-certs/commit/299b8ffb83e8a93fa393a287d4e04e8cabcb9e10) | Scale the many-row bound by the remaining root after completing a com… |
+| `12-30 07:00` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`3f8f7d8`](https://github.com/cndoin/erdos-1108-certs/commit/3f8f7d838bfac034565bf8f3f797c62f5eb37dec) | Compare many rows of factorial digits to halve the spacing exponent f… |
+| `12-30 06:53` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`198afe0`](https://github.com/cndoin/erdos-1108-certs/commit/198afe0155428497b701c36e72393dca92503011) | Prove completion divisibilities and sharp factorial progression thres… |
+| `12-30 06:49` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`8e32e44`](https://github.com/cndoin/erdos-1108-certs/commit/8e32e448776ef03eef33b997971a1f63ad6e9dca) | Bound powerful prefixes using order-one primes of the shared modulus |
+| `12-30 06:43` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`5d7d4f1`](https://github.com/cndoin/erdos-1108-certs/commit/5d7d4f12fde49e369d65bc06a2cee5ad361dbde9) | Count starts supporting prescribed signed patterns and extend the spa… |
+| `12-30 06:38` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`17b4ac8`](https://github.com/cndoin/erdos-1108-certs/commit/17b4ac896953ee028e4a45210e7c19da7c91ad20) | Control sparse and nearly full powerful prefixes by recovering a dele… |
+| `12-30 06:34` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/square-windows-1108` | [`05d4d10`](https://github.com/cndoin/erdos-1108-certs/commit/05d4d1096c72d5d99100db52708a521cbd18e46c) | Bound powerful prefixes by short Hamming differences and integer cove… |
 
 <br />
 
 | 最近活跃 (CST) | 仓库 | 活跃分支 | 语言 | 项目简介 |
 | :--- | :--- | :--- | :--- | :--- |
-| `12-30 02:42` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) | `research/square-windows-1108` | `Lean` | Erdős #1108 形式化证明与确定性计算搜索证书 |
-| `12-30 02:36` | [**CortexDB**](https://github.com/cndoin/CortexDB) | `feature/agent-memory-groups-20261229` | `TypeScript` | 确定性 MCP 记忆引擎 · 双时态因果图扩散与 0.74ms 求解器 |
+| `12-30 07:49` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) | `research/square-windows-1108` | `Lean` | Erdős #1108 形式化证明与确定性计算搜索证书 |
+| `12-30 04:36` | [**CortexDB**](https://github.com/cndoin/CortexDB) | `next/cortexdb-v2` | `TypeScript` | 确定性 MCP 记忆引擎 · 双时态因果图扩散与 0.74ms 求解器 |
 | `12-27 15:44` | [**routerdock**](https://github.com/cndoin/routerdock) | `fix/portal-network-state-20261227` | `C++` | OpenWrt 触控优先 ESP32 伴侣屏 · 实时指标与节点测速 |
 | `12-27 15:43` | [**vacuity**](https://github.com/cndoin/vacuity) | `fix/verify-baseline-gate-20261227` | `Python` | 空洞测试猎手 · AST 永真断言静态检测与作用域变异测试 |
 | `12-27 15:41` | [**touchstone**](https://github.com/cndoin/touchstone) | `fix/confirmed-source-gate-20261227` | `Python` | 反幻觉工程套件 · 可执行核查、证据账本与稳定性闸门 |

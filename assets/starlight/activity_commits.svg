@@ -8,20 +8,20 @@
 <text x="19" y="31" font-size="20" fill="#261829" font-weight="900" text-anchor="start">提交摘录</text>
 <text x="391" y="30" font-size="15" fill="#261829" font-weight="700" text-anchor="end">北京时间</text>
 <text x="17" y="75" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="392" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 02:42</text>
-<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Extend three moving factorials to a &gt;= N^(…</text>
+<text x="392" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 07:49</text>
+<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Use the full common divisor to bound the si…</text>
 <rect x="16" y="108" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
 <text x="17" y="137" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="392" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 02:40</text>
-<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Check the growing-ratio margins and prime…</text>
+<text x="392" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 07:43</text>
+<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Control both sides of factorial cuts by thei…</text>
 <rect x="16" y="170" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
 <text x="17" y="199" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
-<text x="392" y="199" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 02:36</text>
-<text x="17" y="222" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Release CortexDB 2.0.0 with Studio, scoped…</text>
+<text x="392" y="199" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:36</text>
+<text x="17" y="222" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Merge pull request #5 from cndoin/feature/…</text>
 <rect x="16" y="232" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
 <text x="17" y="261" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
-<text x="392" y="261" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-29 13:47</text>
-<text x="17" y="284" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Refresh bilingual README with real Inspec…</text>
+<text x="392" y="261" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:25</text>
+<text x="17" y="284" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Bound test file concurrency and report do…</text>
 <rect x="16" y="294" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
 <text x="17" y="323" font-size="18" fill="#261829" font-weight="700" text-anchor="start">routerdock</text>
 <text x="392" y="323" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:44</text>

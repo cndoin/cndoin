@@ -71,9 +71,9 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_m.svg?v=d6deb57e" />
-    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_t.svg?v=707c4a8b" />
-    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=33a96b2e" alt="CNDOIN — 近 16 周贡献与常用语言" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_m.svg?v=fd55debb" />
+    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_t.svg?v=2074b839" />
+    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=3e6e8760" alt="CNDOIN — 近 16 周贡献与常用语言" />
   </picture>
   <picture>
     <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_m.svg?v=c528f807" />

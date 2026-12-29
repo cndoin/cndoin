@@ -128,11 +128,17 @@
 <rect x="348" y="204" width="16" height="14" fill="#261829" stroke="#261829" stroke-width="0"/>
 <text x="372" y="217" font-size="14" fill="#261829" font-weight="700" text-anchor="start">多</text>
 <rect x="16" y="233" width="376" height="2" fill="#261829" stroke="#261829" stroke-width="0"/>
-<text x="17" y="259" font-size="14" fill="#261829" font-weight="700" text-anchor="start">TypeScript 28…</text>
-<text x="143" y="259" font-size="14" fill="#261829" font-weight="700" text-anchor="start">Python 27.2%</text>
-<text x="269" y="259" font-size="14" fill="#261829" font-weight="700" text-anchor="start">Lean 4 23.2%</text>
-<text x="17" y="285" font-size="14" fill="#261829" font-weight="700" text-anchor="start">JavaScript 16…</text>
-<text x="143" y="285" font-size="14" fill="#261829" font-weight="700" text-anchor="start">R 1.6%</text>
-<text x="269" y="285" font-size="14" fill="#261829" font-weight="700" text-anchor="start">Other 2.7%</text>
+<text x="17" y="253" font-size="14" fill="#261829" font-weight="700" text-anchor="start">TypeScript</text>
+<text x="185" y="253" font-size="14" fill="#261829" font-weight="700" text-anchor="end">28.4%</text>
+<text x="221" y="253" font-size="14" fill="#261829" font-weight="700" text-anchor="start">Python</text>
+<text x="389" y="253" font-size="14" fill="#261829" font-weight="700" text-anchor="end">27.2%</text>
+<text x="17" y="273" font-size="14" fill="#261829" font-weight="700" text-anchor="start">Lean 4</text>
+<text x="185" y="273" font-size="14" fill="#261829" font-weight="700" text-anchor="end">23.2%</text>
+<text x="221" y="273" font-size="14" fill="#261829" font-weight="700" text-anchor="start">JavaScript</text>
+<text x="389" y="273" font-size="14" fill="#261829" font-weight="700" text-anchor="end">16.9%</text>
+<text x="17" y="293" font-size="14" fill="#261829" font-weight="700" text-anchor="start">R</text>
+<text x="185" y="293" font-size="14" fill="#261829" font-weight="700" text-anchor="end">1.6%</text>
+<text x="221" y="293" font-size="14" fill="#261829" font-weight="700" text-anchor="start">Other</text>
+<text x="389" y="293" font-size="14" fill="#261829" font-weight="700" text-anchor="end">2.7%</text>
 <rect x="2" y="2" width="404" height="299" fill="none" stroke="#261829" stroke-width="4"/>
 </svg>

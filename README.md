@@ -4,7 +4,7 @@
 <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=323dbeb8" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=94f86864" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=5d0de09c" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/cndoin/mr-agent-skills"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=b3b973f3" alt="mr-agent-skills" width="404" /></a>
   <a href="https://github.com/cndoin/re-perception"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=2c2508f6" alt="re-perception" width="404" /></a>
-  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=1753833f" alt="erdos-1108-certs" width="404" /></a>
+  <a href="https://github.com/cndoin/erdos-1108-certs"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=bea63aa0" alt="erdos-1108-certs" width="404" /></a>
   <a href="https://github.com/cndoin/CortexDB"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=a98dba06" alt="CortexDB" width="404" /></a>
   <a href="https://github.com/cndoin/routerdock"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=226fc611" alt="routerdock" width="404" /></a>
   <a href="https://github.com/cndoin/vacuity"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=ac198c43" alt="vacuity" width="404" /></a>
@@ -21,7 +21,7 @@
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=27ba5bc7" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=9781d953" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
   <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=c316b2f0" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
@@ -47,7 +47,7 @@
 
 **最近推送**
 
-- [erdos-1108-certs](https://github.com/cndoin/erdos-1108-certs) · `2026-12-28`
+- [erdos-1108-certs](https://github.com/cndoin/erdos-1108-certs) · `2026-12-29`
 - [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-28`
 - [routerdock](https://github.com/cndoin/routerdock) · `2026-12-27`
 - [vacuity](https://github.com/cndoin/vacuity) · `2026-12-27`
@@ -62,6 +62,6 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=150c0189" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
+<img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=95f7acf0" alt="CNDOIN — Starlight Grimoire Footer" width="100%" />
 
 </div>

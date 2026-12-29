@@ -4,7 +4,7 @@
 <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=323dbeb8" alt="CNDOIN — Starlight Archive" width="100%" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=5d0de09c" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=5ca7a226" alt="CNDOIN — 16-Week Activity & Language Spectrum" width="404" />
   <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=17c62e51" alt="CNDOIN — Core Engineering Domains" width="404" />
 </p>
 
@@ -21,7 +21,7 @@
 
 <!-- ACTIVITY // STARLIGHT SIGNAL CARDS -->
 <p align="center">
-  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=9781d953" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
+  <a href="https://github.com/cndoin?tab=repositories"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=94410961" alt="最近活跃公开仓库 · Repository Signal" width="404" /></a>
   <a href="https://github.com/cndoin"><img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=c316b2f0" alt="最新代码提交 · Commit Signal" width="404" /></a>
 </p>
 
@@ -48,7 +48,7 @@
 **最近推送**
 
 - [erdos-1108-certs](https://github.com/cndoin/erdos-1108-certs) · `2026-12-29`
-- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-28`
+- [CortexDB](https://github.com/cndoin/CortexDB) · `2026-12-29`
 - [routerdock](https://github.com/cndoin/routerdock) · `2026-12-27`
 - [vacuity](https://github.com/cndoin/vacuity) · `2026-12-27`
 - [touchstone](https://github.com/cndoin/touchstone) · `2026-12-27`

@@ -1,18 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="44" viewBox="0 0 820 44" role="img" aria-label="✦ 星轨遥测 · LIVE SIGNALS">
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="47" viewBox="0 0 844 48" role="img" aria-label="✦ 星轨遥测 · LIVE SIGNALS">
   <title>✦ 星轨遥测 · LIVE SIGNALS</title>
   <defs>
-    <linearGradient id="secRim" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.45"/>
-      <stop offset="50%" stop-color="#1E2D4A" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#39C5BB" stop-opacity="0.45"/>
+    <linearGradient id="shRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#C4B5FD" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#39C5BB" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="shBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B1327"/><stop offset="50%" stop-color="#090F1E"/><stop offset="100%" stop-color="#100D22"/>
     </linearGradient>
   </defs>
-  <rect x="0.75" y="4.75" width="818.5" height="34.5" rx="12" fill="#0A101E" stroke="url(#secRim)" stroke-width="1.2"/>
-  <rect x="10" y="10" width="224" height="24" rx="12" fill="#C4B5FD" fill-opacity="0.16" stroke="#C4B5FD" stroke-opacity="0.55"/>
-  <text x="122" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#E0F2FE" letter-spacing="0.8">✦ 星轨遥测 · LIVE SIGNALS</text>
-  <text x="248" y="26" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8" letter-spacing="0.7">ALL ACTIVE BRANCHES · SHA-DEDUPED · UTC+8 (323 COMMITS)</text>
-  <circle cx="727.2" cy="22" r="3.6" fill="#39C5BB">
-    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/>
+  <rect x="0.75" y="4.75" width="842.5" height="38.5" rx="14" fill="url(#shBg)" stroke="url(#shRim)" stroke-width="1.3"/>
+  <rect x="10" y="11.0" width="226" height="26" rx="13" fill="#C4B5FD" fill-opacity="0.17" stroke="#C4B5FD" stroke-opacity="0.60"/>
+  <text x="123" y="28.2" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.4" font-weight="800" fill="#F0F9FF" letter-spacing="0.8">✦ 星轨遥测 · LIVE SIGNALS</text>
+  <text x="250" y="28.2" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="600" fill="#9EB0C9" letter-spacing="0.6">ALL ACTIVE BRANCHES · SHA-DEDUPED · RECONCILED IN UTC+8</text>
+  <circle cx="745.4" cy="24.0" r="3.8" fill="#39C5BB">
+    <animate attributeName="opacity" values="1;0.24;1" dur="2.1s" repeatCount="indefinite"/>
   </circle>
-  <text x="802" y="26" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#F8FAFC" letter-spacing="0.6">REAL-TIME</text>
+  <text x="824" y="28.2" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="800" fill="#F8FAFC" letter-spacing="0.6">REAL-TIME</text>
 </svg>

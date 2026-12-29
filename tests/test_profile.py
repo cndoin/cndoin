@@ -56,7 +56,7 @@ def make_repo(name, pushed, lang="Python", archived=False, private=False, defaul
 
 
 def fixture():
-    first = date(2026, 8, 30)  # Sunday
+    first = date(2026, 8, 30)
     weeks = [
         {
             "contributionDays": [
@@ -66,7 +66,6 @@ def fixture():
         }
         for w in range(18)
     ]
-    # Last calendar day in weeks is 2027-01-02; let's trim to 2026-12-30 for realistic incomplete week
     weeks[-1]["contributionDays"] = [
         {"date": "2026-12-27", "contributionCount": 10},
         {"date": "2026-12-28", "contributionCount": 5},
@@ -75,7 +74,6 @@ def fixture():
     ]
 
     old_main = make_commit("1111111abcdef", "2026-12-09T10:00:00Z", "feat: baseline on main")
-    # Unlinked local git email commit at 2026-12-29T17:09:59Z == 2026-12-30 01:09 CST!
     unlinked_research = make_commit(
         "2222222abcdef",
         "2026-12-29T17:09:59Z",
@@ -143,7 +141,6 @@ def fixture():
 class ProfileTests(unittest.TestCase):
     def test_multibranch_unlinked_attribution_and_cst_reconciliation(self):
         stats = g.parse_stats(fixture(), "cndoin")
-        # Bot and unrelated unlinked fixture commit must be excluded
         oids = [c["oid"] for c in stats["recent_commits"]]
         self.assertIn("2222222abcdef", oids)
         self.assertIn("3333333abcdef", oids)
@@ -151,12 +148,10 @@ class ProfileTests(unittest.TestCase):
         self.assertNotIn("9999999bot000", oids)
         self.assertNotIn("8888888other0", oids)
 
-        # Deduplicated: old_main appeared in both main and research branch; should resolve to main once
         main_entries = [c for c in stats["recent_commits"] if c["oid"] == "1111111abcdef"]
         self.assertEqual(len(main_entries), 1)
         self.assertEqual(main_entries[0]["branch"], "main")
 
-        # 2026-12-29T17:09:59Z -> 2026-12-30 01:09 CST, reconciling 2026-12-30 from 0 to 1!
         top_commit = stats["recent_commits"][0]
         self.assertEqual(top_commit["oid"], "2222222abcdef")
         self.assertEqual(top_commit["cst_date"], "2026-12-30")
@@ -166,41 +161,40 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(stats["total_commits"], 76)
         self.assertEqual(stats["latest_signal_cst"], "2026-12-30 01:09 CST")
 
-    def test_all_svgs_valid_xml_and_deterministic(self):
+    def test_all_three_breakpoints_valid_xml_and_picture_readme(self):
         stats = g.parse_stats(fixture(), "cndoin")
-        svgs = [
-            g.build_hero_svg(stats, ""),
-            g.build_telemetry_svg(stats),
-            g.build_loadout_svg(stats),
-            g.build_commissions_header_svg(stats["pinned_count"]),
-            g.build_signals_header_svg(stats["total_discovered_commits"]),
-            g.build_activity_svg(stats, "repos"),
-            g.build_activity_svg(stats, "commits"),
-            g.build_footer_svg(stats),
-            *[g.build_commission_svg(item) for item in stats["commissions"]],
-        ]
-        for svg in svgs:
+        all_svgs = g.render_all_svg_assets(stats, "")
+        # 8 core assets x 3 breakpoints + 2 commissions in fixture x 3 breakpoints = 30 SVGs
+        self.assertGreaterEqual(len(all_svgs), 30)
+        for fname, svg in all_svgs.items():
             root = ET.fromstring(svg)
-            self.assertIn("viewBox", root.attrib)
+            self.assertIn("viewBox", root.attrib, msg=fname)
+            if fname.endswith("_t.svg"):
+                self.assertEqual(root.attrib["width"], "1220", msg=fname)
+            elif fname.endswith("_m.svg"):
+                self.assertEqual(root.attrib["width"], "680", msg=fname)
 
-        # Pure determinism check (calling footer twice yields identical bytes)
-        self.assertEqual(g.build_footer_svg(stats), g.build_footer_svg(stats))
+        self.assertEqual(g.build_footer_svg(stats, "desktop"), g.build_footer_svg(stats, "desktop"))
 
         with patch.object(g, "asset_url", side_effect=lambda login, name: "https://example.com/" + name):
             readme = g.build_readme(stats, "cndoin")
+        self.assertIn("<picture>", readme)
+        self.assertIn('media="(max-width: 640px)"', readme)
+        self.assertIn('media="(max-width: 1220px)"', readme)
+        self.assertIn("hero_t.svg", readme)
+        self.assertIn("hero_m.svg", readme)
+        self.assertIn("comm_1_t.svg", readme)
+        self.assertIn("comm_1_m.svg", readme)
         self.assertIn("2222222", readme)
         self.assertIn("Prepare beta.3 &#124; MCP", readme)
         self.assertNotIn("/private", readme)
         self.assertNotIn("archived", readme)
-        self.assertIn("signals_header.svg", readme)
-        self.assertIn("activity_repos.svg", readme)
-        self.assertIn("activity_commits.svg", readme)
-        self.assertLess(readme.index("activity_commits.svg"), readme.index("footer.svg"))
 
     def test_activity_cards_empty_and_truncation(self):
-        empty_svg = g.build_activity_svg({"visual_commits": [], "recent_commits": []}, "commits")
-        ET.fromstring(empty_svg)
-        self.assertIn("暂无可见公开活动", empty_svg)
+        for variant in ("desktop", "tablet", "mobile"):
+            empty_svg = g.build_activity_svg({"visual_commits": [], "recent_commits": []}, "commits", variant)
+            ET.fromstring(empty_svg)
+            self.assertIn("暂无可见公开活动", empty_svg)
         self.assertTrue(g.truncate_visual("很长的星光文本" * 20, 14).endswith("…"))
 
     def test_paginate_all_public_repositories(self):

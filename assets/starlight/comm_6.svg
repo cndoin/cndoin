@@ -1,53 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="410" height="172" viewBox="0 0 410 172" role="img" aria-label="med-biostat-skill">
+<svg xmlns="http://www.w3.org/2000/svg" width="409" height="181" viewBox="0 0 420 186" role="img" aria-label="med-biostat-skill">
   <title>06 // med-biostat-skill</title>
   <defs>
-    <clipPath id="cardClip"><rect x="2" y="4" width="406" height="164" rx="15"/></clipPath>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0D1527"/>
-      <stop offset="100%" stop-color="#080D19"/>
+    <clipPath id="ccClip"><rect x="2" y="4" width="416" height="178" rx="17"/></clipPath>
+    
+    <linearGradient id="ccBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C1428"/>
+      <stop offset="52%" stop-color="#080D1B"/>
+      <stop offset="100%" stop-color="#0D0B1E"/>
     </linearGradient>
-    <linearGradient id="accentWash" x1="0" y1="0" x2="0.9" y2="1">
+    <radialGradient id="ccOrbA" cx="0.12" cy="0.08" r="0.68">
       <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.16"/>
-      <stop offset="48%" stop-color="#FDA4AF" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#FDA4AF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ccOrbB" cx="0.90" cy="0.92" r="0.65">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ccFoil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="50%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
     </linearGradient>
-    <linearGradient id="cardRim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.52"/>
-      <stop offset="52%" stop-color="#1E2D4A" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#FDA4AF" stop-opacity="0.25"/>
+    <linearGradient id="ccRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.62"/>
+      <stop offset="36%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#C4B5FD" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="ccGlint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.38"/>
+      <stop offset="72%" stop-color="#E0F2FE" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect x="2" y="4" width="406" height="164" fill="url(#cardBg)"/>
-    <rect x="2" y="4" width="406" height="92" fill="url(#accentWash)"/>
-    <rect x="2" y="4" width="4" height="164" fill="#FDA4AF"/>
+  <g clip-path="url(#ccClip)">
+    <rect x="2" y="4" width="416" height="178" fill="url(#ccBg)"/>
+    <rect x="2" y="4" width="416" height="178" fill="url(#ccOrbA)"/>
+    <rect x="2" y="4" width="416" height="178" fill="url(#ccOrbB)"/>
+    <rect x="2" y="4" width="4.2" height="178" fill="url(#ccFoil)"/>
+    <g transform="translate(356.0,96.6) scale(1.12)" stroke="#FDA4AF" color="#FDA4AF" stroke-opacity="0.11" stroke-width="1.35" fill="none"><ellipse cx="0" cy="0" rx="34" ry="13" transform="rotate(28)"/><ellipse cx="0" cy="0" rx="34" ry="13" transform="rotate(-28)"/><circle cx="0" cy="0" r="28" stroke-dasharray="3 7"/></g>
 
-    <!-- Top Row: Tier Emblem + Category + Language Pill -->
-    <rect x="20" y="18" width="38" height="21" rx="6" fill="#FB7185"/>
-    <text x="39" y="32.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="900" fill="#1F060C">S</text>
-    <text x="67" y="32.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="800" fill="#FDA4AF" letter-spacing="0.7">06 · BIOINFORMATICS</text>
+    <!-- Jewel Rank Crest + Category + Language Capsule -->
+    <rect x="22" y="19" width="42" height="22" rx="6.5" fill="#FB7185"/>
+    <text x="43" y="34" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.2" font-weight="900" fill="#1F060C">S</text>
+    <text x="74" y="34" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="800" fill="#FDA4AF" letter-spacing="0.75">06 · BIOINFORMATICS</text>
 
-    <rect x="312.0" y="18" width="78.0" height="21" rx="10.5" fill="#111A2E" stroke="#253655"/>
-    <circle cx="325.0" cy="28.5" r="3.8" fill="#39C5BB"/>
-    <text x="335.0" y="32.3" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700" fill="#E2E8F0">Python</text>
+    <rect x="318.0" y="19" width="82.0" height="22" rx="11" fill="#101A30" stroke="#26395C"/>
+    <circle cx="331.5" cy="30" r="4" fill="#39C5BB"/>
+    <text x="342.0" y="33.8" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.3" font-weight="700" fill="#F1F5F9">Python</text>
 
-    <!-- Repository Title + Live Activity Date -->
-    <text x="20" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21" font-weight="800" fill="#F8FAFC" letter-spacing="0.2">med-biostat-skill</text>
-    <g transform="translate(332, 54)"><rect width="58" height="19" rx="9.5" fill="#10192D" stroke="#233453"/><circle cx="11" cy="9.5" r="2.6" fill="#39C5BB"/><text x="34" y="13" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="700" fill="#A5F3FC">12-27</text></g>
+    <!-- Repository Title + Freshness Indicator -->
+    <text x="22" y="72" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="21.5" font-weight="900" fill="#F8FAFC" letter-spacing="0.2">med-biostat-skill</text>
+    <g transform="translate(338, 56)"><rect width="62" height="21" rx="10.5" fill="#0F192E" stroke="#243759"/><circle cx="12" cy="10.5" r="2.8" fill="#39C5BB"/><text x="36" y="14.2" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" font-weight="700" fill="#A5F3FC">12-27</text></g>
 
-    <!-- Curated 2-Line Bilingual Architecture Summary -->
-    <text x="20" y="93" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="600" fill="#DBE4F3">循证医学与生信研究引擎 · 内置 41 种统计算法</text>
-    <text x="20" y="111" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#8FA1C0">Single-cell · WGCNA · causal &amp; meta-analysis</text>
+    <!-- Bilingual Architecture Summary -->
+    <text x="22" y="98" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.6" font-weight="600" fill="#E2E8F0">循证医学与生信研究引擎 · 内置 41 种统计算法</text>
+    <text x="22" y="117" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#94A3B8">Single-cell · WGCNA · causal &amp; meta-analysis</text>
 
-    <!-- Spec Tags + CTA -->
-    <rect x="20.0" y="124" width="82.0" height="21" rx="6" fill="#121C31" stroke="#243554" stroke-width="1"/><text x="61.0" y="138.2" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#CBD5E1">41 METHODS</text><rect x="108.5" y="124" width="88.8" height="21" rx="6" fill="#121C31" stroke="#243554" stroke-width="1"/><text x="152.9" y="138.2" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#CBD5E1">SINGLE-CELL</text><rect x="203.8" y="124" width="61.6" height="21" rx="6" fill="#121C31" stroke="#243554" stroke-width="1"/><text x="234.6" y="138.2" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#CBD5E1">BIOSTAT</text>
-    <text x="390" y="138.2" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.6" font-weight="800" fill="#FDA4AF">EXPLORE ↗</text>
+    <!-- Spec Tags + Explore CTA -->
+    <rect x="22.0" y="135" width="84.0" height="22" rx="6.5" fill="#111C33" stroke="#FDA4AF" stroke-opacity="0.30" stroke-width="1"/><text x="64.0" y="149.7" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#DBE4F3">41 METHODS</text><rect x="113.0" y="135" width="90.8" height="22" rx="6.5" fill="#111C33" stroke="#FDA4AF" stroke-opacity="0.30" stroke-width="1"/><text x="158.4" y="149.7" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#DBE4F3">SINGLE-CELL</text><rect x="210.8" y="135" width="63.6" height="22" rx="6.5" fill="#111C33" stroke="#FDA4AF" stroke-opacity="0.30" stroke-width="1"/><text x="242.6" y="149.7" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#DBE4F3">BIOSTAT</text>
+    <text x="400" y="149.7" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.6" font-weight="800" fill="#FDA4AF">EXPLORE ↗</text>
 
-    <!-- Starlight Bottom Sweep -->
-    <line x1="6" y1="167" x2="404" y2="167" stroke="#FDA4AF" stroke-width="1.8" stroke-dasharray="64 360" opacity="0.82">
-      <animate attributeName="stroke-dashoffset" values="424;0" dur="5.2s" repeatCount="indefinite"/>
+    <!-- Animated Starlight Comet Sweep -->
+    <line x1="8" y1="181" x2="412" y2="181" stroke="url(#ccFoil)" stroke-width="2" stroke-dasharray="76 380" opacity="0.9">
+      <animate attributeName="stroke-dashoffset" values="456;0" dur="5s" repeatCount="indefinite"/>
     </line>
   </g>
-  <rect x="2.75" y="4.75" width="404.5" height="162.5" rx="15" fill="none" stroke="url(#cardRim)" stroke-width="1.4"/>
+  <line x1="24" y1="4.8" x2="396" y2="4.8" stroke="url(#ccGlint)" stroke-width="1.3"/>
+  <rect x="2.75" y="4.75" width="414.5" height="176.5" rx="17" fill="none" stroke="url(#ccRim)" stroke-width="1.5"/>
 </svg>

@@ -8,6 +8,6 @@
 <text x="34" y="41.0" font-size="27" fill="#fff9e9" font-weight="900" text-anchor="middle">01</text>
 <text x="104" y="41.0" font-size="29" fill="#261829" font-weight="900" text-anchor="start">项目连载</text>
 <path d="M636 10H811V54H625Z" fill="#fff9e9" stroke="#261829" stroke-width="2.5"/>
-<text x="722" y="38.0" font-size="16" fill="#261829" font-weight="700" text-anchor="middle">点开一格，去看源码</text>
+<text x="722" y="38.0" font-size="16" fill="#261829" font-weight="700" text-anchor="middle">近 7 天提交优先</text>
 <rect x="2" y="2" width="820" height="60" fill="none" stroke="#261829" stroke-width="4"/>
 </svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="668" height="148.0" viewBox="0 0 668 148" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" role="img">
+<title>我想要电影级的颗粒。猫把猫砂倒在镜头前。</title>
+<defs><pattern id="tone" patternUnits="userSpaceOnUse" width="8" height="8"><circle cx="2" cy="2" r="1.45" fill="#261829" opacity=".22"/><circle cx="6" cy="6" r="1.45" fill="#261829" opacity=".22"/></pattern></defs>
+<rect x="0" y="0" width="668" height="148" fill="#fff9e9" stroke="#261829" stroke-width="0"/>
+<rect x="0" y="0" width="668" height="40" fill="#64e2d3" stroke="#261829" stroke-width="0"/>
+<rect x="0" y="0" width="668" height="40" fill="url(#tone)" stroke="#261829" stroke-width="0"/>
+<rect x="0" y="39" width="668" height="3" fill="#261829" stroke="#261829" stroke-width="0"/>
+<text x="20" y="28" font-size="20" fill="#261829" font-weight="900" text-anchor="start">黑猫小剧场</text>
+<text x="648" y="28" font-size="16" fill="#261829" font-weight="700" text-anchor="end">12 / 30 每日一格</text>
+<text x="334.0" y="80" font-size="22" fill="#261829" font-weight="600" text-anchor="middle">我想要电影级的颗粒。</text>
+<text x="334.0" y="121" font-size="25" fill="#9c2441" font-weight="900" text-anchor="middle">猫把猫砂倒在镜头前。</text>
+<rect x="2" y="2" width="664" height="144" fill="none" stroke="#261829" stroke-width="4"/>
+</svg>

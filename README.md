@@ -3,76 +3,76 @@
 <!-- HERO // 3-BREAKPOINT ADAPTIVE CELESTIAL OBSERVATORY -->
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero_m.svg?v=ad0a820b" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero_t.svg?v=5d5a2910" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=545e1380" alt="CNDOIN — Astral Symphony Observatory" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero_m.svg?v=8e448efd" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero_t.svg?v=d58b18c6" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/hero.svg?v=5ffdc8d4" alt="CNDOIN — Astral Symphony Observatory" />
 </picture>
 </p>
 
 <!-- BENTO ROW 1 // 16-WEEK STARLIGHT MATRIX & 4-PILLAR GRIMOIRE -->
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_m.svg?v=e46aa8f5" />
-    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_t.svg?v=46bc23df" />
-    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=adf66c1a" alt="CNDOIN — 16-Week Starlight Matrix" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_m.svg?v=cae0b18a" />
+    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_t.svg?v=474a92a9" />
+    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=d3092141" alt="CNDOIN — 16-Week Starlight Matrix" />
   </picture>
   <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_m.svg?v=b18a7082" />
-    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_t.svg?v=c0c72f95" />
-    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=3506def1" alt="CNDOIN — Arcane Grimoire Core Domains" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_m.svg?v=7bee6392" />
+    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_t.svg?v=14452d00" />
+    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=962e0326" alt="CNDOIN — Arcane Grimoire Core Domains" />
   </picture>
 </p>
 
 <!-- FEATURED COMMISSIONS // HOLOGRAPHIC COLLECTIBLE CARDS -->
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/commissions_header_m.svg?v=2ae21a79" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/commissions_header_t.svg?v=0a2ee328" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/commissions_header.svg?v=6b994016" alt="Featured Commissions" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/commissions_header_m.svg?v=3c0fe104" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/commissions_header_t.svg?v=e5eed128" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/commissions_header.svg?v=5623bf64" alt="Featured Commissions" />
 </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/cndoin/CortexDB">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1_m.svg?v=ca86354e" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1_t.svg?v=c981e010" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=d3b837af" alt="CortexDB" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1_m.svg?v=e43b6be6" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1_t.svg?v=d9c9af5e" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_1.svg?v=abae8928" alt="CortexDB" />
     </picture>
   </a>
   <a href="https://github.com/cndoin/erdos-1108-certs">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2_m.svg?v=1c019269" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2_t.svg?v=8a2c0bd4" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=480b5df5" alt="erdos-1108-certs" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2_m.svg?v=3a1612bd" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2_t.svg?v=b9f60add" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_2.svg?v=3bc24b74" alt="erdos-1108-certs" />
     </picture>
   </a>
   <a href="https://github.com/cndoin/re-perception">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3_m.svg?v=203a9b3b" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3_t.svg?v=3259f5ca" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=0ef4ed78" alt="re-perception" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3_m.svg?v=d46e3899" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3_t.svg?v=83768ebc" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_3.svg?v=8de218fc" alt="re-perception" />
     </picture>
   </a>
   <a href="https://github.com/cndoin/routerdock">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4_m.svg?v=9fc7615f" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4_t.svg?v=b25d779c" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=34e09c58" alt="routerdock" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4_m.svg?v=af43efba" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4_t.svg?v=a5e94075" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_4.svg?v=f865b824" alt="routerdock" />
     </picture>
   </a>
   <a href="https://github.com/cndoin/seekfleet">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5_m.svg?v=124b040e" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5_t.svg?v=494c3995" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=a32341c1" alt="seekfleet" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5_m.svg?v=307f433d" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5_t.svg?v=f49a7aeb" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_5.svg?v=8308341b" alt="seekfleet" />
     </picture>
   </a>
   <a href="https://github.com/cndoin/med-biostat-skill">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6_m.svg?v=a50eed9b" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6_t.svg?v=52c3c219" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=6317d3b2" alt="med-biostat-skill" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6_m.svg?v=fd34b104" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6_t.svg?v=075ee9f4" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/comm_6.svg?v=30215651" alt="med-biostat-skill" />
     </picture>
   </a>
 </p>
@@ -80,25 +80,25 @@
 <!-- LIVE TELEMETRY SIGNALS // MULTI-BRANCH REPOS & COMMIT CONSTELLATION -->
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_m.svg?v=e00283e0" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_t.svg?v=039eadd1" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header.svg?v=78227a92" alt="Live Starlight Signals" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_m.svg?v=9a3c27eb" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_t.svg?v=f0d15f65" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header.svg?v=816ea520" alt="Live Starlight Signals" />
 </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/cndoin?tab=repositories">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_m.svg?v=d2b29d40" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_t.svg?v=8bbc985b" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=42155e18" alt="最近活跃公开仓库 · Repo Pulse" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_m.svg?v=efe43fdb" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_t.svg?v=e8a33dd2" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=934370b7" alt="最近活跃公开仓库 · Repo Pulse" />
     </picture>
   </a>
   <a href="https://github.com/cndoin">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_m.svg?v=d858776c" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_t.svg?v=c63241ad" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=e12e99fc" alt="实时提交星轨 · Commit Stream" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_m.svg?v=9a17a48b" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_t.svg?v=41218f9c" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=089e6009" alt="实时提交星轨 · Commit Stream" />
     </picture>
   </a>
 </p>
@@ -150,9 +150,9 @@
 <!-- AURORA HORIZON FOOTER -->
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer_m.svg?v=815692be" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer_t.svg?v=1bd5fcac" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=699897ca" alt="CNDOIN — Starlight Grimoire Footer" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer_m.svg?v=17c92b80" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer_t.svg?v=faf8bd8f" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/footer.svg?v=2f81047b" alt="CNDOIN — Starlight Grimoire Footer" />
 </picture>
 </p>
 

@@ -1,10 +1,9 @@
-name: Update Inter-Knot Profile
+name: Update comic profile
 
 on:
   schedule:
-    # Twice hourly at staggered off-peak slots; generator is 100% deterministic
-    # (zero commits when no activity changed) while resisting GitHub cron drops.
-    - cron: "9,39 * * * *"
+    # Offset checks from the top of the hour. Idle runs never create a commit.
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
   repository_dispatch:
     types: [refresh-profile, sync]
@@ -14,6 +13,7 @@ on:
       - scripts/**
       - tests/**
       - assets/hero_art.jpg
+      - assets/manga/**
       - .github/workflows/update-profile.yml
 
 permissions:
@@ -44,21 +44,21 @@ jobs:
           python -m py_compile scripts/generate_profile.py
           python -m unittest discover -s tests -v
 
-      - name: Regenerate Starlight Observatory SVGs and README
+      - name: Regenerate comic profile SVGs and README
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
           GITHUB_LOGIN: cndoin
         run: python3 scripts/generate_profile.py
 
-      - name: Commit and push updated profile if telemetry changed
+      - name: Commit and push updated profile if content changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/starlight/*.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(profile): auto-sync multi-branch telemetry & starlight cards"
+            git commit -m "chore(profile): refresh comic and public activity"
             git pull --rebase origin main
             git push origin HEAD:main
           else
-            echo "Starlight Observatory already up to date (zero churn)."
+            echo "Comic profile already up to date (zero churn)."
           fi

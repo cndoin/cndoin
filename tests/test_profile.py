@@ -197,6 +197,45 @@ class ProfileTests(unittest.TestCase):
             self.assertIn("暂无可见公开活动", empty_svg)
         self.assertTrue(g.truncate_visual("很长的星光文本" * 20, 14).endswith("…"))
 
+    def test_story_mapping_survives_new_pins_and_reordering(self):
+        raw = fixture()
+        names = ["new-pin", "seekfleet", "CortexDB", "erdos-1108-certs", "routerdock", "re-perception"]
+        pins = [make_repo(name, "2026-12-29T17:09:59Z") for name in names]
+        pins[0]["description"] = "<test> & notes " * 30
+        raw["data"]["user"]["pinnedItems"]["nodes"] = pins
+        stats = g.parse_stats(raw, "cndoin")
+        panels = stats["commissions"]
+        self.assertEqual([item["panel"] for item in panels], [6, 5, 1, 2, 4, 3])
+        self.assertEqual([item["repo"] for item in panels], names)
+        suite = g.render_all_svg_assets(stats, g.load_hero_art_b64())
+        self.assertEqual(len(suite), 42)
+        self.assertEqual(suite, g.render_all_svg_assets(stats, g.load_hero_art_b64()))
+        for name, svg in suite.items():
+            root = ET.fromstring(svg)
+            self.assertNotIn("<animate", svg)
+            if name.startswith(("hero", "comm_")):
+                image = root.find("{*}image")
+                href = image.attrib["{http://www.w3.org/1999/xlink}href"]
+                self.assertTrue(href.startswith("data:image/jpeg;base64,/9j/"), name)
+        self.assertIn("&lt;test&gt; &amp;", suite["comm_1.svg"])
+
+    def test_activity_refresh_preserves_fixed_pin_illustrations(self):
+        before = fixture()
+        after = fixture()
+        for raw in (before, after):
+            user = raw["data"]["user"]
+            user["pinnedItems"]["nodes"] = user["repositories"]["nodes"][:2]
+        after["data"]["user"]["repositories"]["nodes"][0]["defaultBranchRef"]["target"]["history"]["nodes"].insert(
+            0, make_commit("4444444abc", "2026-12-29T19:05:00Z", "Later change")
+        )
+        a, b = [g.render_all_svg_assets(g.parse_stats(data, "cndoin"), "") for data in (before, after)]
+        self.assertNotEqual(a["signals_header.svg"], b["signals_header.svg"])
+        self.assertIn("12-30 03:05", b["signals_header_m.svg"])
+        self.assertIn("Later change", b["activity_commits.svg"])
+        for name in a:
+            if name.startswith(("hero", "comm_")):
+                self.assertEqual(a[name], b[name])
+
     def test_paginate_all_public_repositories(self):
         raw = fixture()
         nodes = raw["data"]["user"].pop("repositories")["nodes"][:2]

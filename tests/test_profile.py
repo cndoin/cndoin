@@ -27,10 +27,10 @@ def make_commit(oid, committed_date, headline, login="cndoin", name="DeZhao", em
 
 def make_repo(name, pushed, lang="Python", archived=False, private=False, default_commits=None, branches=None, stars=0):
     refs_nodes = []
-    for b_name, b_commits in (branches or []):
+    for b_name, b_commits in (branches or [("main", default_commits or [])]):
         refs_nodes.append({
             "name": b_name,
-            "target": {"history": {"nodes": b_commits}},
+            "target": {"id": b_name, "history": {"nodes": b_commits}},
         })
     return {
         "name": name,
@@ -164,12 +164,14 @@ class ProfileTests(unittest.TestCase):
     def test_all_three_breakpoints_valid_xml_and_picture_readme(self):
         stats = g.parse_stats(fixture(), "cndoin")
         all_svgs = g.render_all_svg_assets(stats, "")
-        # 8 core assets x 3 breakpoints + 2 commissions in fixture x 3 breakpoints = 30 SVGs
-        self.assertGreaterEqual(len(all_svgs), 30)
+        # 10 core assets + 2 commissions, each with three variants
+        self.assertEqual(len(all_svgs), 36)
         for fname, svg in all_svgs.items():
             root = ET.fromstring(svg)
             self.assertIn("viewBox", root.attrib, msg=fname)
-            if fname.endswith("_t.svg"):
+            if fname in ("theater_t.svg", "theater_m.svg"):
+                self.assertEqual(root.attrib["width"], "414", msg=fname)
+            elif fname.endswith("_t.svg"):
                 self.assertEqual(root.attrib["width"], "1220", msg=fname)
             elif fname.endswith("_m.svg"):
                 self.assertEqual(root.attrib["width"], "680", msg=fname)
@@ -205,10 +207,10 @@ class ProfileTests(unittest.TestCase):
         raw["data"]["user"]["pinnedItems"]["nodes"] = pins
         stats = g.parse_stats(raw, "cndoin")
         panels = stats["commissions"]
-        self.assertEqual([item["panel"] for item in panels], [6, 5, 1, 2, 4, 3])
-        self.assertEqual([item["repo"] for item in panels], names)
+        self.assertEqual([item["panel"] for item in panels], [2, 1, 6, 5, 4, 3])
+        self.assertEqual([item["repo"] for item in panels], [names[i] for i in (3, 2, 0, 1, 4, 5)])
         suite = g.render_all_svg_assets(stats, g.load_hero_art_b64())
-        self.assertEqual(len(suite), 42)
+        self.assertEqual(len(suite), 48)
         self.assertEqual(suite, g.render_all_svg_assets(stats, g.load_hero_art_b64()))
         for name, svg in suite.items():
             root = ET.fromstring(svg)
@@ -217,9 +219,9 @@ class ProfileTests(unittest.TestCase):
                 image = root.find("{*}image")
                 href = image.attrib["{http://www.w3.org/1999/xlink}href"]
                 self.assertTrue(href.startswith("data:image/jpeg;base64,/9j/"), name)
-        self.assertIn("&lt;test&gt; &amp;", suite["comm_1.svg"])
+        self.assertIn("&lt;test&gt; &amp;", suite["comm_3.svg"])
 
-    def test_activity_refresh_preserves_fixed_pin_illustrations(self):
+    def test_frequency_tie_moves_latest_project_up_with_its_art(self):
         before = fixture()
         after = fixture()
         for raw in (before, after):
@@ -232,9 +234,56 @@ class ProfileTests(unittest.TestCase):
         self.assertNotEqual(a["signals_header.svg"], b["signals_header.svg"])
         self.assertIn("12-30 03:05", b["signals_header_m.svg"])
         self.assertIn("Later change", b["activity_commits.svg"])
-        for name in a:
-            if name.startswith(("hero", "comm_")):
-                self.assertEqual(a[name], b[name])
+        self.assertEqual(a["hero.svg"], b["hero.svg"])
+        self.assertEqual(a["theater.svg"], b["theater.svg"])
+        self.assertIn("CortexDB", b["comm_1.svg"])
+        self.assertIn("erdos-1108-certs", a["comm_1.svg"])
+        self.assertEqual(ET.fromstring(a["comm_2.svg"]).find("{*}image").attrib,
+                         ET.fromstring(b["comm_1.svg"]).find("{*}image").attrib)
+
+    def test_cst_midnight_and_quiet_day_are_independent_of_calendar(self):
+        raw = fixture()
+        raw["captured_at"] = "2026-12-29T16:00:00Z"
+        self.assertEqual(g.parse_stats(raw, "cndoin")["today_count"], 0)
+        raw["captured_at"] = "2026-12-29T17:10:00Z"
+        stats = g.parse_stats(raw, "cndoin")
+        self.assertEqual((stats["today_count"], stats["today_repos"], stats["week_count"]), (1, 1, 3))
+        raw["captured_at"] = "2026-12-30T16:00:00Z"
+        stats = g.parse_stats(raw, "cndoin")
+        self.assertEqual((stats["today_iso"], stats["today_count"]), ("2026-12-31", 0))
+
+    def test_branches_and_history_pagination_and_dedup(self):
+        raw = fixture()
+        commits = [make_commit(f"abc{i:04d}", "2026-12-29T16:00:00Z", "Test") for i in range(40)]
+        repo = make_repo("busy", "2026-12-29T19:00:00Z", default_commits=commits[:6],
+                         branches=[("first", commits[:25]), ("second", commits[:4])])
+        refs = repo["refs"]
+        second = refs["nodes"].pop()
+        refs["pageInfo"] = {"hasNextPage": True, "endCursor": "next-ref"}
+        refs["nodes"][0]["target"]["history"]["pageInfo"] = {"hasNextPage": True, "endCursor": "next-page"}
+        more = {"data": {"user": {"repository": {"isPrivate": False, "refs": {
+            "nodes": [second], "pageInfo": {"hasNextPage": False}}}}}}
+        tail = {"data": {"node": {"history": {"nodes": commits[25:], "pageInfo": {"hasNextPage": False}}}}}
+        with patch.object(g, "graphql_request", side_effect=[more, tail]) as query:
+            g.complete_week(repo, "cndoin", "2026-12-23T16:00:00Z", "token")
+        self.assertEqual([c.args[1]["after"] for c in query.call_args_list], ["next-ref", "next-page"])
+        user = raw["data"]["user"]
+        user["repositories"]["nodes"].append(repo)
+        user["pinnedItems"]["nodes"] = user["repositories"]["nodes"][:2]
+        stats = g.parse_stats(raw, "cndoin")
+        self.assertEqual(stats["today_count"], 41)
+        self.assertEqual(stats["commissions"][0]["repo"], "busy")
+        self.assertEqual(stats["shortcuts"][0]["_week_count"], 40)
+
+    def test_theater_year_unique_and_stable_across_leap_day(self):
+        first = date(2027, 12, 1)
+        stories = [g.daily_story((first+timedelta(days=i)).isoformat()) for i in range(369)]
+        self.assertEqual(stories[0], stories[-1])
+        self.assertEqual(len({(a,b) for _,a,b in stories}), 368)
+        for i, (scene, setup, punch) in enumerate(stories[:-1]):
+            self.assertNotEqual(scene, stories[i+1][0])
+            self.assertLessEqual(max(len(setup), len(punch)), 14)
+            self.assertTrue((g.ROOT / "assets" / "theater" / f"{scene}.gif").is_file())
 
     def test_language_percentages_have_dedicated_space(self):
         stats = g.parse_stats(fixture(), "cndoin")

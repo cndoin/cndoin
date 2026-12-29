@@ -259,8 +259,103 @@ query($login: String!) {
 }
 """
 
+# Page histories against the immutable commit ID, even if a branch moves mid-run.
+BRANCH_PAGE = """
+  totalCount
+  pageInfo { hasNextPage endCursor }
+  nodes {
+    name
+    target {
+      ... on Commit {
+        id
+        history(first: 25, since: $since) {
+          pageInfo { hasNextPage endCursor }
+          nodes {
+            oid committedDate messageHeadline url
+            author { name email user { login } }
+            committer { name email user { login } }
+          }
+        }
+      }
+    }
+  }
+"""
+
+MORE_REFS = """
+query($login: String!, $repo: String!, $since: GitTimestamp!, $after: String!) {
+  user(login: $login) {
+    repository(name: $repo) {
+      isPrivate
+      refs(refPrefix: "refs/heads/", first: 30, after: $after,
+           orderBy: {field: ALPHABETICAL, direction: ASC}) {
+""" + BRANCH_PAGE + """
+      }
+    }
+  }
+}
+"""
+
+MORE_HISTORY = """
+query($id: ID!, $since: GitTimestamp!, $after: String!) {
+  node(id: $id) {
+    ... on Commit {
+      history(first: 100, after: $after, since: $since) {
+        pageInfo { hasNextPage endCursor }
+        nodes {
+          oid committedDate messageHeadline url
+          author { name email user { login } }
+          committer { name email user { login } }
+        }
+      }
+    }
+  }
+}
+"""
+
+
+def extend_connection(first, fetch):
+    page = first
+    cursors = set()
+    while page.get("pageInfo", {}).get("hasNextPage"):
+        cursor = page["pageInfo"]["endCursor"]
+        if not cursor or cursor in cursors:
+            raise RuntimeError("Invalid branch/history cursor")
+        cursors.add(cursor)
+        page = fetch(cursor)
+        first["nodes"].extend(page["nodes"])
+    first["pageInfo"] = page.get("pageInfo", {})
+
+
+def complete_week(repo, login, since, token):
+    refs = repo["refs"]
+
+    def next_refs(after):
+        args = {"login": login, "repo": repo["name"], "after": after, "since": since}
+        result = graphql_request(MORE_REFS, args, token)["data"]["user"]["repository"]
+        if not result or result.get("isPrivate") is not False:
+            raise RuntimeError("Repository visibility changed while reading branches")
+        return result["refs"]
+
+    extend_connection(refs, next_refs)
+    if len({ref["name"] for ref in refs["nodes"]}) != refs["totalCount"]:
+        raise RuntimeError("Incomplete branch list")
+    histories = {}
+    for ref in refs["nodes"]:
+        target = ref["target"]
+        node_id = target["id"]
+        if node_id not in histories:
+            def next_history(after):
+                args = {"id": node_id, "after": after, "since": since}
+                return graphql_request(MORE_HISTORY, args, token)["data"]["node"]["history"]
+
+            history = target["history"]
+            extend_connection(history, next_history)
+            histories[node_id] = history
+        target["history"] = histories[node_id]
+
+
 REPOS_QUERY = """
-query($login: String!, $after: String) {
+query($login: String!, $after: String, $since: GitTimestamp!) {
   user(login: $login) {
     repositories(first: 20, after: $after, privacy: PUBLIC, isFork: false,
       ownerAffiliations: OWNER, orderBy: {field: PUSHED_AT, direction: DESC}) {
@@ -287,22 +382,8 @@ query($login: String!, $after: String) {
             }
           }
         }
-        refs(refPrefix: "refs/heads/", first: 10, orderBy: {field: TAG_COMMIT_DATE, direction: DESC}) {
-          totalCount
-          nodes {
-            name
-            target {
-              ... on Commit {
-                history(first: 8) {
-                  nodes {
-                    oid committedDate messageHeadline url
-                    author { name email user { login } }
-                    committer { name email user { login } }
-                  }
-                }
-              }
-            }
-          }
+        refs(refPrefix: "refs/heads/", first: 30, orderBy: {field: ALPHABETICAL, direction: ASC}) {
+""" + BRANCH_PAGE + """
         }
       }
     }
@@ -389,7 +470,7 @@ def infer_pillar_and_category(repo: dict[str, Any]) -> tuple[str, str]:
 def is_owner_commit(commit: dict[str, Any], login: str, owner_tokens: set[str]) -> bool:
     author = commit.get("author")
     if not author:
-        return True
+        return False
 
     a_name = (author.get("name") or "").strip()
     a_email = (author.get("email") or "").strip()
@@ -521,13 +602,17 @@ def graphql_request(query: str, variables: dict[str, Any], token: str) -> dict[s
             time.sleep(1.6 * (2 ** attempt))
     if data.get("errors"):
         raise RuntimeError(f"GitHub GraphQL errors: {data['errors']}")
-    if not (data.get("data") or {}).get("user"):
+    if not (data.get("data") or {}).get("node" if query == MORE_HISTORY else "user"):
         raise RuntimeError("GitHub GraphQL returned no user; refusing to replace the profile")
     return data
 
 
 def fetch_github_stats(login: str, token: str) -> dict[str, Any]:
+    captured = dt.datetime.now(CST)
+    start = captured.date() - dt.timedelta(days=6)
+    since = dt.datetime.combine(start, dt.time.min, CST).astimezone(dt.timezone.utc).isoformat()
     raw = graphql_request(GRAPHQL_QUERY, {"login": login}, token)
+    raw["captured_at"] = captured.isoformat()
     user = raw["data"]["user"]
     nodes: list[dict[str, Any]] = []
     seen: set[str] = set()
@@ -535,7 +620,7 @@ def fetch_github_stats(login: str, token: str) -> dict[str, Any]:
     count: int | None = None
     while True:
         page = graphql_request(
-            REPOS_QUERY, {"login": login, "after": after}, token
+            REPOS_QUERY, {"login": login, "after": after, "since": since}, token
         )["data"]["user"]["repositories"]
         count = page["totalCount"]
         for repo in page["nodes"]:
@@ -555,6 +640,9 @@ def fetch_github_stats(login: str, token: str) -> dict[str, Any]:
         after = cursor
     if count is not None and len(nodes) != count:
         raise RuntimeError(f"Incomplete repository list: {len(nodes)} of {count}")
+    for repo in nodes:
+        if not repo["isArchived"] and repo["name"].lower() != login.lower():
+            complete_week(repo, login, since, token)
     user["repositories"] = {"totalCount": count or len(nodes), "nodes": nodes}
     return raw
 
@@ -570,7 +658,10 @@ def select_featured_repos(
     seen: set[str] = {login.lower()}
     pillar_counts: dict[str, int] = {}
 
-    for p in pinned:
+    # Count distinct commits first, break ties by latest personal commit.
+    active = sorted((r for r in active_repos if r.get("_week_count")),
+                    key=lambda r: (r["_week_count"], r["_effective_ts"]), reverse=True)
+    for p in [*active, *pinned]:
         key = p["name"].lower()
         if key not in seen and len(chosen) < 6:
             rich = by_name.get(key, p)
@@ -672,10 +763,13 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
     branch_total = 0
     cal_last_date = raw_all_days[-1]["date"] if raw_all_days else "2026-01-01"
 
+    captured = parse_iso_utc(raw.get("captured_at", ""))
     for r in active_repos:
         b_total = int(((r.get("refs") or {}).get("totalCount")) or (1 if r.get("defaultBranchRef") else 0))
         branch_total += max(1, b_total)
         r_commits = extract_repo_commits(r, login, owner_tokens)
+        if captured:
+            r_commits = [c for c in r_commits if parse_iso_utc(c["committedDate"]) <= captured]
         r["_commits"] = r_commits
         for c in r_commits:
             all_commits_by_oid[c["oid"]] = c
@@ -699,7 +793,9 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
     )
 
     latest_commit_cst_date = all_branch_commits[0]["cst_date"] if all_branch_commits else cal_last_date
-    today_iso = max(cal_last_date, latest_commit_cst_date)
+    # Live runs must roll over at midnight even if GitHub's calendar lags.
+    today_iso = (captured.astimezone(CST).date().isoformat() if captured
+                 else max(cal_last_date, latest_commit_cst_date))
     ref_date = dt.date.fromisoformat(today_iso)
 
     commits_by_cst_day: dict[str, int] = {}
@@ -710,6 +806,8 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
     cutoff_7d = (ref_date - dt.timedelta(days=6)).isoformat()
     cutoff_14d = (ref_date - dt.timedelta(days=13)).isoformat()
     for r in active_repos:
+        r["_week_count"] = sum(cutoff_7d <= c["cst_date"] <= today_iso for c in r["_commits"])
+        r["_today_count"] = sum(c["cst_date"] == today_iso for c in r["_commits"])
         r["_recent_14d_commits"] = sum(
             1 for c in r["_commits"] if c["cst_date"] >= cutoff_14d
         )
@@ -812,6 +910,7 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
     commissions = [build_commission_item(r, i) for i, r in enumerate(chosen_featured)]
 
     assign_panels(commissions)
+    shortcuts = [r for r in chosen_featured if r.get("_week_count")][:3]
     side_repos = active_repos[:8]
     visual_commits = select_visual_commit_stream(all_branch_commits, limit=7, max_per_repo=2)
     detail_commits = all_branch_commits[:15]
@@ -845,6 +944,10 @@ def parse_stats(raw: dict[str, Any], login: str) -> dict[str, Any]:
         "total_stars": total_stars,
         "recent_weeks": recent_weeks,
         "today_iso": today_iso,
+        "today_count": commits_by_cst_day.get(today_iso, 0),
+        "today_repos": sum(r["_today_count"] > 0 for r in active_repos),
+        "week_count": sum(n for day, n in commits_by_cst_day.items() if cutoff_7d <= day <= today_iso),
+        "shortcuts": shortcuts,
         "languages": lang_breakdown,
         "lang_count": len(lang_sizes),
         "pillar_counts": pillar_counts,
@@ -907,8 +1010,8 @@ def box(x, y, w, h, color, stroke=0):
             f'stroke="{INK}" stroke-width="{stroke}"/>')
 
 
-def page(variant, w, h, title, layers, paper=PAPER):
-    width = {"desktop": w, "tablet": 1220, "mobile": 680}[variant]
+def page(variant, w, h, title, layers, paper=PAPER, *, fixed=False):
+    width = {"desktop": w, "tablet": 1220, "mobile": 680}[variant] if not fixed else w
     return "\n".join([
         f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
         f'width="{width}" height="{round(width*h/w, 2)}" viewBox="0 0 {w} {h}" '
@@ -948,7 +1051,7 @@ def chapter(variant, number, title, aside, tint):
 
 
 def build_commissions_header_svg(variant="desktop"):
-    return chapter(variant, "01", "项目连载", "点开一格，去看源码", LEMON)
+    return chapter(variant, "01", "项目连载", "近 7 天提交优先", LEMON)
 
 
 def build_signals_header_svg(stats, variant="desktop"):
@@ -1090,6 +1193,66 @@ def build_footer_svg(stats, variant="desktop"):
     ], LEMON)
 
 
+THEATER = ROOT / "scripts" / "theater.txt"
+
+
+def daily_story(day):
+    """Shuffle the script once, then run an uninterrupted 368-day cycle."""
+    groups = []
+    for line in THEATER.read_text(encoding="utf-8").splitlines():
+        if line.startswith("# "):
+            groups.append([])
+        elif line:
+            setup, punch = line.split("|")
+            groups[-1].append((setup, punch))
+    if len(groups) != 8 or any(len(group) != 46 for group in groups):
+        raise ValueError("Expected eight sets of 46 comics")
+    # Keep every eight-day block diverse; never reset the rotation on Jan 1.
+    slot = (dt.date.fromisoformat(day) - dt.date(2026, 12, 30)).days % 368
+    block, scene = divmod(slot, 8)
+    scene = (4, 2, 7, 1, 0, 3, 6, 5)[scene]
+    entries = sorted(groups[scene], key=lambda pair: hashlib.sha256(pair[0].encode()).digest())
+    setup, punch = entries[block]
+    return scene + 1, setup, punch
+
+
+def build_today_svg(stats, variant):
+    small = variant == "mobile"
+    w, h = (414, 120) if small else (824, 112)
+    split = 195 if small else 356
+    count = stats["today_count"]
+    today = stats["today_iso"]
+    latest = stats["recent_commits"][0]["cst_short"][-5:] if count else "—"
+    x = split + (w-split)/2
+    title = f'{today} · 今日公开提交 {count} 次'
+    size = (50 if small else 62) if count < 1000 else (37 if small else 48)
+    layers = [
+        box(0, 0, split, h, LEMON), box(0, 0, split, h, "url(#tone)"),
+        box(split-2, 0, 4, h, INK),
+        label(split/2, 28, "今日公开提交", 19 if small else 21, 900, anchor="middle"),
+        label(split/2, 89, f"{count} 次", size, 900, anchor="middle"),
+        label(x, 28, today[5:] + " · 北京时间", 16, anchor="middle"),
+        label(x, 62, f'今日 {stats["today_repos"]} 个项目', 18, anchor="middle") if small else
+        label(x, 63, f'今日 {stats["today_repos"]} 个项目   ·   最近提交 {latest}', 22, anchor="middle"),
+        label(x, 94, f'近 7 天提交 {stats["week_count"]} 次', 17, anchor="middle"),
+    ]
+    return page(variant, w, h, title, layers)
+
+
+def build_theater_svg(stats, variant):
+    day = stats["today_iso"]
+    _, setup, punch = daily_story(day)
+    w = 668 if variant == "desktop" else 414
+    return page(variant, w, 148, setup + punch, [
+        box(0, 0, w, 40, MINT), box(0, 0, w, 40, "url(#tone)"),
+        box(0, 39, w, 3, INK),
+        label(20, 28, "黑猫小剧场", 20, 900),
+        label(w-20, 28, day[5:].replace("-", " / ") + "   每日一格", 16, anchor="end"),
+        label(w/2, 80, setup, 22, 600, anchor="middle"),
+        label(w/2, 121, punch, 25, 900, anchor="middle", color="#9c2441"),
+    ], fixed=True)
+
+
 def asset_url(login: str, filename: str) -> str:
     digest = hashlib.sha256((ASSETS_DIR / filename).read_bytes()).hexdigest()[:8]
     return f"https://raw.githubusercontent.com/{login}/{login}/main/assets/starlight/{filename}?v={digest}"
@@ -1110,6 +1273,17 @@ def picture_tag(login: str, desktop_file: str, tablet_file: str, mobile_file: st
 
 
 def build_readme(stats: dict[str, Any], login: str) -> str:
+    today_pic = picture_tag(login, "today.svg", "today_t.svg", "today_m.svg",
+                            f'{stats["today_iso"]} 北京时间 · 今日公开提交 {stats["today_count"]} 次')
+    scene, setup, punch = daily_story(stats["today_iso"])
+    theater_pic = picture_tag(login, "theater.svg", "theater_t.svg", "theater_m.svg",
+                              "黑猫小剧场 · " + setup + punch)
+    gif = f"https://raw.githubusercontent.com/{login}/{login}/main/assets/theater/{scene}.gif"
+    links = "　·　".join(
+        f'<a href="{esc(r["url"])}"><b>{esc(r["name"])}</b>（{r["_week_count"]} 次）</a>'
+        for r in stats["shortcuts"]
+    )
+    shortcuts = f'<p align="center">近 7 天提交最多　{links}</p>' if links else ""
     hero_pic = picture_tag(login, "hero.svg", "hero_t.svg", "hero_m.svg", "CNDOIN — DeZhao 的海边创作日记")
     tel_pic = picture_tag(login, "telemetry.svg", "telemetry_t.svg", "telemetry_m.svg", "CNDOIN — 近 16 周贡献与常用语言", "  ")
     load_pic = picture_tag(login, "loadout.svg", "loadout_t.svg", "loadout_m.svg", "CNDOIN — 公开项目方向与活动统计", "  ")
@@ -1160,6 +1334,12 @@ def build_readme(stats: dict[str, Any], login: str) -> str:
 </p>
 
 <p align="center">
+{today_pic}
+</p>
+
+{shortcuts}
+
+<p align="center">
 {comm_hdr_pic}
 </p>
 
@@ -1204,11 +1384,16 @@ def build_readme(stats: dict[str, Any], login: str) -> str:
 
 <br />
 
-<sub>按北京时间显示。每 10 分钟计划检查一次，有变化才提交。公开动态取自本人未归档的非 Fork 仓库（不含本页），每个仓库读取默认分支最近 6 条提交和最多 10 个近期分支各 8 条提交，按 SHA 去重。每日活动量取 GitHub 贡献日历与当日采集到的本人公开提交数中较大的一项。<a href="https://github.com/{login}/{login}/actions/workflows/update-profile.yml">查看更新记录</a></sub>
+<sub>北京时间零点换日，每 5 分钟计划检查一次。今日和近 7 天按提交时间统计本人在公开、未归档、非 Fork 项目各分支上的提交，排除本主页和机器人，按 SHA 去重，含可识别的未绑定作者。近 7 天包括今天，项目按次数降序，同数时最近提交优先。16 周活动量另取贡献日历和采集到的每日提交数中的较大值。<a href="https://github.com/{login}/{login}/actions/workflows/update-profile.yml">查看更新记录</a></sub>
 
 </details>
 
 <br />
+
+<p align="center">
+<img src="{gif}" width="148" height="148" alt="黑猫的两格反转动画" />
+{theater_pic}
+</p>
 
 <p align="center">
 {footer_pic}
@@ -1229,6 +1414,8 @@ def render_all_svg_assets(stats: dict[str, Any], hero_b64: str) -> dict[str, str
     """Generate the complete 3-breakpoint (Desktop / Tablet / Mobile) SVG suite."""
     outputs: dict[str, str] = {}
     for suffix, variant in (("", "desktop"), ("_t", "tablet"), ("_m", "mobile")):
+        outputs[f"today{suffix}.svg"] = build_today_svg(stats, variant)
+        outputs[f"theater{suffix}.svg"] = build_theater_svg(stats, variant)
         outputs[f"hero{suffix}.svg"] = build_hero_svg(stats, hero_b64, variant)
         outputs[f"telemetry{suffix}.svg"] = build_telemetry_svg(stats, variant)
         outputs[f"loadout{suffix}.svg"] = build_loadout_svg(stats, variant)

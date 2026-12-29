@@ -1023,8 +1023,9 @@ def build_telemetry_svg(stats, variant="desktop"):
         layers.append(box(w-140+20*i, 204, 16, 14, shade))
     layers += [label(w-36, 217, "多", 14), box(16, 233, w-32, 2, INK)]
     for i, (name, percent, _) in enumerate(stats["languages"][:6]):
-        x, y = 17+i%3*((w-30)//3), 259+(i//3)*26
-        layers.append(label(x, y, f"{name} {percent:g}%", 14, width=(w-35)/3))
+        x, y = 17 + i % 2 * (w // 2), 253 + (i // 2) * 20
+        layers.append(label(x, y, name, 14, width=w//2-92))
+        layers.append(label(x+w//2-36, y, f"{percent:g}%", 14, anchor="end"))
     return page(variant, w, 303, "近期贡献与代码语言", layers)
 
 

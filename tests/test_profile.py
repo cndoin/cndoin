@@ -236,6 +236,15 @@ class ProfileTests(unittest.TestCase):
             if name.startswith(("hero", "comm_")):
                 self.assertEqual(a[name], b[name])
 
+    def test_language_percentages_have_dedicated_space(self):
+        stats = g.parse_stats(fixture(), "cndoin")
+        stats["languages"] = [("TypeScript", 28.4, ""), ("JavaScript", 16.7, "")]
+        for variant in ("desktop", "tablet", "mobile"):
+            root = ET.fromstring(g.build_telemetry_svg(stats, variant))
+            texts = [el.text for el in root.findall("{*}text")]
+            for value in ("TypeScript", "JavaScript", "28.4%", "16.7%"):
+                self.assertIn(value, texts)
+
     def test_paginate_all_public_repositories(self):
         raw = fixture()
         nodes = raw["data"]["user"].pop("repositories")["nodes"][:2]

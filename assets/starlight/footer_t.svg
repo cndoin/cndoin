@@ -1,51 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="202" viewBox="0 0 760 126" role="img" aria-label="Cndoin Starlight Footer">
-  <title>CNDOIN // ASTRAL HORIZON FOOTER</title>
-  <defs>
-    <clipPath id="ftClip"><rect width="760" height="126" rx="18"/></clipPath>
-    
-    <linearGradient id="ftBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0C1428"/>
-      <stop offset="52%" stop-color="#080D1B"/>
-      <stop offset="100%" stop-color="#0D0B1E"/>
-    </linearGradient>
-    <radialGradient id="ftOrbA" cx="0.12" cy="0.08" r="0.68">
-      <stop offset="0%" stop-color="#39C5BB" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#39C5BB" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="ftOrbB" cx="0.90" cy="0.92" r="0.65">
-      <stop offset="0%" stop-color="#FF8EC4" stop-opacity="0.13"/>
-      <stop offset="100%" stop-color="#FF8EC4" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="ftFoil" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#39C5BB"/>
-      <stop offset="50%" stop-color="#C4B5FD"/>
-      <stop offset="100%" stop-color="#FF8EC4"/>
-    </linearGradient>
-    <linearGradient id="ftRim" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#39C5BB" stop-opacity="0.62"/>
-      <stop offset="36%" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="68%" stop-color="#C4B5FD" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#FF8EC4" stop-opacity="0.54"/>
-    </linearGradient>
-    <linearGradient id="ftGlint" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="28%" stop-color="#FFFFFF" stop-opacity="0.38"/>
-      <stop offset="72%" stop-color="#E0F2FE" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-
-  <g clip-path="url(#ftClip)">
-    <rect width="760" height="126" fill="url(#ftBg)"/>
-    <rect width="760" height="126" fill="url(#ftOrbA)"/>
-    <rect width="760" height="126" fill="url(#ftOrbB)"/>
-    <path d="M0,108 C190,82 418,130 760,100 L760,126 L0,126 Z" fill="#39C5BB" fill-opacity="0.08"/><path d="M0,116 C266,92 547,124 760,108 L760,126 L0,126 Z" fill="#FF8EC4" fill-opacity="0.07"/>
-    <path d="M550,42 L220,62 L606,82" fill="none" stroke="#67E8F9" stroke-opacity="0.06" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M 550.0,39.2 Q 550.8,41.2 552.8,42.0 Q 550.8,42.8 550.0,44.8 Q 549.2,42.8 547.2,42.0 Q 549.2,41.2 550.0,39.2 Z" fill="#C4B5FD" opacity="0.65"><animate attributeName="opacity" values="0.65;0.16;0.65" dur="4.0s" repeatCount="indefinite"/></path><path d="M 27.0,95.3 Q 28.0,98.0 30.7,99.0 Q 28.0,100.0 27.0,102.7 Q 26.0,100.0 23.3,99.0 Q 26.0,98.0 27.0,95.3 Z" fill="#FF9ED2" opacity="0.65"><animate attributeName="opacity" values="0.65;0.16;0.65" dur="4.8s" repeatCount="indefinite"/></path><path d="M 220.0,59.2 Q 220.8,61.2 222.8,62.0 Q 220.8,62.8 220.0,64.8 Q 219.2,62.8 217.2,62.0 Q 219.2,61.2 220.0,59.2 Z" fill="#FDE68A" opacity="0.65"><animate attributeName="opacity" values="0.65;0.16;0.65" dur="5.7s" repeatCount="indefinite"/></path><circle cx="413" cy="25" r="0.75" fill="#E0F2FE" opacity="0.30"/><circle cx="606" cy="82" r="0.99" fill="#67E8F9" opacity="0.21"/><circle cx="83" cy="45" r="1.23" fill="#C4B5FD" opacity="0.12"/><circle cx="276" cy="102" r="1.47" fill="#FF9ED2" opacity="0.26"/><circle cx="469" cy="65" r="0.75" fill="#FDE68A" opacity="0.16"/><circle cx="662" cy="28" r="0.99" fill="#E0F2FE" opacity="0.30"/><circle cx="139" cy="85" r="1.23" fill="#67E8F9" opacity="0.21"/><circle cx="332" cy="48" r="1.47" fill="#C4B5FD" opacity="0.12"/><circle cx="525" cy="105" r="0.75" fill="#FF9ED2" opacity="0.26"/><circle cx="718" cy="68" r="0.99" fill="#FDE68A" opacity="0.16"/><circle cx="195" cy="31" r="1.23" fill="#E0F2FE" opacity="0.30"/>
-    <rect x="28.0" y="75" width="5.8" height="11" rx="2.9" fill="#39C5BB" opacity="0.92"><animate attributeName="height" values="11;29;38;11" dur="1.25s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="y" values="75;57;48;75" dur="1.25s" begin="-0.00s" repeatCount="indefinite"/></rect><rect x="38.5" y="64" width="5.8" height="22" rx="2.9" fill="#67E8F9" opacity="0.92"><animate attributeName="height" values="22;32;23;22" dur="1.49s" begin="-0.19s" repeatCount="indefinite"/><animate attributeName="y" values="64;54;63;64" dur="1.49s" begin="-0.19s" repeatCount="indefinite"/></rect><rect x="49.0" y="55" width="5.8" height="31" rx="2.9" fill="#C4B5FD" opacity="0.92"><animate attributeName="height" values="31;23;34;31" dur="1.73s" begin="-0.38s" repeatCount="indefinite"/><animate attributeName="y" values="55;63;52;55" dur="1.73s" begin="-0.38s" repeatCount="indefinite"/></rect><rect x="59.5" y="68" width="5.8" height="18" rx="2.9" fill="#FF8EC4" opacity="0.92"><animate attributeName="height" values="18;43;40;18" dur="1.97s" begin="-0.57s" repeatCount="indefinite"/><animate attributeName="y" values="68;43;46;68" dur="1.97s" begin="-0.57s" repeatCount="indefinite"/></rect><rect x="70.0" y="47" width="5.8" height="39" rx="2.9" fill="#FDE68A" opacity="0.92"><animate attributeName="height" values="39;38;36;39" dur="1.25s" begin="-0.76s" repeatCount="indefinite"/><animate attributeName="y" values="47;48;50;47" dur="1.25s" begin="-0.76s" repeatCount="indefinite"/></rect><rect x="80.5" y="58" width="5.8" height="28" rx="2.9" fill="#39C5BB" opacity="0.92"><animate attributeName="height" values="28;34;16;28" dur="1.49s" begin="-0.95s" repeatCount="indefinite"/><animate attributeName="y" values="58;52;70;58" dur="1.49s" begin="-0.95s" repeatCount="indefinite"/></rect><rect x="91.0" y="44" width="5.8" height="42" rx="2.9" fill="#67E8F9" opacity="0.92"><animate attributeName="height" values="42;27;19;42" dur="1.73s" begin="-1.14s" repeatCount="indefinite"/><animate attributeName="y" values="44;59;67;44" dur="1.73s" begin="-1.14s" repeatCount="indefinite"/></rect><rect x="101.5" y="62" width="5.8" height="24" rx="2.9" fill="#C4B5FD" opacity="0.92"><animate attributeName="height" values="24;8;32;24" dur="1.97s" begin="-1.33s" repeatCount="indefinite"/><animate attributeName="y" values="62;78;54;62" dur="1.97s" begin="-1.33s" repeatCount="indefinite"/></rect><rect x="112.0" y="51" width="5.8" height="35" rx="2.9" fill="#FF8EC4" opacity="0.92"><animate attributeName="height" values="35;12;17;35" dur="1.25s" begin="-0.12s" repeatCount="indefinite"/><animate attributeName="y" values="51;74;69;51" dur="1.25s" begin="-0.12s" repeatCount="indefinite"/></rect><rect x="122.5" y="69" width="5.8" height="17" rx="2.9" fill="#FDE68A" opacity="0.92"><animate attributeName="height" values="17;30;30;17" dur="1.49s" begin="-0.31s" repeatCount="indefinite"/><animate attributeName="y" values="69;56;56;69" dur="1.49s" begin="-0.31s" repeatCount="indefinite"/></rect><rect x="133.0" y="55" width="5.8" height="31" rx="2.9" fill="#39C5BB" opacity="0.92"><animate attributeName="height" values="31;23;34;31" dur="1.73s" begin="-0.50s" repeatCount="indefinite"/><animate attributeName="y" values="55;63;52;55" dur="1.73s" begin="-0.50s" repeatCount="indefinite"/></rect><rect x="143.5" y="60" width="5.8" height="26" rx="2.9" fill="#67E8F9" opacity="0.92"><animate attributeName="height" values="26;21;41;26" dur="1.97s" begin="-0.69s" repeatCount="indefinite"/><animate attributeName="y" values="60;65;45;60" dur="1.97s" begin="-0.69s" repeatCount="indefinite"/></rect><rect x="154.0" y="71" width="5.8" height="15" rx="2.9" fill="#C4B5FD" opacity="0.92"><animate attributeName="height" values="15;17;21;15" dur="1.25s" begin="-0.88s" repeatCount="indefinite"/><animate attributeName="y" values="71;69;65;71" dur="1.25s" begin="-0.88s" repeatCount="indefinite"/></rect>
-    <line x1="26" y1="90" x2="162" y2="90" stroke="#243758" stroke-width="1.4"/><text x="398" y="38" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#C4B5FD" letter-spacing="3" opacity="0.85">── ✧ ASTRAL HORIZON ✧ ──</text><text x="398" y="62" text-anchor="middle" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC" letter-spacing="0.5">「壁の向こうへ、星海の果てへ、蒼月草の咲く場所へ。」</text><text x="398" y="83" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#67E8F9" letter-spacing="1">NEW ERIDU ✦ RHODES ISLAND ✦ ASTRAL EXPRESS ✦ FRIEREN</text><text x="398" y="101" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" fill="#7C8EA6">3-Breakpoint Adaptive SVG · Multi-branch real-time sync (UTC+8)</text><g transform="translate(572, 29)"><rect width="166" height="64" rx="12" fill="#0E182D" fill-opacity="0.92" stroke="#39C5BB" stroke-opacity="0.45"/><circle cx="15" cy="22" r="3.8" fill="#39C5BB"><animate attributeName="opacity" values="1;0.24;1" dur="2.1s" repeatCount="indefinite"/></circle><text x="26" y="25.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="800" fill="#67E8F9" letter-spacing="0.7">LATEST SIGNAL</text><text x="14" y="47.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" font-weight="800" fill="#F1F5F9">2026-12-30 01:45 CST</text></g>
-    <rect x="0" y="123" width="760" height="3" fill="url(#ftFoil)"/>
-    <g fill="none" stroke-width="1.2" stroke-linecap="round"><path d="M11,22 V11 H22" stroke="#39C5BB" stroke-opacity="0.34"/><path d="M738,11 H749 V22" stroke="#FF8EC4" stroke-opacity="0.34"/><path d="M11,104 V115 H22" stroke="#FF8EC4" stroke-opacity="0.34"/><path d="M738,115 H749 V104" stroke="#39C5BB" stroke-opacity="0.34"/></g><path d="M 14.5,12.2 Q 15.1,13.9 16.8,14.5 Q 15.1,15.1 14.5,16.8 Q 13.9,15.1 12.2,14.5 Q 13.9,13.9 14.5,12.2 Z" fill="#39C5BB" opacity="0.37"/><path d="M 745.5,109.2 Q 746.1,110.9 747.8,111.5 Q 746.1,112.1 745.5,113.8 Q 744.9,112.1 743.2,111.5 Q 744.9,110.9 745.5,109.2 Z" fill="#FF8EC4" opacity="0.37"/>
-  </g>
-  <line x1="28" y1="0.8" x2="732" y2="0.8" stroke="url(#ftGlint)" stroke-width="1.4"/>
-  <rect x="0.75" y="0.75" width="758.5" height="124.5" rx="18" fill="none" stroke="url(#ftRim)" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1220" height="124.37" viewBox="0 0 824 84" font-family="Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" role="img">
+<title>未完待续</title>
+<defs><pattern id="tone" patternUnits="userSpaceOnUse" width="8" height="8"><circle cx="2" cy="2" r="1.45" fill="#261829" opacity=".22"/><circle cx="6" cy="6" r="1.45" fill="#261829" opacity=".22"/></pattern></defs>
+<rect x="0" y="0" width="824" height="84" fill="#ffda37" stroke="#261829" stroke-width="0"/>
+<rect x="0" y="0" width="824" height="84" fill="url(#tone)" stroke="#261829" stroke-width="0"/>
+<g transform="translate(289.0 55)"><path d="M-48 30L-43 -37L-21 -19Q0 -23 21 -19L43 -37L48 30Z" fill="#261829"/><circle cx="-19" r="9" fill="#ffda37"/><circle cx="19" r="9" fill="#ffda37"/><path d="M-17 -6v12M21 -6v12" stroke="#261829" stroke-width="4"/><path d="M-3 11l3 3 3-3" stroke="white" fill="none" stroke-width="2"/></g>
+<path d="M357.0 11H567.0q24 0 24 24v14q0 24 -24 24H357.0q-23 0 -23 -23l-20 -13 21 2Q335.0 11 357.0 11Z" fill="#fff9e9" stroke="#261829" stroke-width="3"/>
+<text x="463.0" y="51" font-size="23" fill="#261829" font-weight="900" text-anchor="middle">未完待续，下回见！</text>
+<rect x="2" y="2" width="820" height="80" fill="none" stroke="#261829" stroke-width="4"/>
 </svg>

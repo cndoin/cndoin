@@ -169,9 +169,7 @@ class ProfileTests(unittest.TestCase):
         for fname, svg in all_svgs.items():
             root = ET.fromstring(svg)
             self.assertIn("viewBox", root.attrib, msg=fname)
-            if fname in ("theater_t.svg", "theater_m.svg"):
-                self.assertEqual(root.attrib["width"], "414", msg=fname)
-            elif fname.endswith("_t.svg"):
+            if fname.endswith("_t.svg"):
                 self.assertEqual(root.attrib["width"], "1220", msg=fname)
             elif fname.endswith("_m.svg"):
                 self.assertEqual(root.attrib["width"], "680", msg=fname)
@@ -279,11 +277,33 @@ class ProfileTests(unittest.TestCase):
         first = date(2027, 12, 1)
         stories = [g.daily_story((first+timedelta(days=i)).isoformat()) for i in range(369)]
         self.assertEqual(stories[0], stories[-1])
-        self.assertEqual(len({(a,b) for _,a,b in stories}), 368)
-        for i, (scene, setup, punch) in enumerate(stories[:-1]):
-            self.assertNotEqual(scene, stories[i+1][0])
-            self.assertLessEqual(max(len(setup), len(punch)), 14)
-            self.assertTrue((g.ROOT / "assets" / "theater" / f"{scene}.gif").is_file())
+        cycle = stories[:-1]
+        self.assertEqual(len({s["sha256"] for s in cycle}), 368)
+        self.assertEqual(len({s["series"] for s in cycle}), 71)
+        self.assertEqual(len({(s["setup"], s["punch"]) for s in cycle}), 368)
+        for i, story in enumerate(cycle):
+            self.assertNotIn(story["series"], [cycle[i-j]["series"] for j in range(1, 15)])
+            self.assertLessEqual(max(len(story["setup"]), len(story["punch"])), 14)
+            _, w, h = g.scene_image(story)
+            self.assertGreater(min(w, h), 0)
+
+    def test_daily_still_is_embedded_and_credited(self):
+        stats = g.parse_stats(fixture(), "cndoin")
+        for variant in ("desktop", "tablet", "mobile"):
+            svg = g.build_theater_svg(stats, variant)
+            self.assertIn("孤独摇滚", svg)
+            self.assertIn("data:image/jpeg;base64,", svg)
+            self.assertNotIn("<animate", svg)
+            self.assertNotIn("bilibili.com", svg)
+            self.assertEqual(svg, g.build_theater_svg(stats, variant))
+        with patch.object(g, "asset_url", side_effect=lambda login, name: name):
+            first = g.build_readme(stats, "cndoin")
+            self.assertNotIn(".gif", first)
+            self.assertNotIn("黑猫小剧场", first)
+            self.assertIn(g.daily_story("2026-12-30")["source"], first)
+            stats["today_iso"] = "2026-12-31"
+            self.assertIn("间谍过家家", g.build_readme(stats, "cndoin"))
+            self.assertNotIn("孤独摇滚", g.build_theater_svg(stats, "desktop"))
 
     def test_language_percentages_have_dedicated_space(self):
         stats = g.parse_stats(fixture(), "cndoin")

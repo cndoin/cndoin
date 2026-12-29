@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import argparse
 import base64
+import csv
 import datetime as dt
+import functools
 import hashlib
 import html
 import json
@@ -15,6 +17,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
 
@@ -1010,8 +1013,8 @@ def box(x, y, w, h, color, stroke=0):
             f'stroke="{INK}" stroke-width="{stroke}"/>')
 
 
-def page(variant, w, h, title, layers, paper=PAPER, *, fixed=False):
-    width = {"desktop": w, "tablet": 1220, "mobile": 680}[variant] if not fixed else w
+def page(variant, w, h, title, layers, paper=PAPER):
+    width = {"desktop": w, "tablet": 1220, "mobile": 680}[variant]
     return "\n".join([
         f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
         f'width="{width}" height="{round(width*h/w, 2)}" viewBox="0 0 {w} {h}" '
@@ -1193,27 +1196,42 @@ def build_footer_svg(stats, variant="desktop"):
     ], LEMON)
 
 
-THEATER = ROOT / "scripts" / "theater.txt"
+THEATER = ROOT / "assets" / "theater"
+PREMIERE = dt.date(2026, 12, 30)
+
+
+@functools.lru_cache(maxsize=1)
+def scene_catalog():
+    with (THEATER / "scenes.tsv").open(encoding="utf-8", newline="") as stream:
+        rows = tuple(csv.DictReader(stream, delimiter="\t"))
+    for n, row in enumerate(rows, 1):
+        if row["number"] != f"{n:03d}" or not row["source"].startswith("https://"):
+            raise ValueError(f"Invalid scene {n}")
+    if len(rows) != 368 or len({r["sha256"] for r in rows}) != len(rows):
+        raise ValueError("Expected 368 distinct stills")
+    return rows
 
 
 def daily_story(day):
-    """Shuffle the script once, then run an uninterrupted 368-day cycle."""
-    groups = []
-    for line in THEATER.read_text(encoding="utf-8").splitlines():
-        if line.startswith("# "):
-            groups.append([])
-        elif line:
-            setup, punch = line.split("|")
-            groups[-1].append((setup, punch))
-    if len(groups) != 8 or any(len(group) != 46 for group in groups):
-        raise ValueError("Expected eight sets of 46 comics")
-    # Keep every eight-day block diverse; never reset the rotation on Jan 1.
-    slot = (dt.date.fromisoformat(day) - dt.date(2026, 12, 30)).days % 368
-    block, scene = divmod(slot, 8)
-    scene = (4, 2, 7, 1, 0, 3, 6, 5)[scene]
-    entries = sorted(groups[scene], key=lambda pair: hashlib.sha256(pair[0].encode()).digest())
-    setup, punch = entries[block]
-    return scene + 1, setup, punch
+    """Use the same local date as the commit counter, including across leap years."""
+    catalog = scene_catalog()
+    offset = (dt.date.fromisoformat(day) - PREMIERE).days
+    return catalog[offset % len(catalog)]
+
+
+def scene_image(story):
+    # Only embed the local JPEG payload, never external markup, scripts or URLs.
+    path = THEATER / "stills" / (story["number"] + ".svg")
+    image = ET.parse(path).find("{http://www.w3.org/2000/svg}image")
+    prefix = "data:image/jpeg;base64,"
+    href = image.attrib["{http://www.w3.org/1999/xlink}href"]
+    if not href.startswith(prefix):
+        raise ValueError(f"Expected an embedded still in {path}")
+    encoded = href[len(prefix):]
+    raw = base64.b64decode(encoded, validate=True)
+    if not raw.startswith(b"\xff\xd8\xff") or hashlib.sha256(raw).hexdigest() != story["sha256"]:
+        raise ValueError(f"Invalid JPEG or digest in {path}")
+    return encoded, int(image.attrib["width"]), int(image.attrib["height"])
 
 
 def build_today_svg(stats, variant):
@@ -1241,16 +1259,38 @@ def build_today_svg(stats, variant):
 
 def build_theater_svg(stats, variant):
     day = stats["today_iso"]
-    _, setup, punch = daily_story(day)
-    w = 668 if variant == "desktop" else 414
-    return page(variant, w, 148, setup + punch, [
-        box(0, 0, w, 40, MINT), box(0, 0, w, 40, "url(#tone)"),
-        box(0, 39, w, 3, INK),
-        label(20, 28, "黑猫小剧场", 20, 900),
-        label(w-20, 28, day[5:].replace("-", " / ") + "   每日一格", 16, anchor="end"),
-        label(w/2, 80, setup, 22, 600, anchor="middle"),
-        label(w/2, 121, punch, 25, 900, anchor="middle", color="#9c2441"),
-    ], fixed=True)
+    story = daily_story(day)
+    data, iw, ih = scene_image(story)
+    small = variant == "mobile"
+    w, h = (414, 444) if small else (824, 254)
+    panel = w if small else 316
+    top, bottom = (51, 292) if small else (0, h)
+    scale = min((panel-36)/iw, (bottom-top-28)/ih)
+    pw, ph = round(iw*scale), round(ih*scale)
+    x, y = (panel-pw)//2, top+(bottom-top-ph)//2
+    left = 0 if small else panel
+    center = (w+left)//2
+    tint = [MINT, PINK, SKY, LEMON][(int(story["number"])-1) % 4]
+    text_y = 324 if small else 98
+    title = f'第 {story["number"]} 话 · {story["series"]}'
+    layers = [
+        box(0, top, panel, bottom-top, tint),
+        box(0, top, panel, bottom-top, "url(#tone)"),
+        box(x+2, y+3, pw+5, ph+5, INK),
+        box(x-3, y-3, pw+6, ph+6, INK),
+        f'<image x="{x}" y="{y}" width="{pw}" height="{ph}" '
+        f'preserveAspectRatio="xMidYMid meet" xlink:href="data:image/jpeg;base64,{data}"/>',
+        box(left, 0, w-left, 51, LEMON),
+        box(left, 48, w-left, 4, INK),
+        box(left, 0, 168, 50, INK),
+        label(left+84, 34, "每日名场面", 23, 900, anchor="middle", color=PAPER),
+        label(w-18, 33, f'{day[5:].replace("-", " / ")}   第 {story["number"]} 话', 18, anchor="end"),
+        label(center, text_y, story["series"], 20 if small else 23, 900, anchor="middle", color="#8b2044"),
+        label(center, text_y+(38 if small else 54), story["setup"], 21 if small else 25, 600, anchor="middle"),
+        label(center, text_y+(86 if small else 111), story["punch"], 24 if small else 30, 900, anchor="middle"),
+    ]
+    layers.append(box(0, bottom-2, w, 4, INK) if small else box(panel-2, 0, 4, h, INK))
+    return page(variant, w, h, title + " · " + story["setup"] + " / " + story["punch"], layers)
 
 
 def asset_url(login: str, filename: str) -> str:
@@ -1275,10 +1315,10 @@ def picture_tag(login: str, desktop_file: str, tablet_file: str, mobile_file: st
 def build_readme(stats: dict[str, Any], login: str) -> str:
     today_pic = picture_tag(login, "today.svg", "today_t.svg", "today_m.svg",
                             f'{stats["today_iso"]} 北京时间 · 今日公开提交 {stats["today_count"]} 次')
-    scene, setup, punch = daily_story(stats["today_iso"])
+    story = daily_story(stats["today_iso"])
     theater_pic = picture_tag(login, "theater.svg", "theater_t.svg", "theater_m.svg",
-                              "黑猫小剧场 · " + setup + punch)
-    gif = f"https://raw.githubusercontent.com/{login}/{login}/main/assets/theater/{scene}.gif"
+                              f'每日名场面 · {story["series"]} · 原创吐槽：{story["setup"]} / {story["punch"]}')
+    index = f"https://github.com/{login}/{login}/tree/main/assets/theater"
     links = "　·　".join(
         f'<a href="{esc(r["url"])}"><b>{esc(r["name"])}</b>（{r["_week_count"]} 次）</a>'
         for r in stats["shortcuts"]
@@ -1391,8 +1431,9 @@ def build_readme(stats: dict[str, Any], login: str) -> str:
 <br />
 
 <p align="center">
-<img src="{gif}" width="148" height="148" alt="黑猫的两格反转动画" />
 {theater_pic}
+<br />
+<sub>配文为原创吐槽，画面归原权利人所有。　<a href="{esc(story['source'])}">本期图源</a>　·　<a href="{index}">查看 368 期目录</a></sub>
 </p>
 
 <p align="center">

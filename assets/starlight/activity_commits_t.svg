@@ -8,12 +8,12 @@
 <text x="19" y="31" font-size="20" fill="#261829" font-weight="900" text-anchor="start">提交摘录</text>
 <text x="583" y="30" font-size="15" fill="#261829" font-weight="700" text-anchor="end">北京时间</text>
 <text x="17" y="75" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="584" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 19:26</text>
-<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify the d=143 factorial through 72H and sharpen canonical radica…</text>
+<text x="584" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-31 01:02</text>
+<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify the 144H factorial and prove a largest-prime gap at d=143</text>
 <rect x="16" y="108" width="568" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
 <text x="17" y="137" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="584" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 16:30</text>
-<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Exclude Y = a³ b⁷ and canonical order 433 at d=143</text>
+<text x="584" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 22:26</text>
+<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify the 108H factorial at d=143 and separate the square and cub…</text>
 <rect x="16" y="170" width="568" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
 <text x="17" y="199" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
 <text x="584" y="199" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:36</text>

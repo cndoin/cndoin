@@ -6,7 +6,7 @@
 <rect x="0" y="0" width="42" height="46" fill="url(#tone)" stroke="#261829" stroke-width="0"/>
 <rect x="0" y="44" width="548" height="3" fill="#261829" stroke="#261829" stroke-width="0"/>
 <text x="19" y="31" font-size="20" fill="#261829" font-weight="900" text-anchor="start">这 16 周</text>
-<text x="531" y="30" font-size="15" fill="#261829" font-weight="700" text-anchor="end">活跃 50 天</text>
+<text x="531" y="30" font-size="15" fill="#261829" font-weight="700" text-anchor="end">活跃 51 天</text>
 <text x="15" y="94" font-size="13" fill="#261829" font-weight="700" text-anchor="start">一</text>
 <text x="15" y="132" font-size="13" fill="#261829" font-weight="700" text-anchor="start">三</text>
 <text x="15" y="170" font-size="13" fill="#261829" font-weight="700" text-anchor="start">五</text>
@@ -120,7 +120,8 @@
 <g><title>2026-12-29 · 39</title><rect x="500.4" y="98" width="26.6" height="15" fill="#26bfae" stroke="#261829" stroke-width="0"/></g>
 <g><title>2026-12-30 · 142</title><rect x="500.4" y="117" width="26.6" height="15" fill="#261829" stroke="#261829" stroke-width="0"/></g>
 <g><title>2026-12-31 · 26</title><rect x="500.4" y="136" width="26.6" height="15" fill="#26bfae" stroke="#261829" stroke-width="0"/></g>
-<text x="17" y="218" font-size="18" fill="#261829" font-weight="700" text-anchor="start">1,490 次活动</text>
+<g><title>2027-01-01 · 1</title><rect x="500.4" y="155" width="26.6" height="15" fill="#a7ebde" stroke="#261829" stroke-width="0"/></g>
+<text x="17" y="218" font-size="18" fill="#261829" font-weight="700" text-anchor="start">1,491 次活动</text>
 <text x="385" y="217" font-size="14" fill="#261829" font-weight="700" text-anchor="start">少</text>
 <rect x="408" y="204" width="16" height="14" fill="#efe6d6" stroke="#261829" stroke-width="0"/>
 <rect x="428" y="204" width="16" height="14" fill="#a7ebde" stroke="#261829" stroke-width="0"/>

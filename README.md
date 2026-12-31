@@ -10,13 +10,13 @@
 
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today_m.svg?v=0b8add5c" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today_t.svg?v=993a0f7c" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today.svg?v=c0933dd7" alt="2026-12-31 北京时间 · 今日公开提交 26 次" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today_m.svg?v=5bdf968f" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today_t.svg?v=e8a9f405" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/today.svg?v=81a761da" alt="2027-01-01 北京时间 · 今日公开提交 1 次" />
 </picture>
 </p>
 
-<p align="center">近 7 天提交最多　<a href="https://github.com/cndoin/erdos-1108-certs"><b>erdos-1108-certs</b>（322 次）</a>　·　<a href="https://github.com/cndoin/CortexDB"><b>CortexDB</b>（37 次）</a>　·　<a href="https://github.com/cndoin/vacuity"><b>vacuity</b>（8 次）</a></p>
+<p align="center">近 7 天提交最多　<a href="https://github.com/cndoin/erdos-1108-certs"><b>erdos-1108-certs</b>（323 次）</a>　·　<a href="https://github.com/cndoin/CortexDB"><b>CortexDB</b>（37 次）</a>　·　<a href="https://github.com/cndoin/vacuity"><b>vacuity</b>（8 次）</a></p>
 
 <p align="center">
 <picture>
@@ -73,38 +73,38 @@
 
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_m.svg?v=c24793f4" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_t.svg?v=5d7c0d42" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header.svg?v=bcf534c9" alt="第二章 · 创作手记" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_m.svg?v=735eab08" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header_t.svg?v=c1e9cee9" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/signals_header.svg?v=41ccd51a" alt="第二章 · 创作手记" />
 </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_m.svg?v=25796e40" />
-    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_t.svg?v=a09b3000" />
-    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=e4a763c5" alt="CNDOIN — 近 16 周贡献与常用语言" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_m.svg?v=483c1a7e" />
+    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry_t.svg?v=42290a90" />
+    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/telemetry.svg?v=33e869a8" alt="CNDOIN — 近 16 周贡献与常用语言" />
   </picture>
   <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_m.svg?v=02ed93cc" />
-    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_t.svg?v=10f2db21" />
-    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=199a6bd7" alt="CNDOIN — 公开项目方向与活动统计" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_m.svg?v=02abaf92" />
+    <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout_t.svg?v=d5f312bc" />
+    <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/loadout.svg?v=e83ec59e" alt="CNDOIN — 公开项目方向与活动统计" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://github.com/cndoin?tab=repositories">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_m.svg?v=3ca333eb" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_t.svg?v=79ad9c7b" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=b76770e6" alt="最近活跃公开仓库" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_m.svg?v=69612162" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos_t.svg?v=c7cd4c4e" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_repos.svg?v=c0d2a53d" alt="最近活跃公开仓库" />
     </picture>
   </a>
   <a href="https://github.com/cndoin">
     <picture>
-      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_m.svg?v=46b364b7" />
-      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_t.svg?v=071768e5" />
-      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=a577be9a" alt="多分支提交摘录" />
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_m.svg?v=278934f6" />
+      <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits_t.svg?v=0cbabf01" />
+      <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/activity_commits.svg?v=ee530147" alt="多分支提交摘录" />
     </picture>
   </a>
 </p>
@@ -114,10 +114,11 @@
 
 <br />
 
-近一年约 1,193 次提交 · 单日最高 162 次活动 · 123 个公开分支
+近一年约 1,194 次提交 · 单日最高 162 次活动 · 123 个公开分支
 
 | 时间 (CST) | 仓库 · 分支 | SHA | 提交说明 |
 | :--- | :--- | :--- | :--- |
+| `01-01 02:49` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/min14-valuation-certificates` | [`89e81ef`](https://github.com/cndoin/erdos-1108-certs/commit/89e81efbf07bda958eff6e56304af081bc024d2e) | Verify 4096 cubic blocks for orders 3233 and 353 at d=143 |
 | `12-31 20:57` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/min14-valuation-certificates` | [`744699a`](https://github.com/cndoin/erdos-1108-certs/commit/744699a131bcc9f7a21e9ed82f363610af576e71) | Verify 2048 cubic blocks for orders 3233 and 353 at d=143 |
 | `12-31 17:54` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/min14-valuation-certificates` | [`7492cfd`](https://github.com/cndoin/erdos-1108-certs/commit/7492cfd1ef8f0d34dfee0959bb8a6f7194f9583b) | Verify 1024 cubic blocks for orders 3233 and 353 at d=143 |
 | `12-31 16:44` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/min14-valuation-certificates` | [`a8d16cd`](https://github.com/cndoin/erdos-1108-certs/commit/a8d16cd218d752106191191a141413f459780275) | Verify 128 cubic blocks above 135000 units for d=143 |
@@ -132,13 +133,12 @@
 | `12-31 12:38` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/min14-valuation-certificates` | [`5f19486`](https://github.com/cndoin/erdos-1108-certs/commit/5f19486408bf0cfaade96b0aeb490bc7708534ab) | Verify the first four CRT blocks of the square-class extension at d=143 |
 | `12-31 12:26` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/min14-valuation-certificates` | [`95e33ce`](https://github.com/cndoin/erdos-1108-certs/commit/95e33ceaa39bc3d7f48c099ca6850097415e426e) | Constrain the cube base of Y = a^3 b^5 and exclude orders 355 and 535… |
 | `12-31 11:59` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/min14-valuation-certificates` | [`016e399`](https://github.com/cndoin/erdos-1108-certs/commit/016e399d897aa27dd5def7541f5fdf9f71d32e96) | Exclude 23333, 2336 and 239 by completing the d=143 cubic sieve |
-| `12-31 10:30` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) · `research/min14-valuation-certificates` | [`8d89677`](https://github.com/cndoin/erdos-1108-certs/commit/8d8967700a37da0f7ee72ba7075c43d06a140393) | Verify the first 16384 modular blocks of the d=143 cubic test |
 
 <br />
 
 | 最近活跃 (CST) | 仓库 | 活跃分支 | 语言 | 项目简介 |
 | :--- | :--- | :--- | :--- | :--- |
-| `12-31 20:57` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) | `research/min14-valuation-certificates` | `Lean` | Erdős #1108 形式化证明与确定性计算搜索证书 |
+| `01-01 02:49` | [**erdos-1108-certs**](https://github.com/cndoin/erdos-1108-certs) | `research/min14-valuation-certificates` | `Lean` | Erdős #1108 形式化证明与确定性计算搜索证书 |
 | `12-30 04:36` | [**CortexDB**](https://github.com/cndoin/CortexDB) | `next/cortexdb-v2` | `TypeScript` | 确定性 MCP 记忆引擎 · 双时态因果图扩散与 0.74ms 求解器 |
 | `12-27 15:44` | [**routerdock**](https://github.com/cndoin/routerdock) | `fix/portal-network-state-20261227` | `C++` | OpenWrt 触控优先 ESP32 伴侣屏 · 实时指标与节点测速 |
 | `12-27 15:43` | [**vacuity**](https://github.com/cndoin/vacuity) | `fix/verify-baseline-gate-20261227` | `Python` | 空洞测试猎手 · AST 永真断言静态检测与作用域变异测试 |
@@ -157,12 +157,12 @@
 
 <p align="center">
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/theater_m.svg?v=1476c01d" />
-  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/theater_t.svg?v=ccf66f65" />
-  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/theater.svg?v=4f7a50ae" alt="每日名场面 · 间谍过家家 · 原创吐槽：老师说可以带小抄 / 我就带了会读心的阿尼亚" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/theater_m.svg?v=c5dc0df3" />
+  <source media="(max-width: 1220px)" srcset="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/theater_t.svg?v=bbdb38f8" />
+  <img src="https://raw.githubusercontent.com/cndoin/cndoin/main/assets/starlight/theater.svg?v=7e096a9e" alt="每日名场面 · JOJO的奇妙冒险 · 原创吐槽：对方开出了优厚条件 / 岸边露伴最喜欢这个环节" />
 </picture>
 <br />
-<sub>配文为原创吐槽，画面归原权利人所有。　<a href="https://www.ttshow.tw/article/91114">本期图源</a>　·　<a href="https://github.com/cndoin/cndoin/tree/main/assets/theater">查看 368 期目录</a></sub>
+<sub>配文为原创吐槽，画面归原权利人所有。　<a href="https://animanch.com/archives/21021806.html">本期图源</a>　·　<a href="https://github.com/cndoin/cndoin/tree/main/assets/theater">查看 368 期目录</a></sub>
 </p>
 
 <p align="center">

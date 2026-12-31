@@ -8,12 +8,12 @@
 <text x="19" y="31" font-size="20" fill="#261829" font-weight="900" text-anchor="start">提交摘录</text>
 <text x="391" y="30" font-size="15" fill="#261829" font-weight="700" text-anchor="end">北京时间</text>
 <text x="17" y="75" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="392" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-31 07:36</text>
-<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify 4096 modular blocks in the d=143 squ…</text>
+<text x="392" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-31 13:30</text>
+<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify 16 of 71 blocks for the d=143 square…</text>
 <rect x="16" y="108" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
 <text x="17" y="137" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="392" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-31 06:44</text>
-<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Save the verified first 2048 blocks of the d…</text>
+<text x="392" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-31 13:14</text>
+<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify 12 of 71 blocks for the d=143 square…</text>
 <rect x="16" y="170" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
 <text x="17" y="199" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
 <text x="392" y="199" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:36</text>

@@ -7,32 +7,32 @@
 <rect x="0" y="44" width="600" height="3" fill="#261829" stroke="#261829" stroke-width="0"/>
 <text x="19" y="31" font-size="20" fill="#261829" font-weight="900" text-anchor="start">提交摘录</text>
 <text x="583" y="30" font-size="15" fill="#261829" font-weight="700" text-anchor="end">北京时间</text>
-<text x="17" y="75" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="584" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-01 02:49</text>
-<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify 4096 cubic blocks for orders 3233 and 353 at d=143</text>
+<text x="17" y="75" font-size="18" fill="#261829" font-weight="700" text-anchor="start">dsh-custom-theme</text>
+<text x="584" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-02 00:14</text>
+<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">feat: v2.5.0 — adapt to DSH 0.4.0-rc.2 and refine liquid glass dragging</text>
 <rect x="16" y="108" width="568" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="137" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="584" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-31 20:57</text>
-<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify 2048 cubic blocks for orders 3233 and 353 at d=143</text>
+<text x="17" y="137" font-size="18" fill="#261829" font-weight="700" text-anchor="start">dsh-lean4</text>
+<text x="584" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-02 00:06</text>
+<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">docs: expand DSH 0.4 adaptation and troubleshooting in README</text>
 <rect x="16" y="170" width="568" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="199" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
-<text x="584" y="199" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:36</text>
-<text x="17" y="222" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Merge pull request #5 from cndoin/feature/inspector-studio-2.1</text>
+<text x="17" y="199" font-size="18" fill="#261829" font-weight="700" text-anchor="start">dsh-lean4</text>
+<text x="584" y="199" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-01 23:55</text>
+<text x="17" y="222" font-size="15" fill="#261829" font-weight="500" text-anchor="start">feat: adapt dsh-lean4 to DeepSeek Harness 0.4.0-rc.2</text>
 <rect x="16" y="232" width="568" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="261" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
-<text x="584" y="261" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:25</text>
-<text x="17" y="284" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Bound test file concurrency and report document subprocess error…</text>
+<text x="17" y="261" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
+<text x="584" y="261" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-01 23:45</text>
+<text x="17" y="284" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify 8192 cubic blocks for orders 3233 and 353 at d=143</text>
 <rect x="16" y="294" width="568" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="323" font-size="18" fill="#261829" font-weight="700" text-anchor="start">routerdock</text>
-<text x="584" y="323" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:44</text>
-<text x="17" y="346" font-size="15" fill="#261829" font-weight="500" text-anchor="start">fix: distinguish failed Wi-Fi scans from empty successful results</text>
+<text x="17" y="323" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
+<text x="584" y="323" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-01 17:46</text>
+<text x="17" y="346" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Verify 6144 cubic blocks for orders 3233 and 353 at d=143</text>
 <rect x="16" y="356" width="568" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="385" font-size="18" fill="#261829" font-weight="700" text-anchor="start">vacuity</text>
-<text x="584" y="385" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:43</text>
-<text x="17" y="408" font-size="15" fill="#261829" font-weight="500" text-anchor="start">fix: follow selected test target imports without mutating test su…</text>
+<text x="17" y="385" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
+<text x="584" y="385" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:36</text>
+<text x="17" y="408" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Merge pull request #5 from cndoin/feature/inspector-studio-2.1</text>
 <rect x="16" y="418" width="568" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="447" font-size="18" fill="#261829" font-weight="700" text-anchor="start">touchstone</text>
-<text x="584" y="447" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:41</text>
-<text x="17" y="470" font-size="15" fill="#261829" font-weight="500" text-anchor="start">fix(ledger): serialize atomic read-modify-write transactions</text>
+<text x="17" y="447" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
+<text x="584" y="447" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:25</text>
+<text x="17" y="470" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Bound test file concurrency and report document subprocess error…</text>
 <rect x="2" y="2" width="596" height="484" fill="none" stroke="#261829" stroke-width="4"/>
 </svg>

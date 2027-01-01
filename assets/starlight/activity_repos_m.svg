@@ -7,32 +7,32 @@
 <rect x="0" y="44" width="408" height="3" fill="#261829" stroke="#261829" stroke-width="0"/>
 <text x="19" y="31" font-size="20" fill="#261829" font-weight="900" text-anchor="start">最近在做</text>
 <text x="391" y="30" font-size="15" fill="#261829" font-weight="700" text-anchor="end">北京时间</text>
-<text x="17" y="75" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
-<text x="392" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-01 02:49</text>
-<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Erdős #1108 形式化证明与确定性计算搜索证书</text>
+<text x="17" y="75" font-size="18" fill="#261829" font-weight="700" text-anchor="start">dsh-custom-theme</text>
+<text x="392" y="75" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-02 00:14</text>
+<text x="17" y="98" font-size="15" fill="#261829" font-weight="500" text-anchor="start">DSH 全能视觉引擎 · WebGL 着色器、菲涅尔液…</text>
 <rect x="16" y="108" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="137" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
-<text x="392" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:36</text>
-<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">确定性 MCP 记忆引擎 · 双时态因果图扩散与 0.7…</text>
+<text x="17" y="137" font-size="18" fill="#261829" font-weight="700" text-anchor="start">dsh-lean4</text>
+<text x="392" y="137" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-02 00:06</text>
+<text x="17" y="160" font-size="15" fill="#261829" font-weight="500" text-anchor="start">DeepSeek Harness × Lean 4 常驻 LSP 与证…</text>
 <rect x="16" y="170" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="199" font-size="18" fill="#261829" font-weight="700" text-anchor="start">routerdock</text>
-<text x="392" y="199" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:44</text>
-<text x="17" y="222" font-size="15" fill="#261829" font-weight="500" text-anchor="start">OpenWrt 触控优先 ESP32 伴侣屏 · 实时指标…</text>
+<text x="17" y="199" font-size="18" fill="#261829" font-weight="700" text-anchor="start">erdos-1108-certs</text>
+<text x="392" y="199" font-size="15" fill="#714357" font-weight="700" text-anchor="end">01-01 23:45</text>
+<text x="17" y="222" font-size="15" fill="#261829" font-weight="500" text-anchor="start">Erdős #1108 形式化证明与确定性计算搜索证书</text>
 <rect x="16" y="232" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="261" font-size="18" fill="#261829" font-weight="700" text-anchor="start">vacuity</text>
-<text x="392" y="261" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:43</text>
-<text x="17" y="284" font-size="15" fill="#261829" font-weight="500" text-anchor="start">空洞测试猎手 · AST 永真断言静态检测与作用…</text>
+<text x="17" y="261" font-size="18" fill="#261829" font-weight="700" text-anchor="start">CortexDB</text>
+<text x="392" y="261" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-30 04:36</text>
+<text x="17" y="284" font-size="15" fill="#261829" font-weight="500" text-anchor="start">确定性 MCP 记忆引擎 · 双时态因果图扩散与 0.7…</text>
 <rect x="16" y="294" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="323" font-size="18" fill="#261829" font-weight="700" text-anchor="start">touchstone</text>
-<text x="392" y="323" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:41</text>
-<text x="17" y="346" font-size="15" fill="#261829" font-weight="500" text-anchor="start">反幻觉工程套件 · 可执行核查、证据账本与稳定…</text>
+<text x="17" y="323" font-size="18" fill="#261829" font-weight="700" text-anchor="start">routerdock</text>
+<text x="392" y="323" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:44</text>
+<text x="17" y="346" font-size="15" fill="#261829" font-weight="500" text-anchor="start">OpenWrt 触控优先 ESP32 伴侣屏 · 实时指标…</text>
 <rect x="16" y="356" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="385" font-size="18" fill="#261829" font-weight="700" text-anchor="start">seekfleet</text>
-<text x="392" y="385" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:36</text>
-<text x="17" y="408" font-size="15" fill="#261829" font-weight="500" text-anchor="start">跨平台多 Agent 编队控制面 · MCP 策略守卫与…</text>
+<text x="17" y="385" font-size="18" fill="#261829" font-weight="700" text-anchor="start">vacuity</text>
+<text x="392" y="385" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:43</text>
+<text x="17" y="408" font-size="15" fill="#261829" font-weight="500" text-anchor="start">空洞测试猎手 · AST 永真断言静态检测与作用…</text>
 <rect x="16" y="418" width="376" height="1" fill="#c5b8ac" stroke="#261829" stroke-width="0"/>
-<text x="17" y="447" font-size="18" fill="#261829" font-weight="700" text-anchor="start">cytoscape-agent-skill</text>
-<text x="392" y="447" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 14:51</text>
-<text x="17" y="470" font-size="15" fill="#261829" font-weight="500" text-anchor="start">通过 CyREST / Commands API / MCP 驱动 Cy…</text>
+<text x="17" y="447" font-size="18" fill="#261829" font-weight="700" text-anchor="start">touchstone</text>
+<text x="392" y="447" font-size="15" fill="#714357" font-weight="700" text-anchor="end">12-27 15:41</text>
+<text x="17" y="470" font-size="15" fill="#261829" font-weight="500" text-anchor="start">反幻觉工程套件 · 可执行核查、证据账本与稳定…</text>
 <rect x="2" y="2" width="404" height="484" fill="none" stroke="#261829" stroke-width="4"/>
 </svg>
